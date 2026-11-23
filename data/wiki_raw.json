@@ -1,15 +1,5 @@
 [
   {
-    "company": "Anthropic",
-    "wikiLink": "https://en.wikipedia.org/wiki/Anthropic",
-    "valuation_b": 965.0,
-    "valuation_str": "$965B",
-    "valuation_date": "May 2026",
-    "industry_raw": "Artificial Intelligence",
-    "country": "United States",
-    "founders": "Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Tom Brown, Sam McCandlish, Chris Olah"
-  },
-  {
     "company": "OpenAI",
     "wikiLink": "https://en.wikipedia.org/wiki/OpenAI",
     "valuation_b": 852.0,
@@ -208,6 +198,16 @@
     "industry_raw": "Finance",
     "country": "United States",
     "founders": "Tarek Mansour and Luana Lopes Lara"
+  },
+  {
+    "company": "Zipline",
+    "wikiLink": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
+    "valuation_b": 21.5,
+    "valuation_str": "$21.5B",
+    "valuation_date": "November 2026",
+    "industry_raw": "Logistics",
+    "country": "United States",
+    "founders": "Keller Rinaudo,Keenan Wyrobek,Ryan Oksenhorn,William Hetzler"
   },
   {
     "company": "Etched",
@@ -4341,7 +4341,7 @@
   },
   {
     "company": "Wabi",
-    "wikiLink": "https://en.wikipedia.org/wiki/Wabi",
+    "wikiLink": "https://en.wikipedia.org/wiki/Wabi_(app)?action=edit&redlink=1",
     "valuation_b": 1.25,
     "valuation_str": "$1.25B",
     "valuation_date": "October 2026",

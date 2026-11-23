@@ -1,7 +1,7 @@
 {
   "additions": [
     {
-      "id": "wiki-3",
+      "id": "wiki-2",
       "source": "wiki",
       "company": "iFinex Inc.",
       "wikiLink": "https://en.wikipedia.org/wiki/Tether_Limited",
@@ -140,8 +140,8 @@
       "id": "wiki-434",
       "source": "wiki",
       "company": "Wabi",
-      "wikiLink": "https://en.wikipedia.org/wiki/Wabi",
-      "wikiSlug": "Wabi",
+      "wikiLink": "https://en.wikipedia.org/wiki/Wabi_(app)?action=edit&redlink=1",
+      "wikiSlug": "",
       "description": "Artificial intelligence",
       "valuation_str": "$1.25B",
       "valuation_m": 1250.0,
@@ -224,49 +224,6 @@
   ],
   "modifications": [
     {
-      "company": "Anthropic",
-      "changes": {
-        "founders": {
-          "from": "Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Chris Olah",
-          "to": "Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Tom Brown, Sam McCandlish, Chris Olah"
-        }
-      },
-      "current": {
-        "id": "wiki-2",
-        "source": "wiki",
-        "company": "Anthropic",
-        "wikiLink": "https://en.wikipedia.org/wiki/Anthropic",
-        "wikiSlug": "Anthropic",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$965B",
-        "valuation_m": 965000,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann",
-        "country": "United States",
-        "unicorn_as_of": "February 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Chris Olah"
-      },
-      "proposed": {
-        "id": "wiki-0",
-        "source": "wiki",
-        "company": "Anthropic",
-        "wikiLink": "https://en.wikipedia.org/wiki/Anthropic",
-        "wikiSlug": "Anthropic",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$965B",
-        "valuation_m": 965000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Tom Brown, Sam McCandlish, Chris Olah",
-        "country": "United States",
-        "unicorn_as_of": "May 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Tom Brown, Sam McCandlish, Chris Olah"
-      }
-    },
-    {
       "company": "ByteDance",
       "changes": {
         "valuation_m": {
@@ -294,7 +251,7 @@
         "pinyinInitial": "Z"
       },
       "proposed": {
-        "id": "wiki-2",
+        "id": "wiki-1",
         "source": "wiki",
         "company": "ByteDance",
         "wikiLink": "https://en.wikipedia.org/wiki/ByteDance",
@@ -339,7 +296,7 @@
         "founders": "Ali Ghodsi, Andy Konwinski, Ion Stoica, Reynold Xin, Matei Zaharia"
       },
       "proposed": {
-        "id": "wiki-4",
+        "id": "wiki-3",
         "source": "wiki",
         "company": "Databricks",
         "wikiLink": "https://en.wikipedia.org/wiki/Databricks",
@@ -382,7 +339,7 @@
         "founders": "Eric Glyman, Karim Atiyeh, Gene Lee"
       },
       "proposed": {
-        "id": "wiki-8",
+        "id": "wiki-7",
         "source": "wiki",
         "company": "Ramp",
         "wikiLink": "https://en.wikipedia.org/wiki/Ramp_(company)",
@@ -425,7 +382,7 @@
         "founders": "Scott Wu, Steven Hao, Walden Yan"
       },
       "proposed": {
-        "id": "wiki-9",
+        "id": "wiki-8",
         "source": "wiki",
         "company": "Cognition AI",
         "wikiLink": "https://en.wikipedia.org/wiki/Cognition_AI",
@@ -485,6 +442,57 @@
         "year": "2025",
         "industry": "AI/ML",
         "founders": ""
+      }
+    },
+    {
+      "company": "Zipline",
+      "changes": {
+        "valuation_m": {
+          "from": 7600.0,
+          "to": 21500.0
+        },
+        "founders": {
+          "from": "Keller Rinaudo Cliffton, Keenan Wyrobek, Ryan Oksenhorn, William Hetzler",
+          "to": "Keller Rinaudo,Keenan Wyrobek,Ryan Oksenhorn,William Hetzler"
+        },
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery)",
+          "to": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)"
+        }
+      },
+      "current": {
+        "id": "wiki-87",
+        "source": "wiki",
+        "company": "Zipline",
+        "wikiLink": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery)",
+        "wikiSlug": "Zipline_(drone_delivery)",
+        "description": "Logistics",
+        "valuation_str": "$7.6B",
+        "valuation_m": 7600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "January 2026",
+        "year": "2026",
+        "industry": "Other",
+        "founders": "Keller Rinaudo Cliffton, Keenan Wyrobek, Ryan Oksenhorn, William Hetzler"
+      },
+      "proposed": {
+        "id": "wiki-20",
+        "source": "wiki",
+        "company": "Zipline",
+        "wikiLink": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
+        "wikiSlug": "Zipline_(drone_delivery_company)",
+        "description": "Logistics",
+        "valuation_str": "$21.5B",
+        "valuation_m": 21500.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Keller Rinaudo,Keenan Wyrobek,Ryan Oksenhorn,William Hetzler",
+        "country": "United States",
+        "unicorn_as_of": "November 2026",
+        "year": "2026",
+        "industry": "Other",
+        "founders": "Keller Rinaudo,Keenan Wyrobek,Ryan Oksenhorn,William Hetzler"
       }
     },
     {
@@ -583,49 +591,6 @@
       }
     },
     {
-      "company": "Helsing",
-      "changes": {
-        "valuation_m": {
-          "from": 18000.0,
-          "to": 14000.0
-        }
-      },
-      "current": {
-        "id": "wiki-35",
-        "source": "wiki",
-        "company": "Helsing",
-        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
-        "wikiSlug": "Helsing_(company)",
-        "description": "Defense",
-        "valuation_str": "$18.0B",
-        "valuation_m": 18000,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
-        "country": "Germany",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "Aerospace/Defense",
-        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
-      },
-      "proposed": {
-        "id": "wiki-36",
-        "source": "wiki",
-        "company": "Helsing",
-        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
-        "wikiSlug": "Helsing_(company)",
-        "description": "Defense",
-        "valuation_str": "$14B",
-        "valuation_m": 14000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
-        "country": "Germany",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "Aerospace/Defense",
-        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
-      }
-    },
-    {
       "company": "Xiaohongshu",
       "changes": {
         "valuation_m": {
@@ -713,6 +678,49 @@
         "year": "2025",
         "industry": "AI/ML",
         "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+      }
+    },
+    {
+      "company": "Helsing",
+      "changes": {
+        "valuation_m": {
+          "from": 18000.0,
+          "to": 14000.0
+        }
+      },
+      "current": {
+        "id": "wiki-35",
+        "source": "wiki",
+        "company": "Helsing",
+        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
+        "wikiSlug": "Helsing_(company)",
+        "description": "Defense",
+        "valuation_str": "$18.0B",
+        "valuation_m": 18000,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
+        "country": "Germany",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "Aerospace/Defense",
+        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+      },
+      "proposed": {
+        "id": "wiki-36",
+        "source": "wiki",
+        "company": "Helsing",
+        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
+        "wikiSlug": "Helsing_(company)",
+        "description": "Defense",
+        "valuation_str": "$14B",
+        "valuation_m": 14000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
+        "country": "Germany",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "Aerospace/Defense",
+        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
       }
     },
     {
@@ -1214,49 +1222,6 @@
       }
     },
     {
-      "company": "SambaNova",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
-          "to": "https://en.wikipedia.org/wiki/SambaNova"
-        }
-      },
-      "current": {
-        "id": "wiki-122",
-        "source": "wiki",
-        "company": "SambaNova",
-        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "April 2021",
-        "year": "2021",
-        "industry": "AI/ML",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-130",
-        "source": "wiki",
-        "company": "SambaNova",
-        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova",
-        "wikiSlug": "SambaNova",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "April 2021",
-        "year": "2021",
-        "industry": "AI/ML",
-        "founders": ""
-      }
-    },
-    {
       "company": "Ineffable Intelligence",
       "changes": {
         "wikiLink": {
@@ -1297,6 +1262,49 @@
         "year": "2026",
         "industry": "AI/ML",
         "founders": "David Silver"
+      }
+    },
+    {
+      "company": "SambaNova",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
+          "to": "https://en.wikipedia.org/wiki/SambaNova"
+        }
+      },
+      "current": {
+        "id": "wiki-122",
+        "source": "wiki",
+        "company": "SambaNova",
+        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "April 2021",
+        "year": "2021",
+        "industry": "AI/ML",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-130",
+        "source": "wiki",
+        "company": "SambaNova",
+        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova",
+        "wikiSlug": "SambaNova",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "April 2021",
+        "year": "2021",
+        "industry": "AI/ML",
+        "founders": ""
       }
     },
     {
@@ -1563,49 +1571,6 @@
       }
     },
     {
-      "company": "Wayflyer",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/Wayflyer",
-          "to": ""
-        }
-      },
-      "current": {
-        "id": "wiki-331",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
-        "wikiSlug": "Wayflyer",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-347",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
-        "founders": ""
-      }
-    },
-    {
       "company": "Varda",
       "changes": {
         "valuation_m": {
@@ -1647,6 +1612,49 @@
         "unicorn_as_of": "January 2026",
         "year": "2026",
         "industry": "Aerospace/Defense",
+        "founders": ""
+      }
+    },
+    {
+      "company": "Wayflyer",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/Wayflyer",
+          "to": ""
+        }
+      },
+      "current": {
+        "id": "wiki-331",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
+        "wikiSlug": "Wayflyer",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-347",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
         "founders": ""
       }
     },
@@ -1737,51 +1745,6 @@
       }
     },
     {
-      "company": "Periodic",
-      "changes": {
-        "valuation_m": {
-          "from": 7000.0,
-          "to": 1300.0
-        }
-      },
-      "current": {
-        "id": "pb-849",
-        "source": "pb",
-        "tier": "B",
-        "company": "Periodic",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Operator of an AI-driven scientific research platform intended to create autonomous AI scientists and laboratories.",
-        "valuation_str": "$7B",
-        "valuation_m": 7000,
-        "vc_raised": "$300.0M",
-        "lead_investors": "Andreessen Horowitz, DST Global, Felicis",
-        "country": "United States",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "AI/ML",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "pb-863",
-        "source": "pb",
-        "tier": "B",
-        "company": "Periodic",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Operator of an AI-driven scientific research platform intended to create autonomous AI scientists and laboratories.",
-        "valuation_str": "$1.3B",
-        "valuation_m": 1300.0,
-        "vc_raised": "$300.0M",
-        "lead_investors": "Andreessen Horowitz, DST Global, Felicis",
-        "country": "United States",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "AI/ML",
-        "founders": ""
-      }
-    },
-    {
       "company": "Corgi",
       "changes": {
         "wikiLink": {
@@ -1825,45 +1788,47 @@
       }
     },
     {
-      "company": "Mindtickle",
+      "company": "Periodic",
       "changes": {
-        "wikiLink": {
-          "from": "",
-          "to": "https://en.wikipedia.org/wiki/Mindtickle?action=edit&redlink=1"
+        "valuation_m": {
+          "from": 7000.0,
+          "to": 1300.0
         }
       },
       "current": {
-        "id": "admin-991",
-        "source": "admin",
-        "company": "Mindtickle",
-        "description": "Software as a service",
-        "valuation_str": "$1.2B",
-        "valuation_m": 1200.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "India",
-        "unicorn_as_of": "August 2021",
-        "year": "2021",
-        "industry": "SaaS/Enterprise",
-        "founders": "",
+        "id": "pb-849",
+        "source": "pb",
+        "tier": "B",
+        "company": "Periodic",
         "wikiLink": "",
-        "wikiSlug": ""
+        "wikiSlug": "",
+        "description": "Operator of an AI-driven scientific research platform intended to create autonomous AI scientists and laboratories.",
+        "valuation_str": "$7B",
+        "valuation_m": 7000,
+        "vc_raised": "$300.0M",
+        "lead_investors": "Andreessen Horowitz, DST Global, Felicis",
+        "country": "United States",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "AI/ML",
+        "founders": ""
       },
       "proposed": {
-        "id": "wiki-451",
-        "source": "wiki",
-        "company": "Mindtickle",
-        "wikiLink": "https://en.wikipedia.org/wiki/Mindtickle?action=edit&redlink=1",
+        "id": "pb-863",
+        "source": "pb",
+        "tier": "B",
+        "company": "Periodic",
+        "wikiLink": "",
         "wikiSlug": "",
-        "description": "Software as a service",
-        "valuation_str": "$1.2B",
-        "valuation_m": 1200.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "India",
-        "unicorn_as_of": "August 2021",
-        "year": "2021",
-        "industry": "SaaS/Enterprise",
+        "description": "Operator of an AI-driven scientific research platform intended to create autonomous AI scientists and laboratories.",
+        "valuation_str": "$1.3B",
+        "valuation_m": 1300.0,
+        "vc_raised": "$300.0M",
+        "lead_investors": "Andreessen Horowitz, DST Global, Felicis",
+        "country": "United States",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "AI/ML",
         "founders": ""
       }
     },
@@ -1911,6 +1876,49 @@
       }
     },
     {
+      "company": "Mindtickle",
+      "changes": {
+        "wikiLink": {
+          "from": "",
+          "to": "https://en.wikipedia.org/wiki/Mindtickle?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "admin-991",
+        "source": "admin",
+        "company": "Mindtickle",
+        "description": "Software as a service",
+        "valuation_str": "$1.2B",
+        "valuation_m": 1200.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "India",
+        "unicorn_as_of": "August 2021",
+        "year": "2021",
+        "industry": "SaaS/Enterprise",
+        "founders": "",
+        "wikiLink": "",
+        "wikiSlug": ""
+      },
+      "proposed": {
+        "id": "wiki-451",
+        "source": "wiki",
+        "company": "Mindtickle",
+        "wikiLink": "https://en.wikipedia.org/wiki/Mindtickle?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Software as a service",
+        "valuation_str": "$1.2B",
+        "valuation_m": 1200.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "India",
+        "unicorn_as_of": "August 2021",
+        "year": "2021",
+        "industry": "SaaS/Enterprise",
+        "founders": ""
+      }
+    },
+    {
       "company": "Socket",
       "changes": {
         "wikiLink": {
@@ -1951,49 +1959,6 @@
         "year": "2026",
         "industry": "Cybersecurity",
         "founders": "Feross Aboukhadijeh"
-      }
-    },
-    {
-      "company": "MindMaze",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/MindMaze",
-          "to": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1"
-        }
-      },
-      "current": {
-        "id": "wiki-535",
-        "source": "wiki",
-        "company": "MindMaze",
-        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze",
-        "wikiSlug": "",
-        "description": "",
-        "valuation_str": "$1B",
-        "valuation_m": 1000.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Switzerland",
-        "unicorn_as_of": "February 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-560",
-        "source": "wiki",
-        "company": "MindMaze",
-        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "",
-        "valuation_str": "$1B",
-        "valuation_m": 1000.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Switzerland",
-        "unicorn_as_of": "February 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": ""
       }
     },
     {
@@ -2043,9 +2008,69 @@
         "industry": "SaaS/Enterprise",
         "founders": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
       }
+    },
+    {
+      "company": "MindMaze",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/MindMaze",
+          "to": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "wiki-535",
+        "source": "wiki",
+        "company": "MindMaze",
+        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze",
+        "wikiSlug": "",
+        "description": "",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Switzerland",
+        "unicorn_as_of": "February 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-560",
+        "source": "wiki",
+        "company": "MindMaze",
+        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Switzerland",
+        "unicorn_as_of": "February 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": ""
+      }
     }
   ],
   "removals": [
+    {
+      "id": "wiki-2",
+      "source": "wiki",
+      "company": "Anthropic",
+      "wikiLink": "https://en.wikipedia.org/wiki/Anthropic",
+      "wikiSlug": "Anthropic",
+      "description": "Artificial Intelligence",
+      "valuation_str": "$965B",
+      "valuation_m": 965000,
+      "vc_raised": "—",
+      "lead_investors": "Founders: Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann",
+      "country": "United States",
+      "unicorn_as_of": "February 2026",
+      "year": "2026",
+      "industry": "AI/ML",
+      "founders": "Dario Amodei, Daniela Amodei, Jared Kaplan, Jack Clark, Ben Mann, Chris Olah"
+    },
     {
       "id": "wiki-16",
       "source": "wiki",
@@ -2132,5 +2157,5 @@
       "founders": ""
     }
   ],
-  "generated_at": "2026-11-16T17:56:36Z"
+  "generated_at": "2026-11-23T19:50:17Z"
 }

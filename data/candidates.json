@@ -1,6 +1,14 @@
 {
-  "generated_at": "2026-11-16T18:00:49+00:00",
+  "generated_at": "2026-11-23T19:54:39+00:00",
   "new_candidates": [
+    {
+      "company": "AI数据/专家网络公司Mercor",
+      "valuation_m": 20000.0,
+      "headline": "AI数据/专家网络公司Mercor完成7.5亿美元D轮融资，估值达200亿美元",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdHdJR3BMTkRSRzkzb2ZReUI5d0k1Rk1IU3NsSWQ4bzNSV3k5YWJDMnhPTUhEZ3lmX3JYbFJUVFhESW9BbEZMaVB4M3pEZ1ZzVjRWN0N3NWEtV2labTVhb0dJTm5YRDg?oc=5",
+      "source": "TradingView",
+      "date": "2026-11-10"
+    },
     {
       "company": "German AI robotics startup",
       "valuation_m": 8500.0,
@@ -12,34 +20,26 @@
     {
       "company": "Fractile",
       "valuation_m": 7000.0,
-      "headline": "UK-backed AI chip startup Fractile hits $7 billion valuation in funding round",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPU0V1VVc2X0ppTUpCU0lET0pMdzV1YjFLbV83a0luR0VCdmVFN0g0ZzFzZXpZeWdWMjBNWVppUWV5QlNNYkFEdkY3QnJadVhleU5saHFaMk1USXRUZkpoTGEzeE9rejdTbGFnYVVMdk5DZVBLWlFuNnlKZi0wRnR2cE96UlRTWXluUGdpME53bkEtQWZPSGowd2l5OXU0WVM2ZHZ0OXlHSW5KZjFuUFVSYWpSZWlobFZJSnNiblE1YVZSc0ozVlNJaA?oc=5",
-      "source": "Reuters",
+      "headline": "Fractile valued at $7 billion as UK government backs AI chip startup",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90M2tOdnJXdXZIeGtNVEpUd2lJUFd1SUVKODU4c3pvbF9BSndiVUZVcTRIRTM0OVVseTdWUk1zOTlQYXY5cWN3U2lsc2JHYW1nTU15ZVV2b1hhZUpfaVl1akg1dVp2RlJPVWY3REVHcWtWdw?oc=5",
+      "source": "Crypto Briefing",
       "date": "2026-11-11"
     },
     {
-      "company": "Flapping Airplanes",
-      "valuation_m": 6000.0,
-      "headline": "AI Research Startup Flapping Airplanes Valued at $6 Billion in Round",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVWlMcFlyb091cURKSTdxWlZobXVRVVlpSlhQbFUxejRzYmQyVk9FX1ZGT2FlYU5GN2xGc2M3dVFnN292YkNRX3IzbERKUl9BYWlDVGMtU29RcmZ5UHZwRjROUWJneHpzajVHQTNYazhrYlM1SDZMZU1kRzRldTA3TVBNa05DbFJsYldTOVo0R0hOdFdwbmhXYWQ2dFQyWVlXd3RubmlDR0U0ZkZSczdmOVhUNU9DeTJVMUE?oc=5",
-      "source": "Bloomberg",
-      "date": "2026-10-21"
+      "company": "Bulgaria’s first unicorn Payhawk",
+      "valuation_m": 2000.0,
+      "headline": "Bulgaria’s first unicorn Payhawk raises $280M at a $2B valuation to run finance with AI agents",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa3RmeWw0Q3lyU3g3Q1d0Tk1PN0paaDRYSUNXbzdmU2F3cnV0UGlsMHBXZ29FX2s2dmRXbllCZmlyTmh6d0dabW1hNGszUl9EbkJRRklRYmpuQzlBRlhRWUV1UnRVS1dWc2QzR2l3S1dwX2xJdWZYR3FFS0pmcmJfUUZ1T2puTkdsSkxkRHA1ejZwY2djWWRpbmJpNEhBdklFQUpyNnZKN0lUbGhOVFVpSUdHUm9TajlCVHhSYw?oc=5",
+      "source": "Tech Funding News",
+      "date": "2026-11-18"
     },
     {
-      "company": "Boston AI firm",
-      "valuation_m": 3000.0,
-      "headline": "Boston AI firm valued at $3 billion after winning big contracts from the FAA and US Army",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRzlsQ2wtb3U1WkpHamZ6b25uSDVtWHFnVXJia0NFWVAyQm0yOVpaeXVtcFJVeGZNYTFWdk9QVUdOSE9sNi1DekFONlBpQlFKY290V0wtd2dnaDdyZTAtVEFkVjAtTVdNRTdtLVFVM1FxTThfU0F4VERfNmtyOGw1MVQxcWhtVjNEd2xoYkVqOA?oc=5",
-      "source": "The Boston Globe",
-      "date": "2026-10-20"
-    },
-    {
-      "company": "ASI",
-      "valuation_m": 3000.0,
-      "headline": "AI startup ASI valued at $3 billion in latest funding round",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWjR1SjBuOXZkbzFpSXdTZHpVc0R5bVhDZlJGNWNEVkZOX3RCeDhSSEg4UkJUWlg0ZWkxNFhIb0VfdExYQWpRblJKSnZaY28tdDEtcU9wSk9xcy1CWTYxal9YRXRqV29FcTdFTlNPLVdpdGJ6VEFOX3Bfb1hGb0J0MUtUVE5LMm1hZ2RWQmdsOUJzTlVuYllaNWs1aE91QQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-10-20"
+      "company": "Variational",
+      "valuation_m": 1500.0,
+      "headline": "Variational Raises $110 Million in Series B at $1.5 Billion Valuation, Reaching Unicorn Status",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12cWk3QVRWZ25xV3ktZFhiRjZxbGNBZzRnV0hOMk9sanI5TXl2WGhSQWx3RDk1UmxZRjFsZzZOU2N5X3hsM29LRmVBdnZSMkJSeE1VSw?oc=5",
+      "source": "bloomingbit",
+      "date": "2026-11-18"
     },
     {
       "company": "Wabi",
@@ -50,12 +50,12 @@
       "date": "2026-10-29"
     },
     {
-      "company": "Exclusive: Daytona",
+      "company": "Corma",
       "valuation_m": 1000.0,
-      "headline": "Exclusive: Daytona, a startup building the ‘agentic cloud,’ valued at $1 billion in latest funding round",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaThmSzZMdDVvNU1rVXNtemZrVnU3WnZMQ2QxWTR3eXdaTTlxczN2T2RZZU5URHZ6aTJRd0l1WlRQSk5ObFdHMjVNUUJfZkUxMTlnZ2lZd1Q3YTJTakJnN0hXQW9TRlp2MXFRYjQ0dlpuS3JJTTYyaUw2RS1RRDR4VHByVDhUaV9lT0g4WWtTbEl4V2k0SVJEOXhGSVpuN1JrQUxuYTlueFh0R0VqYmo2VzhQU1liZVhSOGc?oc=5",
-      "source": "Fortune",
-      "date": "2026-10-20"
+      "headline": "Cybersecurity AI startup Corma valued at $1 billion after raising $125 million",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzBwelBuMjZtR0JiSVVYR3plXzJ2UDE3bFA2TFpOVGF5aGF5X0N2XzFJQW5GWi1CMVdfM2xiZk5fMFJmcnRLMUxPMTdSMEtSQk5XMXlVSnZPbnpCcnRuQnNpWEZ4YjVzUVZyVWViTDhEbG43dWhhMW1BMDB2YjNvbXZMTlVsV2piRnBV?oc=5",
+      "source": "Mezha.net",
+      "date": "2026-11-16"
     }
   ],
   "valuation_jumps": [
