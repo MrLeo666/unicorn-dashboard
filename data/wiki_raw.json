@@ -130,6 +130,16 @@
     "founders": "Ilya Sutskever, Daniel Gross, Daniel Levy"
   },
   {
+    "company": "Sierra",
+    "wikiLink": "",
+    "valuation_b": 30.0,
+    "valuation_str": "$30B",
+    "valuation_date": "November 2026",
+    "industry_raw": "Artificial intelligence",
+    "country": "United States",
+    "founders": "Bret Taylor, Clay Bavor"
+  },
+  {
     "company": "VAST Data",
     "wikiLink": "https://en.wikipedia.org/wiki/VAST_Data",
     "valuation_b": 30.0,
@@ -328,6 +338,16 @@
     "industry_raw": "E-commerce",
     "country": "United States",
     "founders": "Yakir Gola, Rafael Ilishayev"
+  },
+  {
+    "company": "Applied Intuition",
+    "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
+    "valuation_b": 15.0,
+    "valuation_str": "$15B",
+    "valuation_date": "June 2025",
+    "industry_raw": "Software",
+    "country": "United States",
+    "founders": "Qasar Younis, Peter Ludwig"
   },
   {
     "company": "Nscale",
@@ -4290,16 +4310,6 @@
     "founders": ""
   },
   {
-    "company": "Applied Intuition",
-    "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
-    "valuation_b": 1.25,
-    "valuation_str": "$1.25B",
-    "valuation_date": "October 2020",
-    "industry_raw": "Software",
-    "country": "United States",
-    "founders": ""
-  },
-  {
     "company": "ezCater",
     "wikiLink": "https://en.wikipedia.org/wiki/EzCater",
     "valuation_b": 1.25,
@@ -4788,6 +4798,16 @@
     "industry_raw": "Insurance",
     "country": "United Kingdom",
     "founders": ""
+  },
+  {
+    "company": "VALD",
+    "wikiLink": "",
+    "valuation_b": 1.0,
+    "valuation_str": "$1B",
+    "valuation_date": "September 2026",
+    "industry_raw": "Technology",
+    "country": "Australia",
+    "founders": "Laurie Malone, Sam James"
   },
   {
     "company": "Substrate",

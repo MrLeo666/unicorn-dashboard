@@ -18,7 +18,7 @@
       "founders": "Giancarlo Devasini, Raphael Nicolle"
     },
     {
-      "id": "wiki-94",
+      "id": "wiki-96",
       "source": "wiki",
       "company": "TypeSafe AI",
       "wikiLink": "",
@@ -35,7 +35,7 @@
       "founders": "Diogo Almeida, Sasha Sheng, Erik Gafni"
     },
     {
-      "id": "wiki-111",
+      "id": "wiki-113",
       "source": "wiki",
       "company": "Flapping Airplanes",
       "wikiLink": "",
@@ -52,7 +52,7 @@
       "founders": "Aidan Smith, Asher Spector, Ben Spector"
     },
     {
-      "id": "wiki-265",
+      "id": "wiki-267",
       "source": "wiki",
       "company": "Blackwall",
       "wikiLink": "",
@@ -69,7 +69,7 @@
       "founders": "Nikita Rozenberg"
     },
     {
-      "id": "wiki-266",
+      "id": "wiki-268",
       "source": "wiki",
       "company": "Wellhub, formallyGympass",
       "wikiLink": "https://en.wikipedia.org/wiki/Wellhub",
@@ -86,7 +86,7 @@
       "founders": ""
     },
     {
-      "id": "wiki-279",
+      "id": "wiki-281",
       "source": "wiki",
       "company": "Northwood Space",
       "wikiLink": "https://en.wikipedia.org/wiki/Northwood_Space",
@@ -103,7 +103,7 @@
       "founders": "Bridgit Mendler, Griffin Cleverly"
     },
     {
-      "id": "wiki-375",
+      "id": "wiki-377",
       "source": "wiki",
       "company": "Nous Research",
       "wikiLink": "",
@@ -120,7 +120,7 @@
       "founders": ""
     },
     {
-      "id": "wiki-387",
+      "id": "wiki-389",
       "source": "wiki",
       "company": "Eka Robotics",
       "wikiLink": "",
@@ -137,7 +137,7 @@
       "founders": "Pulkit Agrawal, Tuomas Haarnoja"
     },
     {
-      "id": "wiki-434",
+      "id": "wiki-435",
       "source": "wiki",
       "company": "Wabi",
       "wikiLink": "https://en.wikipedia.org/wiki/Wabi_(app)?action=edit&redlink=1",
@@ -154,7 +154,7 @@
       "founders": "Eugenia Kuyda"
     },
     {
-      "id": "wiki-456",
+      "id": "wiki-457",
       "source": "wiki",
       "company": "Warhound",
       "wikiLink": "",
@@ -171,7 +171,24 @@
       "founders": "Ben Lamm, Palmer Luckey"
     },
     {
-      "id": "wiki-500",
+      "id": "wiki-480",
+      "source": "wiki",
+      "company": "VALD",
+      "wikiLink": "",
+      "wikiSlug": "",
+      "description": "Technology",
+      "valuation_str": "$1B",
+      "valuation_m": 1000.0,
+      "vc_raised": "—",
+      "lead_investors": "Founders: Laurie Malone, Sam James",
+      "country": "Australia",
+      "unicorn_as_of": "September 2026",
+      "year": "2026",
+      "industry": "Other",
+      "founders": "Laurie Malone, Sam James"
+    },
+    {
+      "id": "wiki-502",
       "source": "wiki",
       "company": "Blacksmith",
       "wikiLink": "",
@@ -188,7 +205,7 @@
       "founders": "Aditya Jayaprakash"
     },
     {
-      "id": "wiki-507",
+      "id": "wiki-509",
       "source": "wiki",
       "company": "Daytona",
       "wikiLink": "",
@@ -205,7 +222,7 @@
       "founders": "Ivan Burazin"
     },
     {
-      "id": "wiki-601",
+      "id": "wiki-603",
       "source": "wiki",
       "company": "Town",
       "wikiLink": "",
@@ -400,6 +417,54 @@
       }
     },
     {
+      "company": "Sierra",
+      "changes": {
+        "valuation_m": {
+          "from": 10000.0,
+          "to": 30000.0
+        },
+        "founders": {
+          "from": "",
+          "to": "Bret Taylor, Clay Bavor"
+        }
+      },
+      "current": {
+        "id": "pb-624",
+        "source": "pb",
+        "tier": "A",
+        "company": "Sierra",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Developer of a conversational artificial intelligence platform intended to empower enterprises with AI agents.",
+        "valuation_str": "$10.0B",
+        "valuation_m": 10000.0,
+        "vc_raised": "$635.0M",
+        "lead_investors": "Benchmark Capital Holdings, Greenoaks Capital Partners, Sequoia Capital",
+        "country": "United States",
+        "unicorn_as_of": "January 2024",
+        "year": "2024",
+        "industry": "AI/ML",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-13",
+        "source": "wiki",
+        "company": "Sierra",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Artificial intelligence",
+        "valuation_str": "$30B",
+        "valuation_m": 30000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Bret Taylor, Clay Bavor",
+        "country": "United States",
+        "unicorn_as_of": "November 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": "Bret Taylor, Clay Bavor"
+      }
+    },
+    {
       "company": "Cursor",
       "changes": {
         "valuation_m": {
@@ -426,7 +491,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "pb-643",
+        "id": "pb-645",
         "source": "pb",
         "tier": "A",
         "company": "Cursor",
@@ -478,7 +543,7 @@
         "founders": "Keller Rinaudo Cliffton, Keenan Wyrobek, Ryan Oksenhorn, William Hetzler"
       },
       "proposed": {
-        "id": "wiki-20",
+        "id": "wiki-21",
         "source": "wiki",
         "company": "Zipline",
         "wikiLink": "https://en.wikipedia.org/wiki/Zipline_(drone_delivery_company)",
@@ -526,7 +591,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-26",
+        "id": "wiki-27",
         "source": "wiki",
         "company": "Fal",
         "wikiLink": "",
@@ -571,7 +636,7 @@
         "pinyinInitial": "D"
       },
       "proposed": {
-        "id": "wiki-31",
+        "id": "wiki-32",
         "source": "wiki",
         "company": "DJI",
         "wikiLink": "https://en.wikipedia.org/wiki/DJI",
@@ -588,6 +653,53 @@
         "founders": "Frank Wang (Wang Tao)",
         "companyZh": "大疆",
         "pinyinInitial": "D"
+      }
+    },
+    {
+      "company": "Applied Intuition",
+      "changes": {
+        "valuation_m": {
+          "from": 1250.0,
+          "to": 15000.0
+        },
+        "founders": {
+          "from": "",
+          "to": "Qasar Younis, Peter Ludwig"
+        }
+      },
+      "current": {
+        "id": "wiki-406",
+        "source": "wiki",
+        "company": "Applied Intuition",
+        "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
+        "wikiSlug": "",
+        "description": "Software",
+        "valuation_str": "$1.25B",
+        "valuation_m": 1250.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "October 2020",
+        "year": "2020",
+        "industry": "SaaS/Enterprise",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-34",
+        "source": "wiki",
+        "company": "Applied Intuition",
+        "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
+        "wikiSlug": "Applied_Intuition",
+        "description": "Software",
+        "valuation_str": "$15B",
+        "valuation_m": 15000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Qasar Younis, Peter Ludwig",
+        "country": "United States",
+        "unicorn_as_of": "June 2025",
+        "year": "2025",
+        "industry": "SaaS/Enterprise",
+        "founders": "Qasar Younis, Peter Ludwig"
       }
     },
     {
@@ -618,7 +730,7 @@
         "pinyinInitial": "X"
       },
       "proposed": {
-        "id": "wiki-35",
+        "id": "wiki-37",
         "source": "wiki",
         "company": "Xiaohongshu",
         "wikiLink": "https://en.wikipedia.org/wiki/Xiaohongshu",
@@ -663,7 +775,7 @@
         "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
       },
       "proposed": {
-        "id": "wiki-34",
+        "id": "wiki-36",
         "source": "wiki",
         "company": "Mistral AI",
         "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
@@ -706,7 +818,7 @@
         "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
       },
       "proposed": {
-        "id": "wiki-36",
+        "id": "wiki-38",
         "source": "wiki",
         "company": "Helsing",
         "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
@@ -750,7 +862,7 @@
         "founders": "Sal Sferlazza and Chris Matarese"
       },
       "proposed": {
-        "id": "wiki-46",
+        "id": "wiki-48",
         "source": "wiki",
         "company": "NinjaOne",
         "wikiLink": "https://en.wikipedia.org/wiki/NinjaOne",
@@ -765,50 +877,6 @@
         "year": "2026",
         "industry": "SaaS/Enterprise",
         "founders": "Sal Sferlazza and Chris Matarese"
-      }
-    },
-    {
-      "company": "Cyera",
-      "changes": {
-        "country": {
-          "from": "United States and Israel",
-          "to": "United States and  Israel"
-        }
-      },
-      "current": {
-        "id": "pb-627",
-        "source": "pb",
-        "tier": "A",
-        "company": "Cyera",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
-        "wikiSlug": "",
-        "description": "Developer of a holistic data storage and security platform designed to prevent breaches and catch data risks in an organization.",
-        "valuation_str": "$12B",
-        "valuation_m": 12000,
-        "vc_raised": "$1.7B",
-        "lead_investors": "Accel, Blackstone, Coatue Management, CyberStarts, Georgian, Greenoaks Capital Partners, Lightspeed Venture Partners, Sapphire Ventures, Sequoia Capital",
-        "country": "United States and Israel",
-        "unicorn_as_of": "April 2024",
-        "year": "2024",
-        "industry": "Cybersecurity",
-        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
-      },
-      "proposed": {
-        "id": "wiki-47",
-        "source": "wiki",
-        "company": "Cyera",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
-        "wikiSlug": "Cyera",
-        "description": "Cybersecurity",
-        "valuation_str": "$12B",
-        "valuation_m": 12000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay",
-        "country": "United States and  Israel",
-        "unicorn_as_of": "June 2026",
-        "year": "2026",
-        "industry": "Cybersecurity",
-        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
       }
     },
     {
@@ -846,7 +914,7 @@
         "founders": "Paolo Ardoino, Brock Pierce"
       },
       "proposed": {
-        "id": "pb-647",
+        "id": "pb-649",
         "source": "pb",
         "tier": "A",
         "company": "Tether",
@@ -862,6 +930,50 @@
         "year": "2024",
         "industry": "Crypto/Web3",
         "founders": ""
+      }
+    },
+    {
+      "company": "Cyera",
+      "changes": {
+        "country": {
+          "from": "United States and Israel",
+          "to": "United States and  Israel"
+        }
+      },
+      "current": {
+        "id": "pb-627",
+        "source": "pb",
+        "tier": "A",
+        "company": "Cyera",
+        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
+        "wikiSlug": "",
+        "description": "Developer of a holistic data storage and security platform designed to prevent breaches and catch data risks in an organization.",
+        "valuation_str": "$12B",
+        "valuation_m": 12000,
+        "vc_raised": "$1.7B",
+        "lead_investors": "Accel, Blackstone, Coatue Management, CyberStarts, Georgian, Greenoaks Capital Partners, Lightspeed Venture Partners, Sapphire Ventures, Sequoia Capital",
+        "country": "United States and Israel",
+        "unicorn_as_of": "April 2024",
+        "year": "2024",
+        "industry": "Cybersecurity",
+        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
+      },
+      "proposed": {
+        "id": "wiki-49",
+        "source": "wiki",
+        "company": "Cyera",
+        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
+        "wikiSlug": "Cyera",
+        "description": "Cybersecurity",
+        "valuation_str": "$12B",
+        "valuation_m": 12000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay",
+        "country": "United States and  Israel",
+        "unicorn_as_of": "June 2026",
+        "year": "2026",
+        "industry": "Cybersecurity",
+        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
       }
     },
     {
@@ -890,7 +1002,7 @@
         "founders": "Grant LaFontaine (CEO), Logan Head"
       },
       "proposed": {
-        "id": "wiki-54",
+        "id": "wiki-56",
         "source": "wiki",
         "company": "Whatnot",
         "wikiLink": "https://en.wikipedia.org/wiki/Whatnot",
@@ -934,7 +1046,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "pb-649",
+        "id": "pb-651",
         "source": "pb",
         "tier": "A",
         "company": "Quantinuum",
@@ -981,7 +1093,7 @@
         "pinyinInitial": "Y"
       },
       "proposed": {
-        "id": "pb-650",
+        "id": "pb-652",
         "source": "pb",
         "tier": "A",
         "company": "Moonshot",
@@ -1028,7 +1140,7 @@
         "founders": "Max Junestrand, Sigge Labor, August Erséus"
       },
       "proposed": {
-        "id": "wiki-79",
+        "id": "wiki-81",
         "source": "wiki",
         "company": "Legora",
         "wikiLink": "https://en.wikipedia.org/wiki/Legora",
@@ -1071,7 +1183,7 @@
         "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-85",
+        "id": "wiki-87",
         "source": "wiki",
         "company": "Together AI",
         "wikiLink": "https://en.wikipedia.org/wiki/Together_AI?action=edit&redlink=1",
@@ -1114,7 +1226,7 @@
         "founders": "Jack Zhang, Max Li, Lucy Liu, Xijing Dai, Ki-lok Wong"
       },
       "proposed": {
-        "id": "wiki-88",
+        "id": "wiki-90",
         "source": "wiki",
         "company": "Airwallex",
         "wikiLink": "https://en.wikipedia.org/wiki/Airwallex",
@@ -1157,7 +1269,7 @@
         "founders": "Aidan Gomez, Ivan Zhang, Nick Frosst"
       },
       "proposed": {
-        "id": "wiki-102",
+        "id": "wiki-104",
         "source": "wiki",
         "company": "Cohere",
         "wikiLink": "https://en.wikipedia.org/wiki/Cohere",
@@ -1204,7 +1316,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-110",
+        "id": "wiki-112",
         "source": "wiki",
         "company": "Tenstorrent",
         "wikiLink": "https://en.wikipedia.org/wiki/Tenstorrent",
@@ -1219,49 +1331,6 @@
         "year": "2026",
         "industry": "Semiconductors",
         "founders": "Ljubisa Bajic, Milos Trajkovic, Ivan Hamer"
-      }
-    },
-    {
-      "company": "Ineffable Intelligence",
-      "changes": {
-        "wikiLink": {
-          "from": "",
-          "to": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1"
-        }
-      },
-      "current": {
-        "id": "admin-989",
-        "source": "admin",
-        "company": "Ineffable Intelligence",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: David Silver",
-        "country": "United Kingdom",
-        "unicorn_as_of": "April 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "David Silver",
-        "wikiLink": "",
-        "wikiSlug": ""
-      },
-      "proposed": {
-        "id": "wiki-128",
-        "source": "wiki",
-        "company": "Ineffable Intelligence",
-        "wikiLink": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: David Silver",
-        "country": "United Kingdom",
-        "unicorn_as_of": "April 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "David Silver"
       }
     },
     {
@@ -1290,7 +1359,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-130",
+        "id": "wiki-132",
         "source": "wiki",
         "company": "SambaNova",
         "wikiLink": "https://en.wikipedia.org/wiki/SambaNova",
@@ -1305,6 +1374,49 @@
         "year": "2021",
         "industry": "AI/ML",
         "founders": ""
+      }
+    },
+    {
+      "company": "Ineffable Intelligence",
+      "changes": {
+        "wikiLink": {
+          "from": "",
+          "to": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "admin-989",
+        "source": "admin",
+        "company": "Ineffable Intelligence",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: David Silver",
+        "country": "United Kingdom",
+        "unicorn_as_of": "April 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": "David Silver",
+        "wikiLink": "",
+        "wikiSlug": ""
+      },
+      "proposed": {
+        "id": "wiki-130",
+        "source": "wiki",
+        "company": "Ineffable Intelligence",
+        "wikiLink": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: David Silver",
+        "country": "United Kingdom",
+        "unicorn_as_of": "April 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": "David Silver"
       }
     },
     {
@@ -1333,7 +1445,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-143",
+        "id": "wiki-145",
         "source": "wiki",
         "company": "Pleo",
         "wikiLink": "",
@@ -1381,7 +1493,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-200",
+        "id": "wiki-202",
         "source": "wiki",
         "company": "LangChain",
         "wikiLink": "https://en.wikipedia.org/wiki/LangChain",
@@ -1424,7 +1536,7 @@
         "founders": "Philip Johnston, Ezra Feilden, Adi Oltean"
       },
       "proposed": {
-        "id": "wiki-255",
+        "id": "wiki-257",
         "source": "wiki",
         "company": "Starcloud",
         "wikiLink": "https://en.wikipedia.org/wiki/Starcloud",
@@ -1467,7 +1579,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-269",
+        "id": "wiki-271",
         "source": "wiki",
         "company": "Eightfold.ai",
         "wikiLink": "https://en.wikipedia.org/wiki/Eightfold.ai",
@@ -1510,7 +1622,7 @@
         "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-301",
+        "id": "wiki-303",
         "source": "wiki",
         "company": "Simile",
         "wikiLink": "https://en.wikipedia.org/wiki/Simile_(company)?action=edit&redlink=1",
@@ -1553,7 +1665,7 @@
         "founders": "Daniel Hejl, Hubert Palan"
       },
       "proposed": {
-        "id": "wiki-332",
+        "id": "wiki-334",
         "source": "wiki",
         "company": "Productboard",
         "wikiLink": "https://en.wikipedia.org/wiki/Productboard?action=edit&redlink=1",
@@ -1568,6 +1680,49 @@
         "year": "2022",
         "industry": "Other",
         "founders": "Daniel Hejl, Hubert Palan"
+      }
+    },
+    {
+      "company": "Wayflyer",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/Wayflyer",
+          "to": ""
+        }
+      },
+      "current": {
+        "id": "wiki-331",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
+        "wikiSlug": "Wayflyer",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-349",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
+        "founders": ""
       }
     },
     {
@@ -1597,7 +1752,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "pb-783",
+        "id": "pb-784",
         "source": "pb",
         "tier": "B",
         "company": "Varda",
@@ -1612,49 +1767,6 @@
         "unicorn_as_of": "January 2026",
         "year": "2026",
         "industry": "Aerospace/Defense",
-        "founders": ""
-      }
-    },
-    {
-      "company": "Wayflyer",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/Wayflyer",
-          "to": ""
-        }
-      },
-      "current": {
-        "id": "wiki-331",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
-        "wikiSlug": "Wayflyer",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-347",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
         "founders": ""
       }
     },
@@ -1684,7 +1796,7 @@
         "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-390",
+        "id": "wiki-392",
         "source": "wiki",
         "company": "Odyssey",
         "wikiLink": "https://en.wikipedia.org/wiki/Odyssey_(company)?action=edit&redlink=1",
@@ -1727,7 +1839,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-394",
+        "id": "wiki-396",
         "source": "wiki",
         "company": "Deliverect",
         "wikiLink": "https://en.wikipedia.org/wiki/Deliverect?action=edit&redlink=1",
@@ -1770,7 +1882,7 @@
         "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-417",
+        "id": "wiki-419",
         "source": "wiki",
         "company": "Corgi",
         "wikiLink": "https://en.wikipedia.org/wiki/Corgi_(insurance_company)",
@@ -1814,7 +1926,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "pb-863",
+        "id": "pb-864",
         "source": "pb",
         "tier": "B",
         "company": "Periodic",
@@ -1858,7 +1970,7 @@
         "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-458",
+        "id": "wiki-459",
         "source": "wiki",
         "company": "HappyRobot",
         "wikiLink": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1",
@@ -1901,7 +2013,7 @@
         "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-451",
+        "id": "wiki-452",
         "source": "wiki",
         "company": "Mindtickle",
         "wikiLink": "https://en.wikipedia.org/wiki/Mindtickle?action=edit&redlink=1",
@@ -1919,46 +2031,46 @@
       }
     },
     {
-      "company": "Socket",
+      "company": "MindMaze",
       "changes": {
         "wikiLink": {
-          "from": "",
-          "to": "https://en.wikipedia.org/wiki/Socket_(company)?action=edit&redlink=1"
+          "from": "https://en.wikipedia.org/wiki/MindMaze",
+          "to": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1"
         }
       },
       "current": {
-        "id": "admin-994",
-        "source": "admin",
-        "company": "Socket",
-        "description": "Security software",
+        "id": "wiki-535",
+        "source": "wiki",
+        "company": "MindMaze",
+        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze",
+        "wikiSlug": "",
+        "description": "",
         "valuation_str": "$1B",
         "valuation_m": 1000.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Feross Aboukhadijeh",
-        "country": "United States",
-        "unicorn_as_of": "May 2026",
-        "year": "2026",
-        "industry": "Cybersecurity",
-        "founders": "Feross Aboukhadijeh",
-        "wikiLink": "",
-        "wikiSlug": ""
+        "lead_investors": "—",
+        "country": "Switzerland",
+        "unicorn_as_of": "February 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": ""
       },
       "proposed": {
-        "id": "wiki-590",
+        "id": "wiki-562",
         "source": "wiki",
-        "company": "Socket",
-        "wikiLink": "https://en.wikipedia.org/wiki/Socket_(company)?action=edit&redlink=1",
+        "company": "MindMaze",
+        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1",
         "wikiSlug": "",
-        "description": "Security software",
+        "description": "",
         "valuation_str": "$1B",
         "valuation_m": 1000.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Feross Aboukhadijeh",
-        "country": "United States",
-        "unicorn_as_of": "May 2026",
-        "year": "2026",
-        "industry": "Cybersecurity",
-        "founders": "Feross Aboukhadijeh"
+        "lead_investors": "—",
+        "country": "Switzerland",
+        "unicorn_as_of": "February 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": ""
       }
     },
     {
@@ -1992,7 +2104,7 @@
         "founders": ""
       },
       "proposed": {
-        "id": "wiki-506",
+        "id": "wiki-508",
         "source": "wiki",
         "company": "Dash0",
         "wikiLink": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1",
@@ -2010,46 +2122,46 @@
       }
     },
     {
-      "company": "MindMaze",
+      "company": "Socket",
       "changes": {
         "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/MindMaze",
-          "to": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1"
+          "from": "",
+          "to": "https://en.wikipedia.org/wiki/Socket_(company)?action=edit&redlink=1"
         }
       },
       "current": {
-        "id": "wiki-535",
-        "source": "wiki",
-        "company": "MindMaze",
-        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze",
-        "wikiSlug": "",
-        "description": "",
+        "id": "admin-994",
+        "source": "admin",
+        "company": "Socket",
+        "description": "Security software",
         "valuation_str": "$1B",
         "valuation_m": 1000.0,
         "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Switzerland",
-        "unicorn_as_of": "February 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": ""
+        "lead_investors": "Founders: Feross Aboukhadijeh",
+        "country": "United States",
+        "unicorn_as_of": "May 2026",
+        "year": "2026",
+        "industry": "Cybersecurity",
+        "founders": "Feross Aboukhadijeh",
+        "wikiLink": "",
+        "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-560",
+        "id": "wiki-592",
         "source": "wiki",
-        "company": "MindMaze",
-        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1",
+        "company": "Socket",
+        "wikiLink": "https://en.wikipedia.org/wiki/Socket_(company)?action=edit&redlink=1",
         "wikiSlug": "",
-        "description": "",
+        "description": "Security software",
         "valuation_str": "$1B",
         "valuation_m": 1000.0,
         "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Switzerland",
-        "unicorn_as_of": "February 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": ""
+        "lead_investors": "Founders: Feross Aboukhadijeh",
+        "country": "United States",
+        "unicorn_as_of": "May 2026",
+        "year": "2026",
+        "industry": "Cybersecurity",
+        "founders": "Feross Aboukhadijeh"
       }
     }
   ],
@@ -2157,5 +2269,5 @@
       "founders": ""
     }
   ],
-  "generated_at": "2026-11-23T19:50:17Z"
+  "generated_at": "2026-11-30T20:49:06Z"
 }

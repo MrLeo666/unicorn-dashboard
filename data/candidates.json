@@ -1,14 +1,6 @@
 {
-  "generated_at": "2026-11-23T19:54:39+00:00",
+  "generated_at": "2026-11-30T20:52:57+00:00",
   "new_candidates": [
-    {
-      "company": "AI数据/专家网络公司Mercor",
-      "valuation_m": 20000.0,
-      "headline": "AI数据/专家网络公司Mercor完成7.5亿美元D轮融资，估值达200亿美元",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBqdHdJR3BMTkRSRzkzb2ZReUI5d0k1Rk1IU3NsSWQ4bzNSV3k5YWJDMnhPTUhEZ3lmX3JYbFJUVFhESW9BbEZMaVB4M3pEZ1ZzVjRWN0N3NWEtV2labTVhb0dJTm5YRDg?oc=5",
-      "source": "TradingView",
-      "date": "2026-11-10"
-    },
     {
       "company": "German AI robotics startup",
       "valuation_m": 8500.0,
@@ -18,12 +10,28 @@
       "date": "2026-11-12"
     },
     {
+      "company": "Decart’s Technology in Deal",
+      "valuation_m": 7500.0,
+      "headline": "Amazon To Acquire Israeli AI Startup Decart’s Technology in Deal Valued at $7.5 Billion",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzhnSldYMWdhNlpXMjI2MVJYOHFIZjZsSU5pSEhPdVJ4QmE5QWk4REFocDlwc3BIandaTjIwaThfc0YwLU1LQzdWeGJsRXhVWUE0SkMyS0dtejIzQzBxWnhKNHVtTVN1RzVnakxSOFRsR1FmSEtFSUFTWkJMYnpobWpINWp4VDN0TXM2YXhhdHVDTy1yRzByV0cyRWg2M252N0c3YVJmLTZISHRWbnRBY1o2OUt4NEE4Zmlsalln?oc=5",
+      "source": "The Media Line",
+      "date": "2026-11-24"
+    },
+    {
       "company": "Fractile",
       "valuation_m": 7000.0,
       "headline": "Fractile valued at $7 billion as UK government backs AI chip startup",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90M2tOdnJXdXZIeGtNVEpUd2lJUFd1SUVKODU4c3pvbF9BSndiVUZVcTRIRTM0OVVseTdWUk1zOTlQYXY5cWN3U2lsc2JHYW1nTU15ZVV2b1hhZUpfaVl1akg1dVp2RlJPVWY3REVHcWtWdw?oc=5",
       "source": "Crypto Briefing",
       "date": "2026-11-11"
+    },
+    {
+      "company": "Nuvacore",
+      "valuation_m": 2200.0,
+      "headline": "Chip Startup Nuvacore Valued at $2.2 Billion in Fundraising Push",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMlcxcGMycWN0b2xTT0JwRWhvTmJ1Z1ludDJiNlhpaGZBSXhvTTloUGJkbmhEMGhhenVTdE9qYk9QNjN1ZV9vVmFldUt2ZjB4V2FYNUg4WXl2am5GZXkyeWg3YmRaMXRzWjB2UVYyOTd1TUNmSzhZazBrU1VSQkFYMmZDYXhuOXJmZWZESUZ6Y21ndGQzWnVIbUVyd3Rmc3lPaWxTNEtzVmZkcUN1RlFWbVVoNmg?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-11-30"
     },
     {
       "company": "Bulgaria’s first unicorn Payhawk",
@@ -42,12 +50,12 @@
       "date": "2026-11-18"
     },
     {
-      "company": "Wabi",
-      "valuation_m": 1250.0,
-      "headline": "Wabi, the AI agent that builds mini apps, now valued at $1.25B after latest round",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdlU2bk9SZ1JlWlQ4eHYzb2F4ZFlUWEttQ1hnSW1WSF9IdHhrcUc2c0VzNFBnQnV2ZHQwOFhWVncxWU5uMDNNb1M5MHVTOE93OXdWQXRPOXJJVDZmLWw4T2tERUtUeVlWSlRuc0pRZGxERWJ2VXd1OFNuaGpWSHJnck00c1JrdkJXLXdMUElTSzlBR0ZTNlk1a3BXYllyRGtsYlM4R2tRUVJCbk9kNnNtVGwwbw?oc=5",
-      "source": "TechCrunch",
-      "date": "2026-10-29"
+      "company": "Riverlane",
+      "valuation_m": 1200.0,
+      "headline": "量子纠错公司Riverlane完成1.4亿美元D轮融资，估值超12亿美元",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYMXV4NjM5SlJjSk1CbG9QZDNUWkFwVDFGeEZLRVNYMWxhU1dPbEJNUHRWYmItVDQ2ekxLblJwUkYtTHh1SllzclA1X1IwVmpmN1BCWXRkdGZud2RWM3I4YWplT3lpZXM?oc=5",
+      "source": "TradingView",
+      "date": "2026-11-30"
     },
     {
       "company": "Corma",
@@ -55,7 +63,7 @@
       "headline": "Cybersecurity AI startup Corma valued at $1 billion after raising $125 million",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZzBwelBuMjZtR0JiSVVYR3plXzJ2UDE3bFA2TFpOVGF5aGF5X0N2XzFJQW5GWi1CMVdfM2xiZk5fMFJmcnRLMUxPMTdSMEtSQk5XMXlVSnZPbnpCcnRuQnNpWEZ4YjVzUVZyVWViTDhEbG43dWhhMW1BMDB2YjNvbXZMTlVsV2piRnBV?oc=5",
       "source": "Mezha.net",
-      "date": "2026-11-16"
+      "date": "2026-11-17"
     }
   ],
   "valuation_jumps": [
@@ -69,13 +77,13 @@
       "date": "2026-11-10"
     },
     {
-      "company": "Cyera",
-      "current_m": 12000.0,
-      "detected_m": 20000.0,
-      "headline": "Cyber startup Cyera eyes $20 billion valuation in new funding talks",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5xLUpCMU1SeG1wTHlDdktUNDRQaElMM3JDR2swUUp5d3pHVzdyeFVreXd1MEJfeVlwdnhJb2hCekU0My1SdkxMXzRSMUhvNFVsV25fX0pYUDJGWnBGdEZIY3lnWEVWZ1U?oc=5",
-      "source": "CTech",
-      "date": "2026-10-30"
+      "company": "Cognition AI",
+      "current_m": 26000.0,
+      "detected_m": 48000.0,
+      "headline": "Cognition AI raises $2 billion at $48 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3hsV1U1MTdYTkgwaHJhanppVTU1cUZVLW94amhlM3liQjE1SUVFdnJtRFlvcExWRkI5RURMMllzd1djSlhUT09VTGotRHhFZm1NTmdDTXpEYmdNaVhITU1STXdTSVE3NlhQVVAySTE1WUVhXzZSZzdSUl9DRVlmVWVpaEl0cXR5ZzBjYUZlaDRzbkVfSFllNVJEOWlHQQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-09-08"
     },
     {
       "company": "Shield AI",
