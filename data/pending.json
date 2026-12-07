@@ -18,6 +18,23 @@
       "founders": "Giancarlo Devasini, Raphael Nicolle"
     },
     {
+      "id": "wiki-6",
+      "source": "wiki",
+      "company": "Cognition",
+      "wikiLink": "https://en.wikipedia.org/wiki/Cognition",
+      "wikiSlug": "Cognition",
+      "description": "Artificial intelligence",
+      "valuation_str": "$78B",
+      "valuation_m": 78000.0,
+      "vc_raised": "—",
+      "lead_investors": "Founders: Scott Wu, Steven Hao, Walden Yan",
+      "country": "United States",
+      "unicorn_as_of": "December 2026",
+      "year": "2026",
+      "industry": "AI/ML",
+      "founders": "Scott Wu, Steven Hao, Walden Yan"
+    },
+    {
       "id": "wiki-96",
       "source": "wiki",
       "company": "TypeSafe AI",
@@ -356,7 +373,7 @@
         "founders": "Eric Glyman, Karim Atiyeh, Gene Lee"
       },
       "proposed": {
-        "id": "wiki-7",
+        "id": "wiki-8",
         "source": "wiki",
         "company": "Ramp",
         "wikiLink": "https://en.wikipedia.org/wiki/Ramp_(company)",
@@ -371,49 +388,6 @@
         "year": "2026",
         "industry": "Fintech",
         "founders": "Eric Glyman, Karim Atiyeh, Gene Lee"
-      }
-    },
-    {
-      "company": "Cognition AI",
-      "changes": {
-        "valuation_m": {
-          "from": 26000.0,
-          "to": 48000.0
-        }
-      },
-      "current": {
-        "id": "wiki-58",
-        "source": "wiki",
-        "company": "Cognition AI",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cognition_AI",
-        "wikiSlug": "Cognition_AI",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$26B",
-        "valuation_m": 26000,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Scott Wu, Steven Hao, Walden Yan",
-        "country": "United States",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "AI/ML",
-        "founders": "Scott Wu, Steven Hao, Walden Yan"
-      },
-      "proposed": {
-        "id": "wiki-8",
-        "source": "wiki",
-        "company": "Cognition AI",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cognition_AI",
-        "wikiSlug": "Cognition_AI",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$48B",
-        "valuation_m": 48000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Scott Wu, Steven Hao, Walden Yan",
-        "country": "United States",
-        "unicorn_as_of": "September 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "Scott Wu, Steven Hao, Walden Yan"
       }
     },
     {
@@ -703,6 +677,92 @@
       }
     },
     {
+      "company": "Helsing",
+      "changes": {
+        "valuation_m": {
+          "from": 18000.0,
+          "to": 14000.0
+        }
+      },
+      "current": {
+        "id": "wiki-35",
+        "source": "wiki",
+        "company": "Helsing",
+        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
+        "wikiSlug": "Helsing_(company)",
+        "description": "Defense",
+        "valuation_str": "$18.0B",
+        "valuation_m": 18000,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
+        "country": "Germany",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "Aerospace/Defense",
+        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+      },
+      "proposed": {
+        "id": "wiki-38",
+        "source": "wiki",
+        "company": "Helsing",
+        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
+        "wikiSlug": "Helsing_(company)",
+        "description": "Defense",
+        "valuation_str": "$14B",
+        "valuation_m": 14000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
+        "country": "Germany",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "Aerospace/Defense",
+        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+      }
+    },
+    {
+      "company": "Mistral AI",
+      "changes": {
+        "valuation_m": {
+          "from": 24000.0,
+          "to": 14000.0
+        }
+      },
+      "current": {
+        "id": "wiki-33",
+        "source": "wiki",
+        "company": "Mistral AI",
+        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
+        "wikiSlug": "Mistral_AI",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$24.0B",
+        "valuation_m": 24000,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
+        "country": "France",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "AI/ML",
+        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+      },
+      "proposed": {
+        "id": "wiki-36",
+        "source": "wiki",
+        "company": "Mistral AI",
+        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
+        "wikiSlug": "Mistral_AI",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$14B",
+        "valuation_m": 14000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
+        "country": "France",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "AI/ML",
+        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+      }
+    },
+    {
       "company": "Xiaohongshu",
       "changes": {
         "valuation_m": {
@@ -750,92 +810,6 @@
       }
     },
     {
-      "company": "Mistral AI",
-      "changes": {
-        "valuation_m": {
-          "from": 24000.0,
-          "to": 14000.0
-        }
-      },
-      "current": {
-        "id": "wiki-33",
-        "source": "wiki",
-        "company": "Mistral AI",
-        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
-        "wikiSlug": "Mistral_AI",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$24.0B",
-        "valuation_m": 24000,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
-        "country": "France",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "AI/ML",
-        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
-      },
-      "proposed": {
-        "id": "wiki-36",
-        "source": "wiki",
-        "company": "Mistral AI",
-        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
-        "wikiSlug": "Mistral_AI",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$14B",
-        "valuation_m": 14000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
-        "country": "France",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "AI/ML",
-        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
-      }
-    },
-    {
-      "company": "Helsing",
-      "changes": {
-        "valuation_m": {
-          "from": 18000.0,
-          "to": 14000.0
-        }
-      },
-      "current": {
-        "id": "wiki-35",
-        "source": "wiki",
-        "company": "Helsing",
-        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
-        "wikiSlug": "Helsing_(company)",
-        "description": "Defense",
-        "valuation_str": "$18.0B",
-        "valuation_m": 18000,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
-        "country": "Germany",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "Aerospace/Defense",
-        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
-      },
-      "proposed": {
-        "id": "wiki-38",
-        "source": "wiki",
-        "company": "Helsing",
-        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
-        "wikiSlug": "Helsing_(company)",
-        "description": "Defense",
-        "valuation_str": "$14B",
-        "valuation_m": 14000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
-        "country": "Germany",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "Aerospace/Defense",
-        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
-      }
-    },
-    {
       "company": "NinjaOne",
       "changes": {
         "wikiLink": {
@@ -877,6 +851,50 @@
         "year": "2026",
         "industry": "SaaS/Enterprise",
         "founders": "Sal Sferlazza and Chris Matarese"
+      }
+    },
+    {
+      "company": "Cyera",
+      "changes": {
+        "country": {
+          "from": "United States and Israel",
+          "to": "United States and  Israel"
+        }
+      },
+      "current": {
+        "id": "pb-627",
+        "source": "pb",
+        "tier": "A",
+        "company": "Cyera",
+        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
+        "wikiSlug": "",
+        "description": "Developer of a holistic data storage and security platform designed to prevent breaches and catch data risks in an organization.",
+        "valuation_str": "$12B",
+        "valuation_m": 12000,
+        "vc_raised": "$1.7B",
+        "lead_investors": "Accel, Blackstone, Coatue Management, CyberStarts, Georgian, Greenoaks Capital Partners, Lightspeed Venture Partners, Sapphire Ventures, Sequoia Capital",
+        "country": "United States and Israel",
+        "unicorn_as_of": "April 2024",
+        "year": "2024",
+        "industry": "Cybersecurity",
+        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
+      },
+      "proposed": {
+        "id": "wiki-49",
+        "source": "wiki",
+        "company": "Cyera",
+        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
+        "wikiSlug": "Cyera",
+        "description": "Cybersecurity",
+        "valuation_str": "$12B",
+        "valuation_m": 12000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay",
+        "country": "United States and  Israel",
+        "unicorn_as_of": "June 2026",
+        "year": "2026",
+        "industry": "Cybersecurity",
+        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
       }
     },
     {
@@ -930,50 +948,6 @@
         "year": "2024",
         "industry": "Crypto/Web3",
         "founders": ""
-      }
-    },
-    {
-      "company": "Cyera",
-      "changes": {
-        "country": {
-          "from": "United States and Israel",
-          "to": "United States and  Israel"
-        }
-      },
-      "current": {
-        "id": "pb-627",
-        "source": "pb",
-        "tier": "A",
-        "company": "Cyera",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
-        "wikiSlug": "",
-        "description": "Developer of a holistic data storage and security platform designed to prevent breaches and catch data risks in an organization.",
-        "valuation_str": "$12B",
-        "valuation_m": 12000,
-        "vc_raised": "$1.7B",
-        "lead_investors": "Accel, Blackstone, Coatue Management, CyberStarts, Georgian, Greenoaks Capital Partners, Lightspeed Venture Partners, Sapphire Ventures, Sequoia Capital",
-        "country": "United States and Israel",
-        "unicorn_as_of": "April 2024",
-        "year": "2024",
-        "industry": "Cybersecurity",
-        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
-      },
-      "proposed": {
-        "id": "wiki-49",
-        "source": "wiki",
-        "company": "Cyera",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
-        "wikiSlug": "Cyera",
-        "description": "Cybersecurity",
-        "valuation_str": "$12B",
-        "valuation_m": 12000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay",
-        "country": "United States and  Israel",
-        "unicorn_as_of": "June 2026",
-        "year": "2026",
-        "industry": "Cybersecurity",
-        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
       }
     },
     {
@@ -1334,49 +1308,6 @@
       }
     },
     {
-      "company": "SambaNova",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
-          "to": "https://en.wikipedia.org/wiki/SambaNova"
-        }
-      },
-      "current": {
-        "id": "wiki-122",
-        "source": "wiki",
-        "company": "SambaNova",
-        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "April 2021",
-        "year": "2021",
-        "industry": "AI/ML",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-132",
-        "source": "wiki",
-        "company": "SambaNova",
-        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova",
-        "wikiSlug": "SambaNova",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "April 2021",
-        "year": "2021",
-        "industry": "AI/ML",
-        "founders": ""
-      }
-    },
-    {
       "company": "Ineffable Intelligence",
       "changes": {
         "wikiLink": {
@@ -1417,6 +1348,49 @@
         "year": "2026",
         "industry": "AI/ML",
         "founders": "David Silver"
+      }
+    },
+    {
+      "company": "SambaNova",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
+          "to": "https://en.wikipedia.org/wiki/SambaNova"
+        }
+      },
+      "current": {
+        "id": "wiki-122",
+        "source": "wiki",
+        "company": "SambaNova",
+        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "April 2021",
+        "year": "2021",
+        "industry": "AI/ML",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-132",
+        "source": "wiki",
+        "company": "SambaNova",
+        "wikiLink": "https://en.wikipedia.org/wiki/SambaNova",
+        "wikiSlug": "SambaNova",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "April 2021",
+        "year": "2021",
+        "industry": "AI/ML",
+        "founders": ""
       }
     },
     {
@@ -2031,49 +2005,6 @@
       }
     },
     {
-      "company": "MindMaze",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/MindMaze",
-          "to": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1"
-        }
-      },
-      "current": {
-        "id": "wiki-535",
-        "source": "wiki",
-        "company": "MindMaze",
-        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze",
-        "wikiSlug": "",
-        "description": "",
-        "valuation_str": "$1B",
-        "valuation_m": 1000.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Switzerland",
-        "unicorn_as_of": "February 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-562",
-        "source": "wiki",
-        "company": "MindMaze",
-        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "",
-        "valuation_str": "$1B",
-        "valuation_m": 1000.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Switzerland",
-        "unicorn_as_of": "February 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": ""
-      }
-    },
-    {
       "company": "Dash0",
       "changes": {
         "founders": {
@@ -2163,6 +2094,96 @@
         "industry": "Cybersecurity",
         "founders": "Feross Aboukhadijeh"
       }
+    },
+    {
+      "company": "Moka",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/Moka",
+          "to": "https://en.wikipedia.org/wiki/Moka,_Mauritius"
+        }
+      },
+      "current": {
+        "id": "wiki-539",
+        "source": "wiki",
+        "company": "Moka",
+        "wikiLink": "https://en.wikipedia.org/wiki/Moka",
+        "wikiSlug": "",
+        "description": "Human resource management",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "China",
+        "unicorn_as_of": "November 2021",
+        "year": "2021",
+        "industry": "Other",
+        "founders": "",
+        "companyZh": "Moka",
+        "pinyinInitial": "M"
+      },
+      "proposed": {
+        "id": "wiki-566",
+        "source": "wiki",
+        "company": "Moka",
+        "wikiLink": "https://en.wikipedia.org/wiki/Moka,_Mauritius",
+        "wikiSlug": "Moka,_Mauritius",
+        "description": "Human resource management",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "China",
+        "unicorn_as_of": "November 2021",
+        "year": "2021",
+        "industry": "Other",
+        "founders": "",
+        "companyZh": "Moka",
+        "pinyinInitial": "M"
+      }
+    },
+    {
+      "company": "MindMaze",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/MindMaze",
+          "to": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "wiki-535",
+        "source": "wiki",
+        "company": "MindMaze",
+        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze",
+        "wikiSlug": "",
+        "description": "",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Switzerland",
+        "unicorn_as_of": "February 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-562",
+        "source": "wiki",
+        "company": "MindMaze",
+        "wikiLink": "https://en.wikipedia.org/wiki/MindMaze_(company)?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Switzerland",
+        "unicorn_as_of": "February 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": ""
+      }
     }
   ],
   "removals": [
@@ -2199,6 +2220,23 @@
       "year": "2025",
       "industry": "AI/ML",
       "founders": "Jeff Bezos, Vik Bajaj"
+    },
+    {
+      "id": "wiki-58",
+      "source": "wiki",
+      "company": "Cognition AI",
+      "wikiLink": "https://en.wikipedia.org/wiki/Cognition_AI",
+      "wikiSlug": "Cognition_AI",
+      "description": "Artificial Intelligence",
+      "valuation_str": "$26B",
+      "valuation_m": 26000,
+      "vc_raised": "—",
+      "lead_investors": "Founders: Scott Wu, Steven Hao, Walden Yan",
+      "country": "United States",
+      "unicorn_as_of": "September 2025",
+      "year": "2025",
+      "industry": "AI/ML",
+      "founders": "Scott Wu, Steven Hao, Walden Yan"
     },
     {
       "id": "wiki-27",
@@ -2269,5 +2307,5 @@
       "founders": ""
     }
   ],
-  "generated_at": "2026-11-30T20:49:06Z"
+  "generated_at": "2026-12-07T21:24:30Z"
 }

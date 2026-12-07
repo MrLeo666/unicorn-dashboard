@@ -60,6 +60,16 @@
     "founders": "Nikolay Storonsky, Vlad Yatsenko"
   },
   {
+    "company": "Cognition",
+    "wikiLink": "https://en.wikipedia.org/wiki/Cognition",
+    "valuation_b": 78.0,
+    "valuation_str": "$78B",
+    "valuation_date": "December 2026",
+    "industry_raw": "Artificial intelligence",
+    "country": "United States",
+    "founders": "Scott Wu, Steven Hao, Walden Yan"
+  },
+  {
     "company": "Anduril Industries",
     "wikiLink": "https://en.wikipedia.org/wiki/Anduril_Industries",
     "valuation_b": 61.0,
@@ -78,16 +88,6 @@
     "industry_raw": "Financial technology",
     "country": "United States",
     "founders": "Eric Glyman, Karim Atiyeh, Gene Lee"
-  },
-  {
-    "company": "Cognition AI",
-    "wikiLink": "https://en.wikipedia.org/wiki/Cognition_AI",
-    "valuation_b": 48.0,
-    "valuation_str": "$48B",
-    "valuation_date": "September 2026",
-    "industry_raw": "Artificial Intelligence",
-    "country": "United States",
-    "founders": "Scott Wu, Steven Hao, Walden Yan"
   },
   {
     "company": "Canva",
@@ -5661,7 +5661,7 @@
   },
   {
     "company": "Moka",
-    "wikiLink": "https://en.wikipedia.org/wiki/Moka",
+    "wikiLink": "https://en.wikipedia.org/wiki/Moka,_Mauritius",
     "valuation_b": 1.0,
     "valuation_str": "$1B",
     "valuation_date": "November 2021",

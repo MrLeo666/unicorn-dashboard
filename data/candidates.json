@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T20:52:57+00:00",
+  "generated_at": "2026-12-07T21:28:28+00:00",
   "new_candidates": [
     {
       "company": "German AI robotics startup",
@@ -10,20 +10,28 @@
       "date": "2026-11-12"
     },
     {
-      "company": "Decart’s Technology in Deal",
-      "valuation_m": 7500.0,
-      "headline": "Amazon To Acquire Israeli AI Startup Decart’s Technology in Deal Valued at $7.5 Billion",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzhnSldYMWdhNlpXMjI2MVJYOHFIZjZsSU5pSEhPdVJ4QmE5QWk4REFocDlwc3BIandaTjIwaThfc0YwLU1LQzdWeGJsRXhVWUE0SkMyS0dtejIzQzBxWnhKNHVtTVN1RzVnakxSOFRsR1FmSEtFSUFTWkJMYnpobWpINWp4VDN0TXM2YXhhdHVDTy1yRzByV0cyRWg2M252N0c3YVJmLTZISHRWbnRBY1o2OUt4NEE4Zmlsalln?oc=5",
-      "source": "The Media Line",
-      "date": "2026-11-24"
-    },
-    {
       "company": "Fractile",
       "valuation_m": 7000.0,
       "headline": "Fractile valued at $7 billion as UK government backs AI chip startup",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90M2tOdnJXdXZIeGtNVEpUd2lJUFd1SUVKODU4c3pvbF9BSndiVUZVcTRIRTM0OVVseTdWUk1zOTlQYXY5cWN3U2lsc2JHYW1nTU15ZVV2b1hhZUpfaVl1akg1dVp2RlJPVWY3REVHcWtWdw?oc=5",
       "source": "Crypto Briefing",
       "date": "2026-11-11"
+    },
+    {
+      "company": "Covenant",
+      "valuation_m": 4000.0,
+      "headline": "Defense tech startup Covenant valued at $4 billion - Bloomberg News",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPNzZwT1JiX19FY3FZbWEwWDBuTk9vQkFGWE9sSGVydkRoV016UV82aks3dmlUSTJ3ZDd0bVZpaDNxTWxCbnNtenZ5S0xvTEVleGZfaUhjUmg2eFU0dnNDb0lXQlBXLVQ1NF9PMUV0RHhGUlZXMHNfenZiZENfUUFvTENnS1Y0elBMZHNmUVZ6Sk9QQ2NEQ1Y5OFlYRjFHMkJRdzkxWnJsRE9jc2lieHpaRkJlLV81QVJXOUxVbTR5NVh2aGFlVGVCWTZURDJId28?oc=5",
+      "source": "TradingView",
+      "date": "2026-12-04"
+    },
+    {
+      "company": "Dyna Robotics",
+      "valuation_m": 3000.0,
+      "headline": "Dyna Robotics, the startup behind Din Tai Fung's napkin-folding robots, eyes $3 billion valuation",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnRUZjVOVXd6WUx0cTdzTmhPM18tU3FrV1NmampPemFnRE00X1NTVkpjeEJhdTMwdkZTMDVibWVfSy12RkR5VzExemczcGpaQk9FSkdMRWpzSXdHT3lYT3c4MmlpNUtwaGkzZ1ZCVkF6cFVLZTJwQTlON2NGTnk1ckZWc2FHWC1EUkN2cm9Ydw?oc=5",
+      "source": "Business Insider",
+      "date": "2026-12-02"
     },
     {
       "company": "Nuvacore",
@@ -42,12 +50,12 @@
       "date": "2026-11-18"
     },
     {
-      "company": "Variational",
-      "valuation_m": 1500.0,
-      "headline": "Variational Raises $110 Million in Series B at $1.5 Billion Valuation, Reaching Unicorn Status",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE12cWk3QVRWZ25xV3ktZFhiRjZxbGNBZzRnV0hOMk9sanI5TXl2WGhSQWx3RDk1UmxZRjFsZzZOU2N5X3hsM29LRmVBdnZSMkJSeE1VSw?oc=5",
-      "source": "bloomingbit",
-      "date": "2026-11-18"
+      "company": "Warsaw-Based Viktor",
+      "valuation_m": 2000.0,
+      "headline": "Warsaw-Based Viktor Raises $100M Series B at a $2B Valuation Ten Months After Launch",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQX1lBcTJwbEQ2dFkwV19aT0J4Ykh2UGRzRi1fOENKU2xHTEFueWJkWVpJWTI1OVlpQnpRY21kWlktNHpZbW5qd3FNcWwxUUpqdk9WU0tTZnpXTS1BUld3Nmo3blQtRVFVQW1sN1daMnRyT1NuYWUtYnVLbmRrUWFtRjFscktNcXJNc05FenJEc3JpSVB0b0VacG9NaHE1NVRSSk9RbnUtRzMwT0lrUmNySjln?oc=5",
+      "source": "The Recursive",
+      "date": "2026-12-07"
     },
     {
       "company": "Riverlane",
@@ -77,13 +85,31 @@
       "date": "2026-11-10"
     },
     {
-      "company": "Cognition AI",
-      "current_m": 26000.0,
-      "detected_m": 48000.0,
-      "headline": "Cognition AI raises $2 billion at $48 billion valuation",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPc3hsV1U1MTdYTkgwaHJhanppVTU1cUZVLW94amhlM3liQjE1SUVFdnJtRFlvcExWRkI5RURMMllzd1djSlhUT09VTGotRHhFZm1NTmdDTXpEYmdNaVhITU1STXdTSVE3NlhQVVAySTE1WUVhXzZSZzdSUl9DRVlmVWVpaEl0cXR5ZzBjYUZlaDRzbkVfSFllNVJEOWlHQQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-09-08"
+      "company": "Kalshi",
+      "current_m": 22000.0,
+      "detected_m": 40000.0,
+      "headline": "Kalshi raises $1B Series G at $40B valuation",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83M0EzaElIOEtzZl9JRVItZ3Q3NXNzZm42WVNGWkdHVzNoU2IxZ0RkaDdJY2YyTmVoN3hqeEpneTNNb1psbzNVUDJyRnVldWIxRHdibUVHUGl4b21uZjdjeE4wcllYdk15a21aRGdYOA?oc=5",
+      "source": "Kalshi News",
+      "date": "2026-10-29"
+    },
+    {
+      "company": "Cyera",
+      "current_m": 12000.0,
+      "detected_m": 20000.0,
+      "headline": "Cyera Reportedly Eyes $20B Valuation, Up 67% [2026]",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEtsek9iRFQxV25iT3lkaHFtMzVWZHVjOXVUQ20wWXhVM3JDdThaeG1IVkNqa3N4MWFKYXhkYmJYWERBaE9waTFmN3BMdTBwRUhCNk8xNmJwemdqbmptblN1dXJrVldIUi1Ed0JMWkF4R0h5SGZQbldhTjN6eFB0eTA0bTdkUQ?oc=5",
+      "source": "shattered.io",
+      "date": "2026-11-24"
+    },
+    {
+      "company": "Groq",
+      "current_m": 20000.0,
+      "detected_m": 8000.0,
+      "headline": "Nvidia-backed Groq seeks $8 billion valuation in new funding round - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnp5aXdCQ3k4OFZkWjVYX2p0QWVGQlhtRDFMUXJWdVdIc1hGTE1XSVJweVFTVmdGdTBvQjhYdk45MHFSS1phcE41amdLTmRDa2dES2JTOVhtTjg5V0sxc29fUklCUDItOV9NZmZHNUVLWnJzcFRaZ3dYS0QybVZiSVhSb3RDRHA3SEVhbUljX2hHRXdO?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-11-06"
     },
     {
       "company": "Shield AI",
