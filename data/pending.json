@@ -262,7 +262,11 @@
       "changes": {
         "valuation_m": {
           "from": 580000.0,
-          "to": 600000.0
+          "to": 400000.0
+        },
+        "founders": {
+          "from": "Zhang Yiming, Liang Rubo",
+          "to": "Zhang Yiming,Liang Rubo"
         }
       },
       "current": {
@@ -291,15 +295,15 @@
         "wikiLink": "https://en.wikipedia.org/wiki/ByteDance",
         "wikiSlug": "ByteDance",
         "description": "Internet",
-        "valuation_str": "$600B",
-        "valuation_m": 600000.0,
+        "valuation_str": "$400B",
+        "valuation_m": 400000.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Zhang Yiming, Liang Rubo",
+        "lead_investors": "Founders: Zhang Yiming,Liang Rubo",
         "country": "China",
-        "unicorn_as_of": "April 2026",
+        "unicorn_as_of": "November 2026",
         "year": "2026",
         "industry": "Other",
-        "founders": "Zhang Yiming, Liang Rubo",
+        "founders": "Zhang Yiming,Liang Rubo",
         "companyZh": "字节跳动",
         "pinyinInitial": "Z"
       }
@@ -583,53 +587,6 @@
       }
     },
     {
-      "company": "DJI",
-      "changes": {
-        "valuation_m": {
-          "from": 23000.0,
-          "to": 15000.0
-        }
-      },
-      "current": {
-        "id": "wiki-30",
-        "source": "wiki",
-        "company": "DJI",
-        "wikiLink": "https://en.wikipedia.org/wiki/DJI",
-        "wikiSlug": "DJI",
-        "description": "Technology",
-        "valuation_str": "$23B",
-        "valuation_m": 23000,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Frank Wang (Wang Tao)",
-        "country": "China",
-        "unicorn_as_of": "September 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": "Frank Wang (Wang Tao)",
-        "companyZh": "大疆",
-        "pinyinInitial": "D"
-      },
-      "proposed": {
-        "id": "wiki-32",
-        "source": "wiki",
-        "company": "DJI",
-        "wikiLink": "https://en.wikipedia.org/wiki/DJI",
-        "wikiSlug": "DJI",
-        "description": "Technology",
-        "valuation_str": "$15B",
-        "valuation_m": 15000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Frank Wang (Wang Tao)",
-        "country": "China",
-        "unicorn_as_of": "September 2016",
-        "year": "2016",
-        "industry": "Other",
-        "founders": "Frank Wang (Wang Tao)",
-        "companyZh": "大疆",
-        "pinyinInitial": "D"
-      }
-    },
-    {
       "company": "Applied Intuition",
       "changes": {
         "valuation_m": {
@@ -677,46 +634,50 @@
       }
     },
     {
-      "company": "Helsing",
+      "company": "DJI",
       "changes": {
         "valuation_m": {
-          "from": 18000.0,
-          "to": 14000.0
+          "from": 23000.0,
+          "to": 15000.0
         }
       },
       "current": {
-        "id": "wiki-35",
+        "id": "wiki-30",
         "source": "wiki",
-        "company": "Helsing",
-        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
-        "wikiSlug": "Helsing_(company)",
-        "description": "Defense",
-        "valuation_str": "$18.0B",
-        "valuation_m": 18000,
+        "company": "DJI",
+        "wikiLink": "https://en.wikipedia.org/wiki/DJI",
+        "wikiSlug": "DJI",
+        "description": "Technology",
+        "valuation_str": "$23B",
+        "valuation_m": 23000,
         "vc_raised": "—",
-        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
-        "country": "Germany",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "Aerospace/Defense",
-        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+        "lead_investors": "Founders: Frank Wang (Wang Tao)",
+        "country": "China",
+        "unicorn_as_of": "September 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": "Frank Wang (Wang Tao)",
+        "companyZh": "大疆",
+        "pinyinInitial": "D"
       },
       "proposed": {
-        "id": "wiki-38",
+        "id": "wiki-32",
         "source": "wiki",
-        "company": "Helsing",
-        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
-        "wikiSlug": "Helsing_(company)",
-        "description": "Defense",
-        "valuation_str": "$14B",
-        "valuation_m": 14000.0,
+        "company": "DJI",
+        "wikiLink": "https://en.wikipedia.org/wiki/DJI",
+        "wikiSlug": "DJI",
+        "description": "Technology",
+        "valuation_str": "$15B",
+        "valuation_m": 15000.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
-        "country": "Germany",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "Aerospace/Defense",
-        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+        "lead_investors": "Founders: Frank Wang (Wang Tao)",
+        "country": "China",
+        "unicorn_as_of": "September 2016",
+        "year": "2016",
+        "industry": "Other",
+        "founders": "Frank Wang (Wang Tao)",
+        "companyZh": "大疆",
+        "pinyinInitial": "D"
       }
     },
     {
@@ -760,6 +721,49 @@
         "year": "2025",
         "industry": "AI/ML",
         "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+      }
+    },
+    {
+      "company": "Helsing",
+      "changes": {
+        "valuation_m": {
+          "from": 18000.0,
+          "to": 14000.0
+        }
+      },
+      "current": {
+        "id": "wiki-35",
+        "source": "wiki",
+        "company": "Helsing",
+        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
+        "wikiSlug": "Helsing_(company)",
+        "description": "Defense",
+        "valuation_str": "$18.0B",
+        "valuation_m": 18000,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
+        "country": "Germany",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "Aerospace/Defense",
+        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+      },
+      "proposed": {
+        "id": "wiki-38",
+        "source": "wiki",
+        "company": "Helsing",
+        "wikiLink": "https://en.wikipedia.org/wiki/Helsing_(company)",
+        "wikiSlug": "Helsing_(company)",
+        "description": "Defense",
+        "valuation_str": "$14B",
+        "valuation_m": 14000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Torsten Reil, Gundbert Scherf, Niklas Köhler",
+        "country": "Germany",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "Aerospace/Defense",
+        "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
       }
     },
     {
@@ -854,50 +858,6 @@
       }
     },
     {
-      "company": "Cyera",
-      "changes": {
-        "country": {
-          "from": "United States and Israel",
-          "to": "United States and  Israel"
-        }
-      },
-      "current": {
-        "id": "pb-627",
-        "source": "pb",
-        "tier": "A",
-        "company": "Cyera",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
-        "wikiSlug": "",
-        "description": "Developer of a holistic data storage and security platform designed to prevent breaches and catch data risks in an organization.",
-        "valuation_str": "$12B",
-        "valuation_m": 12000,
-        "vc_raised": "$1.7B",
-        "lead_investors": "Accel, Blackstone, Coatue Management, CyberStarts, Georgian, Greenoaks Capital Partners, Lightspeed Venture Partners, Sapphire Ventures, Sequoia Capital",
-        "country": "United States and Israel",
-        "unicorn_as_of": "April 2024",
-        "year": "2024",
-        "industry": "Cybersecurity",
-        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
-      },
-      "proposed": {
-        "id": "wiki-49",
-        "source": "wiki",
-        "company": "Cyera",
-        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
-        "wikiSlug": "Cyera",
-        "description": "Cybersecurity",
-        "valuation_str": "$12B",
-        "valuation_m": 12000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay",
-        "country": "United States and  Israel",
-        "unicorn_as_of": "June 2026",
-        "year": "2026",
-        "industry": "Cybersecurity",
-        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
-      }
-    },
-    {
       "company": "Tether",
       "changes": {
         "valuation_m": {
@@ -948,6 +908,50 @@
         "year": "2024",
         "industry": "Crypto/Web3",
         "founders": ""
+      }
+    },
+    {
+      "company": "Cyera",
+      "changes": {
+        "country": {
+          "from": "United States and Israel",
+          "to": "United States and  Israel"
+        }
+      },
+      "current": {
+        "id": "pb-627",
+        "source": "pb",
+        "tier": "A",
+        "company": "Cyera",
+        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
+        "wikiSlug": "",
+        "description": "Developer of a holistic data storage and security platform designed to prevent breaches and catch data risks in an organization.",
+        "valuation_str": "$12B",
+        "valuation_m": 12000,
+        "vc_raised": "$1.7B",
+        "lead_investors": "Accel, Blackstone, Coatue Management, CyberStarts, Georgian, Greenoaks Capital Partners, Lightspeed Venture Partners, Sapphire Ventures, Sequoia Capital",
+        "country": "United States and Israel",
+        "unicorn_as_of": "April 2024",
+        "year": "2024",
+        "industry": "Cybersecurity",
+        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
+      },
+      "proposed": {
+        "id": "wiki-49",
+        "source": "wiki",
+        "company": "Cyera",
+        "wikiLink": "https://en.wikipedia.org/wiki/Cyera",
+        "wikiSlug": "Cyera",
+        "description": "Cybersecurity",
+        "valuation_str": "$12B",
+        "valuation_m": 12000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay",
+        "country": "United States and  Israel",
+        "unicorn_as_of": "June 2026",
+        "year": "2026",
+        "industry": "Cybersecurity",
+        "founders": "Yotam Segev, Tamar Bar-Ilan, and Yonatan Itay"
       }
     },
     {
@@ -1308,49 +1312,6 @@
       }
     },
     {
-      "company": "Ineffable Intelligence",
-      "changes": {
-        "wikiLink": {
-          "from": "",
-          "to": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1"
-        }
-      },
-      "current": {
-        "id": "admin-989",
-        "source": "admin",
-        "company": "Ineffable Intelligence",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: David Silver",
-        "country": "United Kingdom",
-        "unicorn_as_of": "April 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "David Silver",
-        "wikiLink": "",
-        "wikiSlug": ""
-      },
-      "proposed": {
-        "id": "wiki-130",
-        "source": "wiki",
-        "company": "Ineffable Intelligence",
-        "wikiLink": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "Artificial intelligence",
-        "valuation_str": "$5.1B",
-        "valuation_m": 5100.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: David Silver",
-        "country": "United Kingdom",
-        "unicorn_as_of": "April 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "David Silver"
-      }
-    },
-    {
       "company": "SambaNova",
       "changes": {
         "wikiLink": {
@@ -1391,6 +1352,49 @@
         "year": "2021",
         "industry": "AI/ML",
         "founders": ""
+      }
+    },
+    {
+      "company": "Ineffable Intelligence",
+      "changes": {
+        "wikiLink": {
+          "from": "",
+          "to": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "admin-989",
+        "source": "admin",
+        "company": "Ineffable Intelligence",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: David Silver",
+        "country": "United Kingdom",
+        "unicorn_as_of": "April 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": "David Silver",
+        "wikiLink": "",
+        "wikiSlug": ""
+      },
+      "proposed": {
+        "id": "wiki-130",
+        "source": "wiki",
+        "company": "Ineffable Intelligence",
+        "wikiLink": "https://en.wikipedia.org/wiki/Ineffable_Intelligence?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Artificial intelligence",
+        "valuation_str": "$5.1B",
+        "valuation_m": 5100.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: David Silver",
+        "country": "United Kingdom",
+        "unicorn_as_of": "April 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": "David Silver"
       }
     },
     {
@@ -1657,49 +1661,6 @@
       }
     },
     {
-      "company": "Wayflyer",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/Wayflyer",
-          "to": ""
-        }
-      },
-      "current": {
-        "id": "wiki-331",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
-        "wikiSlug": "Wayflyer",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-349",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
-        "founders": ""
-      }
-    },
-    {
       "company": "Varda",
       "changes": {
         "valuation_m": {
@@ -1741,6 +1702,49 @@
         "unicorn_as_of": "January 2026",
         "year": "2026",
         "industry": "Aerospace/Defense",
+        "founders": ""
+      }
+    },
+    {
+      "company": "Wayflyer",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/Wayflyer",
+          "to": ""
+        }
+      },
+      "current": {
+        "id": "wiki-331",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
+        "wikiSlug": "Wayflyer",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-349",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
         "founders": ""
       }
     },
@@ -1919,49 +1923,6 @@
       }
     },
     {
-      "company": "HappyRobot",
-      "changes": {
-        "wikiLink": {
-          "from": "",
-          "to": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1"
-        }
-      },
-      "current": {
-        "id": "admin-992",
-        "source": "admin",
-        "company": "HappyRobot",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$1.2B",
-        "valuation_m": 1200.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "August 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "",
-        "wikiLink": "",
-        "wikiSlug": ""
-      },
-      "proposed": {
-        "id": "wiki-459",
-        "source": "wiki",
-        "company": "HappyRobot",
-        "wikiLink": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$1.2B",
-        "valuation_m": 1200.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "August 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": ""
-      }
-    },
-    {
       "company": "Mindtickle",
       "changes": {
         "wikiLink": {
@@ -2005,51 +1966,46 @@
       }
     },
     {
-      "company": "Dash0",
+      "company": "HappyRobot",
       "changes": {
-        "founders": {
-          "from": "",
-          "to": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
-        },
         "wikiLink": {
           "from": "",
-          "to": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1"
+          "to": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1"
         }
       },
       "current": {
-        "id": "pb-928",
-        "source": "pb",
-        "tier": "B",
-        "company": "Dash0",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Developer of an observability software designed to foster decision-making and improve performance.",
-        "valuation_str": "$1.0B",
-        "valuation_m": 1000.0,
-        "vc_raised": "$154.4M",
-        "lead_investors": "Accel, Balderton Capital, Cherry Ventures",
+        "id": "admin-992",
+        "source": "admin",
+        "company": "HappyRobot",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$1.2B",
+        "valuation_m": 1200.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
         "country": "United States",
-        "unicorn_as_of": "March 2026",
+        "unicorn_as_of": "August 2026",
         "year": "2026",
-        "industry": "SaaS/Enterprise",
-        "founders": ""
+        "industry": "AI/ML",
+        "founders": "",
+        "wikiLink": "",
+        "wikiSlug": ""
       },
       "proposed": {
-        "id": "wiki-508",
+        "id": "wiki-459",
         "source": "wiki",
-        "company": "Dash0",
-        "wikiLink": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1",
+        "company": "HappyRobot",
+        "wikiLink": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1",
         "wikiSlug": "",
-        "description": "Software as a service",
-        "valuation_str": "$1B",
-        "valuation_m": 1000.0,
+        "description": "Artificial Intelligence",
+        "valuation_str": "$1.2B",
+        "valuation_m": 1200.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic",
+        "lead_investors": "—",
         "country": "United States",
-        "unicorn_as_of": "March 2026",
+        "unicorn_as_of": "August 2026",
         "year": "2026",
-        "industry": "SaaS/Enterprise",
-        "founders": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
+        "industry": "AI/ML",
+        "founders": ""
       }
     },
     {
@@ -2184,6 +2140,54 @@
         "industry": "Other",
         "founders": ""
       }
+    },
+    {
+      "company": "Dash0",
+      "changes": {
+        "founders": {
+          "from": "",
+          "to": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
+        },
+        "wikiLink": {
+          "from": "",
+          "to": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "pb-928",
+        "source": "pb",
+        "tier": "B",
+        "company": "Dash0",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Developer of an observability software designed to foster decision-making and improve performance.",
+        "valuation_str": "$1.0B",
+        "valuation_m": 1000.0,
+        "vc_raised": "$154.4M",
+        "lead_investors": "Accel, Balderton Capital, Cherry Ventures",
+        "country": "United States",
+        "unicorn_as_of": "March 2026",
+        "year": "2026",
+        "industry": "SaaS/Enterprise",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-508",
+        "source": "wiki",
+        "company": "Dash0",
+        "wikiLink": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Software as a service",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic",
+        "country": "United States",
+        "unicorn_as_of": "March 2026",
+        "year": "2026",
+        "industry": "SaaS/Enterprise",
+        "founders": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
+      }
     }
   ],
   "removals": [
@@ -2307,5 +2311,5 @@
       "founders": ""
     }
   ],
-  "generated_at": "2026-12-07T21:24:30Z"
+  "generated_at": "2026-12-15T04:29:08Z"
 }

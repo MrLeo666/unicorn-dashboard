@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:28:25+00:00",
+  "generated_at": "2026-12-15T04:32:53+00:00",
   "news": {
     "SpaceX": [
       {
@@ -9,19 +9,25 @@
         "date": "2026-11-14"
       },
       {
-        "title": "SpaceX and Tesla terminate merger talks after valuation clash",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNYVJCMHY5Q19qWEJ1ZHQyQjZZeUlOdWFOdXVVNDUxbTJlRlp4Q0hCSWctcWc4S0s2a05wRVAyUllhV19mbnNIMEZqajZSQ0JpYThqalduWTJNbHE4NnpKMldPbmh6OEREQnRNcTNaRzc2SmFkT2xjWTRRWjNMQTZlb2JR?oc=5",
-        "source": "CNBC",
-        "date": "2026-12-07"
-      },
-      {
         "title": "Starship's Thirteenth Flight Test",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41MGFNdXBjRXNHRjlCY21CWXJNYVBNdGwzdnE2RWlzeDJ3dGw1SG41MkQyS0ZrZklJekZRejIzRzREZmhkd3Fwc3J6RUxhTUNvMi1VWjF6TndQSkN1c0tN?oc=5",
         "source": "SpaceX",
         "date": "2026-07-24"
+      },
+      {
+        "title": "Starship Flight 14",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpYThOaTctbk9jeFBjOFJYamJqaEFqZEwzd3lVV1NRSHNZN3BzMms0NGNLeHJYY24xR3VOTFZYZl81OFFXVmpENkNrckNXeVo2N2JJVkdBd3VTSGh2SDhZ?oc=5",
+        "source": "SpaceX",
+        "date": "2026-09-28"
       }
     ],
     "OpenAI": [
+      {
+        "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8xSEIwcG4ycnFXZUJOQmVkYWxsX2lMbngyQ1FtbWo1VzFwRWczWWhVMHktaksyZXgxQTFBbXF4T1RyVkNETjJXYTZseHZlSUNmdEZVaTJSLTVkdXFiVTNFNTlIbFpfZ3FmcC1QdjF5NDVic2ZLdU45eGN3?oc=5",
+        "source": "OpenAI",
+        "date": "2026-12-05"
+      },
       {
         "title": "Securing our frontier model training environment",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5EQVY3Q0FYVVg3MU1JeDdHREJsV1RqbTFIdG03VWN2NWhGdFNwczlRdkV5ME9FOWRnWmdxMHZFYXJTc0haNXg0RnRzSVhSMzhqVHNfVVZKWWNMNWQ1RDZkVFhpRWVCcVVzYWFlQ1k1b29USEIyVFRGTDlZbk9hUkU?oc=5",
@@ -29,36 +35,30 @@
         "date": "2026-10-23"
       },
       {
-        "title": "Introducing Businesses in ChatGPT",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QWl94aW1pbWMtLVFmMnN6d3NRdk5zOGFhNUNYVUJ4dkZtaG14dnpwQ1F3blgzN2hvTm5DeHV4cXV3dVdfS3JxbDVVb21MMG9sWG0tS2NYNUJTREIyYTVGNmFFdTZEdzQ?oc=5",
+        "title": "Setting a new standard for responsible AI infrastructure",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOWU1BMzlFdFJuSkVOZ2NhZFZ3X2htODljLWJUdXV2VXR2NVZkQTlLRUxhVTdWbjdtNDB3eTRkVjh1amVoRVhfRkxnY2ZiVGJJOEpSd29kMk9UanVYQzBpeVRObkg4bWdBQXRhYlZLcFpTTk5VWDlCT0hNQnhTVXRHcU5B?oc=5",
         "source": "OpenAI",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Perplexity and Intelligence",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE96Sm1EaVlsMHctNGtBMDBYdVRreWpySVdVS1RhSVZCUzk3enZHQmlIS3lWY2Rmajh2Q3RNZWU2RDEwc3ZEX2tONEpsbEN6RXowZk1ySVdaWXVVR09jX21aelV6UQ?oc=5",
-        "source": "OpenAI",
-        "date": "2026-11-22"
+        "date": "2026-11-05"
       }
     ],
     "Anthropic": [
       {
-        "title": "Investigating unintended model actions in our evaluations and internal use",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5fZEVTbmhab3RBQ25rOVd6cDg2akF0NlUwbVJnM1RjalBjd2ZlYWd5Q25UU2I3TjNUTno3WERteFQyTGtBb1UxTmZtOHpTZFZpbC1LMlFyMXVsbS1kWDUwVHM3aGtSWjA1c3FMU3JVcjZrRDZtQlViT3hEd1ZGQQ?oc=5",
+        "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE90X09tUXlQQnU2emdNdXcycE5xWHVBTDV3aWdtZ1o2VWcxWTVGSk4tTnphU2ltTVVBZmZWbnlraGdSRTdyelNvTEd0M0ZhelpONmVRaHl3alkxUmpmS3p2WUNYQlB5VGZhVkFB?oc=5",
         "source": "Anthropic",
-        "date": "2026-10-09"
-      },
-      {
-        "title": "How employment is changing at Anthropic",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1mOWJENVFMYm9BOWdRbjJXSllRMVJ3ZXh6RkMwQmJlWElqUU9TTENEamlIanRkSXE4UnRaRDROSnZNTXBGM0NoVGNDWkpXZEtrUHRzdlFNSEhVVjBjalloX1ZTQm5LX2RKRXc?oc=5",
-        "source": "Anthropic",
-        "date": "2026-10-16"
+        "date": "2026-12-05"
       },
       {
         "title": "An update on independent evaluators",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8zZVFudWFYcC04RHNOZHI0cGhuSXBUTlk2RWZsUnFkY2MzeWZRY0NVaV9OSTJHbDVkc3BBTHBWd1FKUDVCbjdYLTQtN2tGNUZXdnFYRmt2OUZTTzRoRVZNeWNteUE1Vy1DSXBGTTUxSFJqVmRf?oc=5",
         "source": "Anthropic",
         "date": "2026-10-15"
+      },
+      {
+        "title": "Introducing Claude Sonnet 5",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE94UjQ1SEhHSWRtZUVlMlZDdHJBbDU1aEFlbzJpV3A1V19NVF9sLVNnbjlkSEcwMV9vZTBUZ0dGdUFybWhHRmRkUVlyVzFTdWo3aFlIaU5wbzlOZw?oc=5",
+        "source": "Anthropic",
+        "date": "2026-06-30"
       }
     ],
     "ByteDance": [
@@ -69,36 +69,36 @@
         "date": "2026-08-06"
       },
       {
-        "title": "Motion Picture Association Inks AI IP Protection Deal With ByteDance",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOSzllaWxyLWtoMkR4UWt1YWwxQXNZdlp0TDRsUkhrY0FWcmpQaXVHcTNncndrTjUyb2w5MXh3SlM0TEhRNVJKY3liVUxzN3lxa0UxQ05WcHNvM2h5VHh4Ri1nOUIyQkdlT05yVlY5dWxYWkp6U3laTGFVeUJSc19GYXBWbEgxa0hPclowb0ZwN2k0RHd5bThBY2hvU0J6SzhHd25Yd195Yw?oc=5",
-        "source": "The Hollywood Reporter",
-        "date": "2026-08-17"
+        "title": "ByteDance in Talks to Secure MediaTek AI Chips for Data Centers",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaFlzZWE3cWRERDdpeHZBaFdCbFEtYkpCOUFaamFJNURYQmNVWExxWnQ2NmNHRUIwXzR1dFgzaVhOUnZkS25yQk1Sd3VvTDFTQnFlSlN5YzI0Q210bGVuS0NhZkFFRDJvU08wSjRqNEdxZXhtVVhYZTRaTGEybmxBWjgxUGNKMjZoclhLTDFSYnFGQlluaTdabW1hQjV4a1RORTRUbkxvdjFUQ256c2JGR0pvcnk?oc=5",
+        "source": "Bloomberg.com",
+        "date": "2026-10-14"
       },
       {
-        "title": "Ex-ByteDance Intern’s $200 Million AI Lab Takes On Fei-Fei Li",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYmxNSDJKd291YV9NdF92WklnaEZlcExmeVQzdWtlczVIcGRZXzRkZU9XUDdDZkNpb0JnUkYtNGxHdmtWbDdoODRmeTRuVF9YT1Y1MFRZNzhnSUlhbjVtbFU2dzhXcW5aemNHb0ladkhvY3ZMRlRnTi0wMmhsVEZlZFRRS1VKS2MzMmo1ODVmM2pMMk5PQXlZNHRtTUg5dDlfS3FzUUFudi1weTdLM21aZQ?oc=5",
-        "source": "Bloomberg.com",
-        "date": "2026-10-08"
+        "title": "Seed News",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONVNNUXc5WjJZclduQkg1YXAtdGh3Sl9LQkVQTXVFMXFiLVdCVlFVR2xsZDVLdV9TY2E1NTJ4dDA0ZXFGZ0JfRGd4SFhJSHIwN01xZjZEdUNOZ1VVeklOMThQUFJlWFNmcDNRb0stdmI5RW5aQjcxbm8wMHBVMHFTSjk3U0thelFULTZmRTRnUGpvYXZwa0p4SUZOcnlXeHQwQ2QwZ3NzOHppa21iSWhqdE45WHJDRWFkY0FGMw?oc=5",
+        "source": "ByteDance Seed",
+        "date": "2026-07-07"
       }
     ],
     "Stripe": [
       {
         "title": "Production-grade AI agents for financial compliance: Lessons from Stripe | Amazon Web Services",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOFF0cUlscmRyQ282ZVI5REtKRFBYc1ZVS1VVLURTdmc5UU9vajdxZTZxTnVVS3NjbVhSZmhQcGMxZ0tyRVdkeE5vbU5MT2swN1d2Mk5Hb0pINE1tM1V0WGpMZFlwcjBqaUl2QmlVXzNGQUxNYm1NV1BJSTU4cGFoQnd5Y3lLbTJCS1FodTlIM0tmOFRWS1VKLWVsMEROR1RBcnQtcnBfOFdyLVZqWmJLSW80VUozejg0VUE?oc=5",
-        "source": "Amazon Web Services",
+        "source": "Amazon Web Services (AWS)",
         "date": "2026-06-26"
-      },
-      {
-        "title": "Wayne Aldis Stripe II Obituary Oct 26, 2026",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE42VFJOMVpOVGZOcG1kamNOZktZMFZUUVNUaGNGNWVwOUE4SDNybURXREcweDh0MXNvdzBwaXdmU3d1R3Y0UWtVbDNMdktUenRib3lkejA4M19kc2JicVZPbVcta2xHdzVqb1V5YU93?oc=5",
-        "source": "Roberts Funeral Home",
-        "date": "2026-10-26"
       },
       {
         "title": "Exclusive | Stripe’s Valuation Set to Top $200 Billion in Latest Investor Talks",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNak01MndiYllLYVpZLTRhNWhhd3JlckczZHV2aE5laDJpdGhuNnZkcy1keTJtMGpCLUdVYlp0T1RGUVFKS2pPMndnZVNZUFM3eE9jbHRLb05NcUNsVXZsdXVXcUxzQkllUm90QXVQczBDSDBjLUI0aVE2b1NMS2U1WExPSFNidlU3VGlJcGZza2NWY0tQdzA0a0lGQ1I2WjFWaXJQNm1B?oc=5",
         "source": "WSJ",
         "date": "2026-11-24"
+      },
+      {
+        "title": "Scoop: Sequoia raising billions for Stripe-focused fund",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNdVgyLUsyQ0xsVk9hcmtNb1k3eGJFdkpNNVpHS1FsLW9sOTJNdF9fMFM4eHprT0dPYlhxMXNOTm16MHp3ZXRBWmh3TmNfUERNU1dfVTVKX2V4ems?oc=5",
+        "source": "Axios",
+        "date": "2026-12-14"
       }
     ],
     "Databricks": [
@@ -109,76 +109,76 @@
         "date": "2026-08-13"
       },
       {
-        "title": "Databricks in early talks to raise funds at $225 billion valuation, WSJ reports",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRS1RakZnNDMzSzNQMW5Yb3BfckxrRE5DQnlYWFRpVkRKUGc2SmtEU241dGtTYjIzY3ZvUktrOWVHbkFxanJ2M21sc2dxaFFTdDljaTZtaV9yWUN4LThySTQtdmpBUEZfQjF3a29WVjJGRnRjdXdGa1R0Y2kyclZRNkhLMEtnVnppczRZOGRfdi04emFPWTNtVXdpYmRvUXFkdzVYUUhIYjZrWXNzVllsNE1JNzdxd0U2ZEhGSnVwMzBfQQ?oc=5",
-        "source": "Reuters",
-        "date": "2026-11-20"
+        "title": "Introducing ai_decide: make fast decisions on your governed data",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZklxSFZWYkpqWnJVWDlSZWQ1SzNqMi1PRVZtT2ZGRU9fR3pNMjdCY0dULXNNdXhxa3lCdGFnNHotT1MyRmZpQVZzUXExUnIxNE9SLXlmcmNsYmdpU2xSU1d0bDRVV0ozaUZ3RjU1aF95M1dmdjV0ZnJRMkxwblBfVzU0bkJMNHowT3hkenh1TmRvSWZ6UGc?oc=5",
+        "source": "Databricks",
+        "date": "2026-09-30"
       },
       {
-        "title": "Exclusive | Databricks In Early Talks To Raise Funds At $225 Billion Valuation",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVlI3WDRaRWc2bGliV0g4WXhMSEx5UVdSQmNiVDJFUkt6UjZIQkVQckduc0pLRkEwWmtRY21XRUZFY3NETDRZM2NiQ05KV2FLeVBRdFhaY0dLdENCdXN2RzRIU2Jvd2dJZUJTQmlFR1JLNHljWUxoNzR1OE1aVkp6QmF1Y1Rzbk5vVm1aSVdMblFiS2NrYkFjNExBeU1GWk1KS1p3WQ?oc=5",
-        "source": "WSJ",
-        "date": "2026-11-20"
+        "title": "Introducing the Databricks AI Index: The state of enterprise AI tokenomics",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQ0c0a1J4dVd0WjljTTU4c3g3dU1oU3pGRU1SWV95X3ZtaVNVSHo1NW1acDlGRmp3NXduSXl4YTNrT1lTLWVBNl9NMG5CdWtHNVdmWmRGVmVtdWpqVjZCdGItMENMZ3kybnpXMnpmb2IxbGlxbVVqWEtqcTd1blVrUHcxdE1GU3l5cEVUTVprMjFYZk1PZWtON2ZR?oc=5",
+        "source": "Databricks",
+        "date": "2026-11-16"
       }
     ],
     "Binance": [
       {
-        "title": "North Korea Steals USD 6.36 Billion From Binance in the Largest Hack in History",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbzVFd2Y4VVJPaEdVQUNDa3RZTTBvM1ZlNGNldDBkXzNzZUpLdWkwdW5GNktYenRUZUZ6OGdoUHRic29CSXY2VS1EVXUySy1EUWppVU5tcVFJVFh6R3Nfd05ndk1OVUIzX3hPbkdncUUwRTA4MWJkS3BJb3ZIY01MVWRQdHZYcjBGWWROclVZSDVIMEgyR1dTZ2VkbXR6NG8xQlhQTmRRTzdhQUJ3RGM5LXRDbnhWREFsUGc?oc=5",
-        "source": "TRM Labs",
-        "date": "2026-10-30"
+        "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzaGJNTXd3U3Y0ZjNRNFlGUXY0NWhiWWh4elJrRU9HdXVrV0ZFOGhLVHlyYkdCb2ZPaXN5QjNWMjlQNWRiSmlwNnBWaElRYVpzSk5OemlEMWNZcnkxVGtCR1JjUTBMV0Z4N2x0Vll5OWY5VnRE0gF6QVVfeXFMT1loVE83UlJZQWZHODBab3lNckJjZHNtNlZYV1hYdnpoRTFoVUh1YTVhakdPRDJGZHpyZmtPMUNNTW9RTEhMelVieGxLeFVyZlRDQWowX25IaHQ5M282TDVhN3cybEVPRGNmVS1RODVVdXZvRmJPajJYdkE?oc=5",
+        "source": "CNBC",
+        "date": "2026-12-08"
       },
       {
-        "title": "Ranking Member Maxine Waters Responds to $6.3 Billion Binance Hack, Calls for Stronger Crypto Accountability",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQbkJRUGE0aEtiM21WcERSM1c4alpNSkxHc01tWEVGWHdZc0FIYV9xdUtBYS1xRGJrRTJvQkY2RzQwZC04MzZsLXZPb2ZSaDhhU0poRjVPVEVadEswS1drc3p6QUhlS0hMQ29KNWJSTWVpRXlwMTg0UHBWTXNBcS1fbTBJTDZFSXQzU3AwSi15blpLQQ?oc=5",
-        "source": "U.S. House Committee on Financial Services Democrats (.gov)",
-        "date": "2026-10-30"
+        "title": "Binance Executive Moved Money Tied to Drug Traffickers, Internal Records Show",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOend4eFhWWTdkT2hCMDcxZVVhdVdjOFAzbmRnNXJuMGIxaENwdjd2MVVPNEZVaTlxbGkxQ25xSFMwSzRab040WHU2aXN4aVd0YkJUNm01bXB4VHgxMlBNUUJrcG4zR3Y3UE5DR2N1SEYwUXl1SldRckNCVDV6cDY2cFE3ZVAxckg2d3BESA?oc=5",
+        "source": "The New York Times",
+        "date": "2026-12-03"
       },
       {
-        "title": "Binance sees spike in withdrawals as exchange returns online after $6.3 billion heist",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ042d3hwbUp6LXNrZ2JEY2RSVEgzX0xJbGZ0QTFsVnM1X0tYUFBONzljRXRIbFJCRlRWeUkyeEJwaElZZnN6Tnluc1h3ZURja0tMTHhjSDkyb2FnUHRPejdmUjZmaU10ZlBuTW82bVZmV0hKNFJMbmZ2VjFyS2h2NUVZRnVtZVdIQVo3VnRPVFhsX1ptRzJQaklyXzZIU0hxN1lyQ3lTNjYtMGZvQ1Q1T0laQzBHU1dHdEk1RXJXMGhRSVJT?oc=5",
-        "source": "Reuters",
-        "date": "2026-11-01"
+        "title": "Security Incident Update (2026-10-30)",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQanJfejV5VlJrVkxpMDJpMGVvbEh6dVY5SGJYZXRRYmprdkJCWUZ5SXVLaVhjRzF2ZEhfRERyYW5tU3pQTDRhQjFxb0pqWFh0azNPWk5XRkRpTW9QNGFYeWNsT3Z4V080MXRHTjlxTnMwQ3VRZ1lZQ1ZKdzZDZDE3dmF5bHFsdmJkVjIxUlhnM0U?oc=5",
+        "source": "Binance",
+        "date": "2026-10-29"
       }
     ],
     "Revolut": [
       {
-        "title": "Revolut wins conditional US banking license",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOEZrZ0pEX3NpNlpsRTNXWDNneUcxTUF6a2MxZmN0R0IwUjdTczA0MWUzUWgzVWpBSmZmWUJKWk5Ic3pzNE9ERndIdmFKU3Fvd0UxXy05amJpdTd4T2RGZEpPVmI3aC1IVmtydndkTjl6SVlHZ080WmpiTC1zTEd2ejdoUW52S2liVmtDVW5OUXctcFE3WXZmWEpianU?oc=5",
+        "title": "How Revolut raises ambition without lowering the bar",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE8wcVlNSERLbE1OOGd2ZmhIUzd4QnhUOUQ5Qmh5WWJZQXpBR0NvUHJzbDYwWEtqQzZ5d3NMM1VxSWR2MHd3VjdqaFNwS0RCZk44OUh1dGtPWU5BdUMxT29ndHU4QQ?oc=5",
+        "source": "OpenAI",
+        "date": "2026-11-16"
+      },
+      {
+        "title": "Revolut's rise to become Europe's $115 billion big bank rival",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVFk4NXFxVmF1SEdEazBzWmRUM2VHTjdjNEdaejAzRWRRb1A5RTlYWjh0QW5wNmljSTFfcWxaeVowNHN2V2JqdzJyM0pUdVBycW5haTJ0T2pGYkRDWFZZRVBrbE0xd0Y0T09WdEw4a1BlcDJaOEVCVGNGM3lwcEFFN1hrYjcwcDMxbFoxQzI5d2dJYms0VEEwbS0zYndIZUNjZW15VzY4VUVmbWlP?oc=5",
         "source": "Reuters",
+        "date": "2026-11-04"
+      },
+      {
+        "title": "Revolut wins US charter with limits on four products",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOclBVXzlnX3prb3dIaDBzNkNibURNb3BBZmFtQ0RXXzRoWVRjT2N4a2FKaWhnVTdGTVFlekpBRlJaaUp4RWh5U21XdnVldm93Um1za0p5XzJHdXJVUWdySWNGRWhfaTRjR2lRaENRNk9jV3ZiLWNZZlhmay0zYW1pRFNJM1Q5dEZMbkRrTkI2MG1MQQ?oc=5",
+        "source": "American Banker",
         "date": "2026-09-03"
-      },
-      {
-        "title": "Digital Bank Revolut, Europe’s Most Valuable Startup, Valued at $115 Billion",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVXhIMWY2VTE0eEJJQ25FMXB1MVVya0Zna25HZUR6Z29jZ0x0aEhROG1ZMGtYUGVMdW5aYVpkWHZRS2FVam9PZVlETV9yQktSN0dzVnYzbGF0WlFkckhOcy1LLWNTQm1Za1F3T1F6MHhndXBDY3RrZVFCVkdMcU9UR1RMeDluakxta1J1YWpDSFRNUmZLWWwxUjNqYnZVTGdrUTJObFJnVzQ5Y2ZHdzZ0T0owSmt1QjFS?oc=5",
-        "source": "WSJ",
-        "date": "2026-07-22"
-      },
-      {
-        "title": "Revolut CEO Storonsky Says He’s Targeting US Primary Listing",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOThHbVVUdGV0cHJjYlN0OHhibnJKYUdveVkwT1FKck1VMFRadXNXanhVZjhoR2RLcnJacWlFWEVzSWpnZE9mcVdQb1o2Z0FDVGlDUFdPbV9XdmhtYnA1WWhGQW5FS3RpNGZmQ2l5TWVNMWR3MlZ3eVBXY0xwMEltamlqQ1liaFVWTWpWVGhuWVVHZlR6RkRnUDRXc25OVm1DV2JoOG1zRzdodVNmMUFGUg?oc=5",
-        "source": "Bloomberg",
-        "date": "2026-10-08"
       }
     ],
     "Shein": [
       {
-        "title": "Shein warns recovery will take time as e-commerce fees bite",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTlY1ZHhjbzNhTmx4NHlVTi16dXZyQUZhT3pZOGdlUUxmemZ0cDUyazhncnRzR3VsTzBQeXl1dEplRmFBakRfUXJGclphMG9NSkRqMlAtN0tjbU9mMndXV09XUGNzLUlWMzU2ajJUeXZIWW9vZldyV3FYU0ZURzFfTDh2cUJjQW5kU3pWUWNWZ29CQ0hUbFFCaGdNZ1lTWk5DVmVsejBzbmQ?oc=5",
+        "title": "EXCLUSIVE: Fast-fashion group Shein agrees to pay $100 million to settle US FTC probe",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNckp2UlFlZU55ZWd2WS1QR3NMSklGSUMwOThxSl9CX1ZrT1FobWZLYm83TXR6enIwMHpHY1BVd3R5akIzTkk4QjVFQ3F3cmhyQnlucFVCM1ZhejByT25sU0JpYUpsSDR3YjlMRnZXQ1I5eVhGSjRLY3pkLTNVdEt4OWxGQksxR2ROYVYzMFRmbmg0bmd3WUVBYldmUmFvQTFPcS1yeWFIbmhBeUhENmpRWlNvTDJUNTk1RGh0MDJEZlUwUnYyaFJB?oc=5",
         "source": "Reuters",
-        "date": "2026-11-25"
+        "date": "2026-10-23"
       },
       {
-        "title": "Shein to pay $100 million to settle shipping, customer service claims",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbzdOcWw3RXhtWTF3ZklTTjVUWFVzVW9yc2RBSWRkSkhzaVlueUo3YUxWdlRmWnhzdFF6c2ZyREpuczdrUU9kZ1Z0dHZOVnBGMUlNak5BaG5MUG5TdjhXWG5mYV9BemdnZU56NEcxdEZFV2dEa2YwWTRMXzVoZHF6WmpEd0pZQmRzRU9Ma0c4dDNDZlh6THIzZXFwN2c2dm5jaGRfUmZ1RdIBrAFBVV95cUxNbTRyaF9VRTRVWmpsN3drc3Rlbjhwa0JaWXBxc1ozM3U2aklwYkRBcTVIanB0UllRMDF6UWg1VGZ4dHRHdDJ1VE1rbkI1anJhUTZqMDZ5ZkNsNE12YzRERnhVN3ZwS2JYNEcyR01oM1U5SUNLVUppZkp6SS1zUV9XZmZDZHliSXMwUUZLekNBWm9EMWR5TkY4VWFkbElvVFJKYk9vQlFTQzJRSkdW?oc=5",
-        "source": "CNBC",
+        "title": "FTC: Shein lawsuit carries warning for online shoppers",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXVlZFY4Um9CY0lpVVV3eVZMd01pM1l0eklvRzhxUnRWQWd2bG51WEZSVnB6N0N0bTJsaC11SkM4RWpfUW1kZmREQnMxWWZjanBEWk80LVVpd1VZV2tJRUpEX2w0RkxGMTQxbk05YkhCNVJEckhydFh0NTBfR2tyVm9HOWNfcWVBSXM0RWtBOUthVjdrLUHSAZsBQVVfeXFMTm9rMUU5aHY0UlRuZF9ScjlwbFpBeE1FeWJlNmtBY19mMVdHOEdkcmliRFZEd1Q5TW9fRHg0TlZ0WkFfZTBCMHNDRUVPWHBRcDdxWnczdXE4VHJUVjB3UEU4djdjQUs2YTRPanVlOW5LdWxSSTcwNWxOdlAwcmg1QTJzejVpQjNNV2E3SFJUN1N3LXZRaml0VWxqSlE?oc=5",
+        "source": "Fox 59",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "Shein could pay $100 million over deceptive practices claims",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPa2xtOFd2b19EaFV0UnBhR1hkaVZCQkJmdF9mYzQ5OWROdE1XQ1RTUG1kSUZ0Z2dRYVpCeWh2Y1VUeC01LTY5czN4MTJNVzliSDhNNHB0SE4wVFBLUWtaOUo1UHhmTGFWSU9FbW5WaElMSnVYWms1cDMzSnR0cENMTUdWYWl4MG5mMEZvWE1sdXFzNEVI?oc=5",
+        "source": "Courthouse News Service",
         "date": "2026-11-24"
-      },
-      {
-        "title": "Shein to pay $100 million to settle claims it deceived U.S. shoppers",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPdmRCZW8xNGdwRFd4M1M1b1VTMW05N3FoaDRqSXVjZ3prYXlrVTZvMjBXaEMyT0hILU9KT1JRalhtT0xSYnh0emFfdVFPWk9VVVhnZlMycTNFWmMwZmx2SUpSYU1fUW9Vc3ZCOUNGMzlqaFZ0cXZZNUs3S3ZadmR3Y3p3aU1BZUI2ZmNZT3ZfRmYzWGV4Qml2MEpoaU1wZzBlYmVQMVEzR3NHbFV2b18zU0tnYnZLNW8?oc=5",
-        "source": "Los Angeles Times",
-        "date": "2026-11-25"
       }
     ],
     "Canva": [
@@ -215,10 +215,10 @@
         "date": "2026-10-09"
       },
       {
-        "title": "F.03 Arrives at BMW",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBqZXVsdXVudzZyZ3VfZ3lzUUJ5NjkwYkJudi0tWld6aXh0VUpuU21VS3NYQmxvMlRteWN5dUtFdHdSLUV1WHNsQ1Nnak9aUmM?oc=5",
-        "source": "Figure",
-        "date": "2026-06-30"
+        "title": "Figure AI IPO: Timeline, Valuation, Investment Options",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUXNIUG1VRllocjk2WS1uQWpyeTZkWW1hR05mWkVXY2p2ek5Pa2d2X3NqZ1RKaG1OLVFvNktKdWFoZE12N0l3M1dYYUQ1d0VDVXN4MDlPSWRMaGl0SXZsNnpJRU9xMHFoX0NtRm95OHJMNmpsWmlhTVBJWDd3dU5ZTXdyeF93OWpfa2Zudw?oc=5",
+        "source": "SmartAsset.com",
+        "date": "2026-11-12"
       }
     ],
     "Ramp": [
@@ -235,10 +235,10 @@
         "date": "2026-06-15"
       },
       {
-        "title": "Velosio partners with Ramp to integrate spend management with Dynamics 365",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZjJaRVg5TC1waXk4Rms3UlRaMWRWNklLRmpwUTQzaE5Pd3Jham9jMU11NTF1VDFDbmlmTmt4YnAwdk5KWXhXUUFDbUtYTlpsT3h6SGM3bFBLU09Zd2lLU005Z3VWX0NmRlpYcENXSG5URFFNS0dlSWJNRC1DN1NuQmFGNk9kRlVYMkdqdnZBZklYSjBkUUJRbHAxM1pfVWF4ZVNmMVlFU2k2YUQ4LTBtYUg1T0drQQ?oc=5",
-        "source": "Technology Record",
-        "date": "2026-12-04"
+        "title": "AI Spending per Employee Fell in November, Ramp Says",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbngweWM2UEtIRUdtZHphMTdmVUduRmRfMXA1QVNUTVNhUlhlZ3Nmb3NWckxWNXFWZFlmd2F5TmxSOEZyYUdubDZmOEJZWFEwZnZaMERyalVrV0VHa0c5WUxsSndXVV9JT3dmVTJGTWRfbFpXaHVSSlY4QURVNWJiT1cxVkFjSlA4eExyalN3?oc=5",
+        "source": "The Defiant",
+        "date": "2026-12-10"
       }
     ],
     "Safe Superintelligence": [
@@ -255,10 +255,10 @@
         "date": "2026-11-30"
       },
       {
-        "title": "Ilya Sutskever’s Safe Superintelligence gets access to Nvidia’s Vera Rubin platform",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQUmxTYkJLdGt6UmNLUVJhaVhhbFNUaXhHQUsycTM2RkVFQ3NxTFdRMXFWMXI1eGJ3akItbmVmRWZpOW5nSm9DbENlTEtEOVpTQURycUx6cmRFZm8wT19ZbGFjRXF4UXRGbzA1NHdSZ0l3NHE5RTd3eGpQUlRQOFhVU0o0amNJc2Y1TnpZUEJFQ3cyMU9GNWt1alp4Rkdod0NLekVfcWRWdjRkdUhHVDhJWjl0Qml6Zw?oc=5",
-        "source": "SiliconANGLE",
-        "date": "2026-07-27"
+        "title": "Safe Superintelligence: Ilya, NVIDIA and a US$32bn AI Bet",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQVXVFdWwydHJ2VUk0ZU4yUmhLdnM0a0IwLV9CNVAwYkJFTEtscGdoZ2h0OUJGREY2Q3ZaWGxGbkpGM0xXZnZTemp6cDI0VXR4cHMxMDlYay1QOE1RcFNBRHVKTVdlSVR0S245TmhPUmtGOEFJQ1BXSndSU2hoQ2xmazAyYzJ3LVZQUVgtZm5vUQ?oc=5",
+        "source": "AI Magazine",
+        "date": "2026-10-21"
       }
     ],
     "Epic Games": [
@@ -275,10 +275,10 @@
         "date": "2026-11-13"
       },
       {
-        "title": "Epic says its new vibe-coded Epic Games Launcher is faster than Steam",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxORUZJNnpGeVQ4M3cyTzZRSW5mT0NuOWczeURQbnJrWTBNdzhpWGVfWlp1RjNtQ1VHSFhKdXlDVVpJa0VaUG9aT1dxX0NOdk9Cc2xUUDRsbm5EZWNaZEpLc0dhVUl2SFdGRGg0VFFtZmFHR1N6RFc3UU9CZS1yQ2dQT3Q4dEI1ZGdsSm9lbFBhQl9oUUdtNFhxYWJXSmZvTFJBa0dDZGd3VnVOeVBLOV9sRWxRdEtSLUU?oc=5",
-        "source": "Ars Technica",
-        "date": "2026-10-14"
+        "title": "Epic Games Discovers That It Doesn't Like AI When People Use It to Rip Off Its Own Products",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMmJ3NHBOc0ZIeFYtUE9EbG9mOFRlR3EyOWxrTDFKdDlLRFJKZU5JbnJEZk01WTlQa01zYUxBRG1IbDJma2o2dFRGSWU0SWVNdnlXY3AwRDgwNGp0YlRZMGxadllzZnc2Uy1sNzItcTlvT2lVbVA4cG5uMDAxdXdURWZVaw?oc=5",
+        "source": "Futurism",
+        "date": "2026-10-27"
       }
     ],
     "Anduril Industries": [
@@ -289,16 +289,16 @@
         "date": "2026-10-06"
       },
       {
-        "title": "$3.7 billion investment, 3,100 jobs announced by Anduril Industries for new Baltimore County shipyard",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVJLb1Z4Vi1uX29HeFd4NGxJdGNXXzNtaHBZNkZTTGFyUkZoMEItazYySDRwUnp2bWUtR2FWRnJweEJYYldHcTF4SlluZkdmVUxnanl1LXQ3akRTLUF4VDM5aVA3QUdFcXdZZ3NUejhvU2pGM2RFRVpwRUJEU1BXT1VaMzJMbW1IUllNN0NfNWxySDFsQmgtOEIzZTBLSVFlbmcyLXNXVGNCNzhlX1d4QTFhR3piR1k?oc=5",
-        "source": "CBS News",
-        "date": "2026-10-06"
-      },
-      {
         "title": "Anduril awarded contract to expand US Army’s next-gen battlefield command system",
         "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRmdKQzNzLTYxek9hbDg2SnRpc1ozTmk5aGdJZ2lXN1hQSWlFaDB0aVNJV2U5dFhIZXBvOFV3dGRWTWZ3dGYxRnZDQ3p4d1dyaUJNSFpKdUcyV29DUzJobUdzcm9SR2dfSHI5YjZ5QllOTDBscVJuaUkzcVB6VGE5SmRtWnNYNXFjNDZGYVh5eEdPVTdUUktZZ3lhcUZ2VWJ4RzVneWdiRG15WFUzaFZEeW93ckFGM2RMMnV2WG9md19vVV8tZF9kbmJvenZqX09rZFE?oc=5",
         "source": "Army Times",
         "date": "2026-10-13"
+      },
+      {
+        "title": "$3.7 billion investment, 3,100 jobs announced by Anduril Industries for new Baltimore County shipyard",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeVJLb1Z4Vi1uX29HeFd4NGxJdGNXXzNtaHBZNkZTTGFyUkZoMEItazYySDRwUnp2bWUtR2FWRnJweEJYYldHcTF4SlluZkdmVUxnanl1LXQ3akRTLUF4VDM5aVA3QUdFcXdZZ3NUejhvU2pGM2RFRVpwRUJEU1BXT1VaMzJMbW1IUllNN0NfNWxySDFsQmgtOEIzZTBLSVFlbmcyLXNXVGNCNzhlX1d4QTFhR3piR1k?oc=5",
+        "source": "CBS News",
+        "date": "2026-10-06"
       }
     ],
     "VAST Data": [
@@ -315,10 +315,10 @@
         "date": "2026-09-22"
       },
       {
-        "title": "VAST Data Introduces DataEnclave to Bring Leading AI Models and Enterprise Data Together on Trusted Infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXNPT0Y3QlFYWXRQZzBhX2dvVEtGOWhjTmdQakN2TnloaFl5SnNXNzBuWkhIWUphTWVhT1ZsTnFrekRUU0g1S2tTRGZHUkxBOWJSY3FnczktR0lKdmJFTERwZnI4dkJuendyUE8ycXdrQVlLLVE4OE92Vmw3V2UxdFdOWmRKV2phMGk5dVZBeGZQWEI3aXo5XzhKWi1uNGM2ckFGRQ?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-09-24"
+        "title": "VAST Data & NVIDIA Launch Confidential AI Infrastructure",
+        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPak10amFVT0N0WjBPZ0g2MkUtemZ1YzhjVHQ3VUtlc2xJYlE1NGtBcEx1RDRVUW1MVkV6elFXbzlBTFZXNnB5azdNLUI5eHlOZ1J4ZHZBRkI1VUk4alRSZ2tDM1Jwam9tNmZETzhoTWlmV09jMmlkUjJMTGtrRHZiRnJ1U29mM3BNeVE?oc=5",
+        "source": "AI Magazine",
+        "date": "2026-09-22"
       }
     ],
     "Project Prometheus": [
@@ -335,30 +335,30 @@
         "date": "2026-08-10"
       },
       {
-        "title": "Bezos' AI startup Prometheus raises $12B at $41B valuation, and the CEOs explain what they're doing",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOWMwQjJid1RxTUlKenZPejkyc3B5dnpvNklUWWVRQVBLelNVZnlMa2E0RjJmNEFXR0ZaWlZZZjlJN0c5UjNrbkNLNlk4WEdpdzhSTjJDT0VTeERjdzREMVF1TFg3NVplb1FPZU9TekxsRWo3NklVU2VXNXhWZDNVMkZ6b2VUampSbU5vSjg2eDRaYTdoQlRsVFlQU1ZCQm1FRnhOSk93TzgtWDVYVlJyTmJOT0QtRmlVU0RVV2Q4bjNZaDA?oc=5",
-        "source": "GeekWire",
-        "date": "2026-06-11"
+        "title": "Project Prometheus: AI Powers Nuclear Energy",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkdjJhdUJQQW5OWld5MGFfcUxMUjZjUVdGNmpEZFZMSUQ5cC1vR2YzeGs0VmRCVWJwaEZPVmsycW9tQjlqN3ltZnBRR21POGk3SEhYNEpjcWlCUlN1LXEyV2lUVkt5VWU3YWtjWXk3MzZyNHBfcVE?oc=5",
+        "source": "ETF Database",
+        "date": "2026-08-03"
       }
     ],
     "Telegram": [
-      {
-        "title": "India 'proactively monitoring' Telegram over concerns about illegal content, government report shows",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQWEZsRGNXMkpnbXhxVXJncTV3ZFM1dlhMdWh4UGJFU3BIbTVISUt0elkyYTNZX1pWaU5BSE05dDAzdnVnYWhDMG8xYkVfaF9IaThjQ2hfQllVck1xQUxVMUlFZDlUMnZQS2VYd2ZxbU9xejVOSDBPT293M0IxX1h4ZjAwdXdYa1RDUDV4cnl0WkR1bTdfQno5WkZ4Nno2djl1dkJKU2poYkU5TFhCbUFYOFUwdnlzNDlaQXlIVTZOaDFHNktwWlVKaXNOZ3Q?oc=5",
-        "source": "Reuters",
-        "date": "2026-06-23"
-      },
-      {
-        "title": "Telegram Alerting Washington to Pearl Harbor Attack Is Recovered 85 Years Later",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB0SV8zUWpjODhCdWZXRmNnMVEwa2c4bTVqTnpNNmQ2TGNweW0tUHdYWF9ya1h6amVhMkV4UW1xNWZNWUVWNFJTd3hPVFlKcWNUcHZNMnRWa1VmSU9JajI4MlI0Nlk2XzZYbENFaXRhcHZ6V1FfTzYwZHBldw?oc=5",
-        "source": "The New York Times",
-        "date": "2026-12-03"
-      },
       {
         "title": "Telegram Android Flaw Lets Attackers Run Code When Users Answer Voice Calls",
         "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObXB5czJ6VnRVRmgwS1hMa2l1Qlc1M080S2s3b09ybkdNRWx1QUxhc1lIcHlmamZEYVMyT05nM00tdmlEU3YxUnQ4UDVqZHlRUl9jM3FXSmtzUkd0cUtZT1JNQW9VVEh4MFEzcThSUW5wOUVLX0s4WDRIaExmeVo2Qw?oc=5",
         "source": "The Hacker News",
         "date": "2026-10-29"
+      },
+      {
+        "title": "Lost Pearl Harbor telegram found 85 years later. Its 9 words captured history",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNzFPcHNzaXROalA2S2VnS09nNkJFUm1NTDBIMHllc2l5RUd1bXRxZVpVOGMtRzRIdHBKNTZxSHJETTZZR09kd3d5VVZYYkxrcjlVeDBNMmR1ZWp4aVlSWTZNQ1NQUjl4cUJsR25NalJmZ0QxWUlEUld2dVlIM0wtS21xamhRbWNDLWtUQWxFVVlLUHlMaXdZaVJqTnlWbU9vdmZPcWY2TWtYTG5sRHg3NFE3Ny1YcnNnUlBaONIB0AFBVV95cUxNZGNEV1o4dlJyOWZIU1dXVHR0RkNyQ0JCTXlZckVLMFZGNmVjMHNtcDFRNlRVd2JKSkIwWkFmdktoNVhFNTRFRjhsM2xCVnBrWjhWSk5fdlBROXJiUUFhTmpCUHlESmJTWkh4VThHQWZVNVJ1Y2RqUXg0LTVYcG5zMm53ZWVDYUFZck80SGU4cVNGSjY3YjZhaFZsWUNqcldzMkJDQTZSb2RnYkJyb2JRc3RKRUFXOUtmdHVBRjVvVDFRbXpyZmp6ekRkNi11Zklj?oc=5",
+        "source": "Cleveland.com",
+        "date": "2026-12-02"
+      },
+      {
+        "title": "India issues notice to Telegram, Signal on concerns over usernames, source says",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZmFQNWI3VGNkdmFXckM3aXhQTFdWcVdsaHppT01xLXpGRlZ3emZnSHJySjJJR190NjRfTnh0djJEUTZIdENZTy1IS05vUWk5OEM4TTR6X1pWZE5iaE5xN2pCcWFadXNGSExBdDdMOXdaMlJoRGpOT2dnbUp1Mk9vM09wZ1ZpUktxYjVqdEIzSnY5YmFwOUoxT3NVT3N3emVBd2lBVkVSbGZWNjFMMzJTLUxsOG5xY1JWTDBn?oc=5",
+        "source": "Reuters",
+        "date": "2026-07-02"
       }
     ],
     "Cursor": [
@@ -369,36 +369,36 @@
         "date": "2026-06-16"
       },
       {
-        "title": "SpaceX to acquire the AI coding startup Cursor for $60 billion",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aZktEa28xRmlmckxlLTBpYnN3RlQ2Uk9tR3R1dUZhRjdiVVk4a1FLV0w4VWRUdGI3VndPZ1BIQWk2QVZyTE9mb25tWG9sVnFLZ3ZqY0RUMlRYZXR1NjVsSzlRSzRqVER3UWpLUlJybUt0bXFVOGRZRVpXb9IBgAFBVV95cUxOZS1uRVJJRmw0ejNmT0ZLMFhwcklwSXRweGxPMHJrSE1tOWNjLWFUT3ZEM25UOGh4SS02UGdLdm43VUowQmF5dWdkNkhSMk1zNUtCejNtZW80QUpBZWJscFB0b0xJMjJZc25rSWJPV1Vrak5oSERUUHluaG9NR0xzaA?oc=5",
-        "source": "CNBC",
-        "date": "2026-06-16"
-      },
-      {
         "title": "Cursor: The AI Coding Agent SpaceX Bought in a US$60bn Deal",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQXlkR2wyNzNKRE9TaTRQeXhMdHBCR2lnT0NFU05iOHRTSDlUOVhSaV9oM3hJSFd6aVEtaTdHYWIwXy00ZjJOWFRkRVh4N2tVYVRZSHJkZzZ2ajVwWUQzUUJRREt2dk5CYzBob0R4SHRkMWRlQl80Zi00cWktUDBCcGQtN2kzSWtOT05CVjhlYw?oc=5",
         "source": "AI Magazine",
         "date": "2026-10-28"
-      }
-    ],
-    "Anysphere": [
-      {
-        "title": "SpaceX locks in $60 billion Cursor deal to close gap with rivals in AI coding race",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPRmxuTnhpZnhfWk9xMXRkVFVNeXBjXzZSRmZRakJpR0RzZnBxOWFfMk40NW1yaXBvTlBQY2FhbG1wY0w4d0wyRFhIOUhjSlF5VW5Fc3pwZ2xRaERESmhmWGp0UE4yT1l2d0M2N2R2UTlLRGFYSkczc2wxcWxCSU1TMzhleHJMR2pKSjcydDRGMHE?oc=5",
-        "source": "Reuters",
-        "date": "2026-06-16"
       },
       {
         "title": "SpaceX to acquire the AI coding startup Cursor for $60 billion",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1aZktEa28xRmlmckxlLTBpYnN3RlQ2Uk9tR3R1dUZhRjdiVVk4a1FLV0w4VWRUdGI3VndPZ1BIQWk2QVZyTE9mb25tWG9sVnFLZ3ZqY0RUMlRYZXR1NjVsSzlRSzRqVER3UWpLUlJybUt0bXFVOGRZRVpXb9IBgAFBVV95cUxOZS1uRVJJRmw0ejNmT0ZLMFhwcklwSXRweGxPMHJrSE1tOWNjLWFUT3ZEM25UOGh4SS02UGdLdm43VUowQmF5dWdkNkhSMk1zNUtCejNtZW80QUpBZWJscFB0b0xJMjJZc25rSWJPV1Vrak5oSERUUHluaG9NR0xzaA?oc=5",
         "source": "CNBC",
         "date": "2026-06-16"
+      }
+    ],
+    "Anysphere": [
+      {
+        "title": "SpaceX completes acquisition of Anysphere in $60 billion all-stock deal",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORGhRajB3WXZRRjZfZEhtZV9oSEJJeTFIaDRHeEM4RnladlVpRnp0X1pPZ1J6S19KZlZCNGxBdXVMektfcTJNbHlqRXJreEtjeXVMUnZUYlBveWYtQUVSSm1BczZZYTJYMWxsRnEzbXlzbXhsaHV6dWpvcndSeTRKemdNcklIbXFqMFQ0OGF4dTJVVUNtU0hLaU9Xdzk4U0N5MUhod2txVmplN0g2NWxvVXBBVWFmTGNUT0ZPUlhWYW9CaHc?oc=5",
+        "source": "Investing.com",
+        "date": "2026-08-14"
       },
       {
-        "title": "SpaceX to buy AI coding assistant Cursor for $60 billion",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOR09uUTY4VnVVM3YwSms1WWFya3ZBcUlINjc1dTExTU81SlZkcnVnZG42YXNuU1VSMVFac2MxckhGTGRzN0g3MW9NWU9pQnVfRGFiZ2t5dzBGVG9RQWtPRnlXTzBPUVFhQkxiRmg1WnlDOVNQb0VwXw?oc=5",
-        "source": "CBS News",
-        "date": "2026-06-16"
+        "title": "SpaceX’s $60bn Acquisition of Anysphere (Cursor)",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2IzWjFCbW52VXM4TXRBWndzSThvN1lmbjdyWDZaQmpIQ2pqMjRfZW0waFM2Rlg3eEtDenN3ZVRnMEplNmV2U2ZQbFp2aE1LZFFzekZ6MTBFVFYySjh3cGFrNFotZ2I4LWxVckZvUUVncFBzWkFKbG9KU25nQXRuSDl4Sk8?oc=5",
+        "source": "MergerSight Group",
+        "date": "2026-11-03"
+      },
+      {
+        "title": "SpaceX Acquires Cursor Creator Anysphere for $60 Billion",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNE5jU2k3Z001Y0V6TUd4QnNfc29WejFUekVsLU0tWDlxZy1ZSnZiWVJKRGNjaEZEcXRrV0N2UklIUFBHNTdUdkFOc0RVMTlUZWxONVB4dzBEbGx3VGFSc2pCQVg2SkR6OVVtb0pZZlltM1NGaTY3cko1blpPSVktdzhTUkdVQQ?oc=5",
+        "source": "ForkLog",
+        "date": "2026-08-17"
       }
     ],
     "Scale AI": [
@@ -409,16 +409,16 @@
         "date": "2026-10-15"
       },
       {
+        "title": "Scale AI says it made a 'difficult decision' as it makes cuts to a key team",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOM3Y1STRpaFpHSERDVEIxNW40QjVhWXkwSDlneHI3dDVhTDJ4azNoOVkzbURwTUJOSWgwZU1tVFZpRk5YOWxmajJwbWk4TXJZemt1T0oxWTdCNzdXa1RaNm1HRWNxc2tSOXBlRHBqWDRiSlZXeEhLUDViWm9KNWJEakxjS2ZjTXhTVl9ZNnNCZVI5T2JFNkZseHJ1Qk1KVnRQcWh5LQ?oc=5",
+        "source": "Business Insider",
+        "date": "2026-12-04"
+      },
+      {
         "title": "Privacy group files complaints against Scale AI over alleged worker surveillance",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQ0QzdElNcDhKWkJYRldiRUp4RmE4Z2t6aXdxZjNPM3Q1VEpMb1djS2QyVUdBRWozV0R3QXg1bUdkcDJkeXJsbV9oTmFaaHQtaHMwYzVLNFZaY0Rld3EtckUtSkxyYlZldVV4Unh0VzVkbzF5cHFPUy04aThFbEt2LXJtb1NmSUZZN1A2eHBXYXkyb1hWajliWVdPTTJWNnRaRV9DaHU1MXJpNFNXMjFfVG9SdmhwUFNyaFJqTEVzR0dwaG8?oc=5",
         "source": "Reuters",
         "date": "2026-10-27"
-      },
-      {
-        "title": "Exclusive: Meta-backed Scale AI hires former Spotify CFO Paul Vogel",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWUdmNl9pVDdTMEJ4c1ZxRkxVNkJyN1RybjRHcVlNaVhlTVk0am9YbVp2X1BUUjNjU1QtUXE2ZzkxSldxU25QemljRHdITC1BM2ZySkFVTzZ4VkdMeUNfTi1zOUxmVWZpR2VKTkdmckZmcURyRVBRMGpTUmdoZjR4N05IODI5WHEzaEpZRjlvQmNzdw?oc=5",
-        "source": "Fortune",
-        "date": "2026-12-01"
       }
     ],
     "Motional": [
@@ -429,16 +429,16 @@
         "date": "2026-12-02"
       },
       {
+        "title": "Motional retools for the robotaxi race",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OODFESWJPQWc1cnNIVVlaSVU2NXZSMEJETzBfOVB4eGdGcTJyaEt5VkRJbWxtUHpRdFJmVDJKR3JONVduSkdfc0pfLVp5RTlFejM0R0lfR1h1RS1ZNEFwSnluUzJiblJyS1dwZjdVT3A?oc=5",
+        "source": "Axios",
+        "date": "2026-11-25"
+      },
+      {
         "title": "Motional targets Las Vegas driverless debut by year-end",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPakNrZjQxeDBvY09oN0xlNEhvVHVzbTVPbkV4MWNRREJ2b0t6X2F1RG9QWWN0YnpXdklhLUY1UFlzQnpKcmZWTmVEaXNUTmN5LWRpX1JhUGc0LVhCbFdleFI4X1pBazNKdndaNWNqNnM3NXIydlBnLV9ZOFBoRVM4ZmhyVV9laGZld0FqU2UzMVNpaFZWR0N1Vw?oc=5",
         "source": "Automotive World",
         "date": "2026-07-22"
-      },
-      {
-        "title": "Motional retools for the robotaxi race",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRmQtVzZpbHI2WEpZS1o3MnRDVUtabFA4OEJ6MjdiVHhmekZQTS1OcFVPXzYwcklrRDJYQXpEOHJqckxPMmpjd2RpRndrcHFxUVpEYS1WWWctZWdCOUswejRxUHExX0RreUFnVWV5OEpxRGRmQ2hvWVQzVEM4S2RxQzd5NXkxVVhxaVA1TmJ1RFVEaEUyVktydHln?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-11-25"
       }
     ],
     "Fanatics": [
@@ -463,35 +463,29 @@
     ],
     "Chime": [
       {
-        "title": "Chime to cut 10% of total workforce on AI driven efficiencies",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPRTFJM0pid1N6SlY5WDdYVkhnVEVxbll6THlaQVNKcWlGcXVKbEtlWDFqWUlIcTFXV0U1Z21sSFhvdlBtVjdCTW1HdHI4a09WZ3ZYMmVUa1VMXzVZdzlOX0dFVU4xSVhGbmx6ZDZFTml4T1ZvZEtfbmRtNHZUUXJ2bTFLNFFCYzFnaFlRV0ZlcWJrOGtxdXQ2a3NTY1NWWGVZcXU3ZWNnSXJPMlZ0VVpsTWRCcm55WURz?oc=5",
+        "title": "Chime raises annual revenue forecast on robust demand",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTU92SU5NRi0zaGxGbl9IWHFrZmtGQUl2TXF0WTRJZmtXMlFTUFRuNk5tRHhBaktLVXdKcGh5cHQ5cHBtdkZULTd2MmxHVWhMZnJxRGZzSUV2UW5ROHdqbWVyWlQ3cE5BQzhQLVlQU05qLVRMWTRwUzZYUjZhUGUwemZVT0plNmg1aTM0LTZacjFPWVZwbmhnUEVqMA?oc=5",
         "source": "Reuters",
-        "date": "2026-07-31"
-      },
-      {
-        "title": "Does Chime Financial (CHYM) Taking Over A Bank Change Its National Banking Reach?",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzhVOGZhV3MzandZZTVkTWJoX1BwbDZxdi1mRjlKaEpNYUhFd2lFLTROSy1pNHFYZ3c2QVV5Y1lSdXhUTHliWndxT0ZoZGhyUHFxQnhWbVkzUE9SaEE2a0VxSjBDU3pDVjlQVmU0anRiV29sRHZ0dFJjWFA5RFdreFNBNXRHUFVJcmVMMlFDWi1NTFM5YVBkUzJIZElsZw?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-09-19"
+        "date": "2026-11-04"
       },
       {
         "title": "Chime to buy Stride Bank for $590M",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQM291YVVkeXNoWG9IVl9sTEdWZlhLa3I1bVZpS3dfYzd5eXhTU1UwajBYUDltMG5yOW9FOG13OUZsR1dfRzhiMzdILU5LeVZoaV9BdWtidjRYXzJ0Y01TejUweDhKcmxoSXgyZmxXaTVrVDlmSE5sQThjWlB2Z0I4M1liWUw4bVlPM1ZEenViQW5QUQ?oc=5",
         "source": "Banking Dive",
         "date": "2026-09-08"
+      },
+      {
+        "title": "Why Chime took its marketing in-house — and what it has learned so far",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOUE1YUkxVMGhHcFN5ZmpNcHVDMjZzTXVwT3U2UGlramZHdzRDTHBzeVJMcUVIRkxiNF9BaHl2Q2l6TzQ0Y1Vrc2dUQkEySTAtNktubHg2SDMwSlRlZ0NLREFhTE9Dd25QdHE4SFNLMWN6VEZveE9sckRhcVRaUkJqOVJzWG1EVFl4WXI5endxcnJKMWJvM0lNS3Yxbjg0TEV1Y3J4OVdaWGRMWnZDWkJTTw?oc=5",
+        "source": "Marketing Dive",
+        "date": "2026-11-30"
       }
     ],
     "Cerebras": [
       {
-        "title": "Cerebras Launches Disaggregated Inference",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5Wa01Ra2tkTVkzMGpGTXY0NElXc2YzUEZzVENyUndWRmdyWjU3Vm1Zel9lWEp5bE9hX05abHVrc05pWHRNQWZ6NEhnTXhlcW0yeXFuejA1Tk1zamJDeURCdWJhem8wRjJ1Sy1rT2Vtcl8wTFRiRW9IZmZR?oc=5",
+        "title": "Cerebras and NVIDIA Collaborate to Accelerate Agentic Inference",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSWRjb3F6SlFybnhLcERBV3pUSHdSSmpRYmRLc2d6eGF3SE1kM2VGdFFxQ3JnaW90TDhmdk1kUjJqRFNuS1BMOVJraktDQWw0cnRQcWkyTUNiX05RMVpBVzRrdkpkR05UeUkxQjdjcVp3MElRcnZNY0pXZ1hJaENLd2VjSWdjWmg5RVNqVkpXYnRidlRYNW9ac0VnWERRTVg5TVpZ?oc=5",
         "source": "Cerebras",
-        "date": "2026-11-17"
-      },
-      {
-        "title": "Cerebras stock soars 17% on Nvidia AI inference partnership",
-        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE0xSFZjVjlad2c2ZDFwbWdWX0hiNkRaOE8wSndSU01Sc2NMWlJxLTF4RVU4dHEybmktT0NNUTAwNUN4VXZfSF94QWktWkx2YVR0UXRXYmRwNXZsRWpPZEZoNzkxdFVqdGxuSzktVWY2NXZJY1lFM2o2X2R30gF_QVVfeXFMTkZ4bnFwM0d1NW9QYlRFeldnRUJQUFdqOHEwc3VsZDVOb1BxMWJBVEw1RmRrMUFUcU04NU5QQzFPb2xBWTA5X3NETDRIOGJockwtMkFRa3hwRUNibnVjRU41SnZ2OGU5WWsyaEZjeWg1ZUpiZVBQOXlta3ptWDNrMA?oc=5",
-        "source": "CNBC",
         "date": "2026-12-01"
       },
       {
@@ -499,34 +493,40 @@
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
         "source": "Reuters",
         "date": "2026-12-01"
+      },
+      {
+        "title": "Cerebras stock surges on Q3 results, outlook raise, hyperscaler deals",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQa0t6YmVuQTBsSDJtRWFQQmZmc1IydkZ2UWtUUF9PRmpkWVpSanM5alQ5bzB2RXBxMl9XWjVQbXpBbndYZjZWQVktWmlXSno1R241WlpVem5zMzRGVlVfaU9kMlhfSWxkYWFwWHNPSFFSS2R0bGE4MGtfOE80TllMRUVpdUtoOWJWUExCRWJoSm44YTFHSGt3WmNRSWpqeEduRDVJNjR4X2FqbzZtYmRYU2RkWXJpaVFSSlQxN0gxa1RGdmtmRXMyNWRmX1kzM3RLblpfSTRKM0llZFdRZlI5MV9aaVpBUFE?oc=5",
+        "source": "Yahoo Finance",
+        "date": "2026-11-13"
       }
     ],
     "Yangtze": [
-      {
-        "title": "The Chinese Government banned commercial fishing on the Yangtze River. What happened next was remarkable",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQm02elFZTTlleUxzcjlpSU90OU0xYjM3SkxZdUhjT0ltQWxnYmJyNVFESTk2ZkVpMWg0UWRSV1A0bFFCVzQ5cWxIOXB5ZzJDdzlhVVN3Yk5fRklpYUhob2ttVTdoZzJjbWIzOTFfcGg4V2RDMVZLbVFXdGc5cThpMWFB?oc=5",
-        "source": "BBC Wildlife Magazine",
-        "date": "2026-11-19"
-      },
-      {
-        "title": "Yangtze River - Hydrology, Floods, Navigation",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sTWQ4THg3eU8zaWNvRndZR1ZHWVVSbncxWWxjVmtVX2pSWVlJeF82SVg4QW9XbTBaZ1FlNnZ2bGJ3c2tGVkdfdGRXZEYxODdKcTRaaTdHYUN4bnIzWXZ5a0R0SXZfV00?oc=5",
-        "source": "Britannica",
-        "date": "2026-10-26"
-      },
       {
         "title": "Electrifying on-road freight: Tractor-trailers in express delivery in Yangtze River Delta, China",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQTWp1R2x5eUpZdEFPWElrX25UNXJRRDF0dkJWZGhaelNMSmNmU0h5Um53VTNRdmNXUnIwWjRXQUI1QlFOUXZhQWZnT1RDV1JYeV9UeVQ5VGRGbkdfaWt0cWE3bjRoRE14VmxVaXNTa3p3UXpSaHpRNEwwUWVPNFl2Vkhvc3dYb2ZQSjlqY181SGR6R0FKTHZiZEpUTjd5TlFsZmZ4V3ZLeEJHT2JWbTd0clM0LTVkZERocUZXWWZiSGFoejVTUTljQ290MzR3ZlU?oc=5",
         "source": "International Council on Clean Transportation",
         "date": "2026-09-16"
+      },
+      {
+        "title": "Multiscale nonlinear patterns of traditional villages across the Yangtze River Economic Belt",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5mLXBPOFJjX0NNQnI0MGJTQVlwbkFfYjk4VWFJZ01nMnZzVGpiMktPZzZpemFDOWYyQWJGWEk4S1I1cmFxUVJtRVFNNGxaek1FSGxhdHpvSUJVZWtPZWE4?oc=5",
+        "source": "Nature",
+        "date": "2026-09-16"
+      },
+      {
+        "title": "The “Yangtze Harmony”: Bridging the Enforcement Gap Between Admiralty Arrests and International Arbitration",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOWHFlVnNuR0JKMnFEQXF6b1E5Vmx4Tm9YNmZia0I0VGhZNDkyWEpLUDlIN1VjNHlPbnhsa2NwQ1hiV3dTd2tWS1kzVS05R2xWNGJnZTlQYnc1dmRwZkNFQWV6NVY1UV9SR2ptT1JBa3BQanpYLUlDS0M1RWhBdVlBbVA3bnk2dHhIMmNOU01DY0FiY3FYZG8wUWdLWFNjY3VEcVM4MUl0Y0gxeVpMU1l3UENVa1h0TzloVFdMV1UyaXdNa0hKQmg3aXlnZXBHT1hVeGtnSXZJZmhSdmI0VWc3ZW1XZzdwNU9CMnJoSkd4elg?oc=5",
+        "source": "Wolters Kluwer",
+        "date": "2026-10-30"
       }
     ],
     "Perplexity AI": [
       {
-        "title": "UPDATE: Perplexity’s AI poses ‘unacceptable risk’ to children’s safety, report finds",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNVY4MnFLcjZ3T2R5LVNvTW56R0RXamlWZTB6TEY0b0VfcURmUk1qeTJLYjFXZF9xSWQwbG0ySkdTX1dlQm5NM0I3a0pPSnFwNFk3U0NZb0VpNEFDMDVhMlBtdVY2cEpIMHU3N09GWUtNSkdISGMxQjNoY0NrUmpXUndiZV9DMHlHTGZWMW1Tb1VRejl1X3F5NTN5aEJUTTB4aXc?oc=5",
-        "source": "EdSource",
-        "date": "2026-09-18"
+        "title": "Tool or Intruder? What Amazon v. Perplexity Means for Agentic AI and the CFAA",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNbW1qVzR6LVNQU3R6MURhMWs3alR1TUtEZEppOFpkUnBPcFExeVdBT08tRlRIYUxTRlhPNFdLUWpiQkhOVW53ODRPYkJEc2xCdnRhQjNZNHRFWDE3NEhJZjdwb043WnZ2cDJKbWNJVVBOMGFXRHJ4Y2VNZng0RGozMHgza3RyYlZVWVR2bkhlZGRGRTMtMVZ1ejdUWHFfd2tjakllMHkyalRFOW5EbWdlejhxemlMaDNyYlhRYU5mbnRxdXk2TWVR?oc=5",
+        "source": "Ropes & Gray",
+        "date": "2026-08-10"
       },
       {
         "title": "Perplexity fends off some claims in Amazon lawsuit over AI shopping agents",
@@ -535,10 +535,10 @@
         "date": "2026-12-01"
       },
       {
-        "title": "Swiss startup accuses Perplexity AI of stealing passive listening tech",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYjBzM2E2Z3NNbU5pZFU1UHFlNWZQY2RqLVVEY0FBazlqSmI2ZmdoekJoMUxnNEhySW54TmFDRWNkZ0Y4ODdTRzdlVDlIdkFJeUk3SHhHY0hxTHBMYWVrUnJDSTRaV1JwOUdMMnc1a1g2YWRQdm9iTG1zQTVNanUza2M1cGd0a3BmenFxMWNWX21ZMWpQYjUtNUl4Tmg3aEIxaWVz?oc=5",
-        "source": "Courthouse News",
-        "date": "2026-09-25"
+        "title": "Perplexity AI open-sources its secure AI agent sandbox SPACE",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRzYwUlNKRjB5dGNUak1GSmotZUxJeTZpbDZWZXlCYVZvRkd6LTluZ25Eb29URi02dk44ZTFHOTEwbXgxVHBDVTJVVGVEWGhmUXNKSldRbWtOcjNYYXVoVGtSVURVam9RRWw0X2VIaTZWTGo0SWYteEJVVFJyeGRkTm5vcnFjcnc4S0pvUFBZOFdYZ2FseGpnV2V1b0hBdw?oc=5",
+        "source": "SiliconANGLE",
+        "date": "2026-10-15"
       }
     ],
     "Chobani": [
@@ -555,10 +555,10 @@
         "date": "2026-10-08"
       },
       {
-        "title": "Lehigh Valley Lands Another Billion-Dollar Deal: Chobani's $1.2B Operation Sets PA Agriculture Record",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPc2dSdXNYX01SZEhnRXRIM2NIUzNvbmlhcWF0YllrRVRtZzVsREV6aHpYcXFpQ1BGLXB6T2RqZmg0M0tmeGU1T3pCc1BIZG1LRUF2R2hfTC1HZlVhOEFLd2Jqalc1ajJkMG40RVJmdjAtb1c2dzZqWVIyMW9zaElRa0VMY25wLXdfWUdpSHZtWVE5RG9TblQwckwya0ZWVFB4RE5Fek1oZjRWZ01uNTVrSzhlbnBSUVhVd25rei1KdUZEUE5QOGRnallPS1lvOVNqRloyRTV6WjZlRU1nakRwaTZvR3RqYkYzTjZsTnhQVmhoeC1mQnN0eQ?oc=5",
+        "title": "State, Regional Partners Help Turn Chobani’s $1.2B Lehigh Valley Investment from Long Shot to Reality",
+        "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQZF9ZUTBGdU44U0RHSVhjZEYxbmM2UDBsSDNWTHRwREFjV0tUSC1XbDBBY25ZblBfS1ZDWGNzalhPa0xOaXZMVWFIRjluNVQ4TFZrQ3pxOFZRRlVtT1pwU0Z2ZDlxV25JWUJnY25DS0pIZW5CZDgxeFloQzNyR0tUdjRaTTFGLVg4UjJKLXczcW9KZkRnUllEekpPV0F4cC1kVEZMYnZaNmpselhXTnZmdnIySUNxZThBQndRVGZNMVhob0pYc2ZFS3dneGIzajAxY0duWWk4b01QXzFuU3JHdmNFZkhidWc?oc=5",
         "source": "Lehigh Valley Economic Development",
-        "date": "2026-09-01"
+        "date": "2026-09-29"
       }
     ],
     "Groq": [
@@ -575,10 +575,10 @@
         "date": "2026-08-24"
       },
       {
-        "title": "Nvidia-backed Groq seeks $8 billion valuation in new funding round - Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWnp5aXdCQ3k4OFZkWjVYX2p0QWVGQlhtRDFMUXJWdVdIc1hGTE1XSVJweVFTVmdGdTBvQjhYdk45MHFSS1phcE41amdLTmRDa2dES2JTOVhtTjg5V0sxc29fUklCUDItOV9NZmZHNUVLWnJzcFRaZ3dYS0QybVZiSVhSb3RDRHA3SEVhbUljX2hHRXdO?oc=5",
+        "title": "Groq Gets Brutal Valuation Reset After Nvidia Deal",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZEQ2TWY4TUFTMnE5ZEVHVnJKSkM2MEFxSjNuN2daMnltUE12WmlVQ04tRV9mSnNtUmhjRzN6cFhyLXByOEhjNG10UzFPTGpaLURVMkRSS1dPeG5jekVIU1JWTDhaalR1SGJKbUprei0yU2dQWE1VTXRDaXpFdm4tbi0tR0pZUkREZ2dsUml5emx0RjAyZWp1QkV5c24?oc=5",
         "source": "Yahoo Finance",
-        "date": "2026-11-06"
+        "date": "2026-08-17"
       }
     ],
     "Miro": [
@@ -609,21 +609,21 @@
         "date": "2026-08-07"
       },
       {
-        "title": "Rippling sues AI startup Runlayer for infringing data patents",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWhYaHlWbHk0SEJDU19XbGZ5ajc2RWJZNVFLelQyMVJjaEVjN3hhZG05QkxUX0EtcFRYTEZCQkw4aEthN0ZxQldVOHU4Zk9kdHRrNDhpcHoyX1dwdVBnM29mb0lsdXQ1c3ktSFdNeWZmdEZEVjViUE9GV05KTmh3alcxN2lhRWNxUEtlYTF4bmZwSkVETm04VktTWHhyRkhfSlpPSXVzMy1fUmFBVENz?oc=5",
-        "source": "Reuters",
-        "date": "2026-08-10"
-      },
-      {
         "title": "West Coast tech firm eyes Wacker Drive for new Chicago office",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQbmJNQ3h0YW56cnVCVThvRHgyN1dMcFVWNEd2TzUwLVNnMXBoYm5lV2lpY3QxbC1NX3o4V1piMGF5a0VtYjVMbGNrS1IxM2JPMjhXNWY5MndDWU40VGRuUFRYUnhUekExUWpvbU1PTlBPd3ZmcjRkZmtGcndUQjBWZXVWN0dMTUJFRl93allIYWpMYjhJWTRtWDZ5cnFqT0E1WGxxUnE5N0Y?oc=5",
         "source": "Crain's Chicago Business",
         "date": "2026-09-04"
+      },
+      {
+        "title": "Rippling sues AI startup Runlayer for infringing data patents",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMWhYaHlWbHk0SEJDU19XbGZ5ajc2RWJZNVFLelQyMVJjaEVjN3hhZG05QkxUX0EtcFRYTEZCQkw4aEthN0ZxQldVOHU4Zk9kdHRrNDhpcHoyX1dwdVBnM29mb0lsdXQ1c3ktSFdNeWZmdEZEVjViUE9GV05KTmh3alcxN2lhRWNxUEtlYTF4bmZwSkVETm04VktTWHhyRkhfSlpPSXVzMy1fUmFBVENz?oc=5",
+        "source": "Reuters",
+        "date": "2026-08-10"
       }
     ],
     "Yuanfudao": [
       {
-        "title": "Shuai Ke (Kenny Shuai) - CEO, Algorithm of Learning",
+        "title": "Shuai Ke (Kenny Shuai)",
         "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VSm5wMXlIa0NSTjhpUzNLQXBROXdLUkJXbVFCWmZlMWh6bS1xMXZ2NFFzYWRLUVdRdzBWdWZjVTZmRlJUMVY3Q214a1hyNnltaUE?oc=5",
         "source": "yespress.io",
         "date": "2026-09-26"
@@ -643,31 +643,25 @@
     ],
     "Discord": [
       {
-        "title": "Introducing Social Updates and Discord Integration on MTG Arena",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQam9ZSFVtMm9LTS12Sm1PUW8tV08yTk1PMUl0aWRiQnBBYldTVFgyM3RucVBOWFE4NXVpZEh5UUtaS2JMUjdlX0FmbE5HaGxZVGFYS1hPTXRWSF9HOG1tbzBmTHM4VHB4OUZvNnFBQnhyenZlZ2gwaWt5SW5sRzdJSkRLU0RpYUVkX1E?oc=5",
-        "source": "Magic: The Gathering",
-        "date": "2026-12-03"
+        "title": "Discord Rolling Out Rebuilt App With Faster Performance",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBMa0hKMWJXSjdkZDRIYmV1MXB4NkQteldfcEpGMEJOUElFQmFrQ2xQeEdqT25SQXRjWk4ycDcxZENLQnZ4bHlqSHF1cXNjSkRDaktyTnJDMlN6OVlGNE5LdzEwcVloZl9r?oc=5",
+        "source": "MacRumors",
+        "date": "2026-12-10"
       },
       {
-        "title": "10 Of The Coolest Meta Quest Apps That Could Change How You Use The Headset",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNXNKR09abzRQYVlybV81QUNkYmZIWUNiMWFERzAtczQ5SldQSkxtU0t4Wng5MlkzLTdoWDF1TEx1Mmk4eHpZZEg4ZlBUM0dSVEZQNG5JN3lMMmwzdE9NdGZOdmM5X3FHSHZQclMwU3hrRmVGaUViaVRaNm9aa21FSzRKTTFXcGc?oc=5",
-        "source": "Engadget",
-        "date": "2026-12-07"
+        "title": "Discord rebuilt using Rust to reduce impact on PC resources and gaming performance — early access program up to 10x less resource-intensive, using less RAM and CPU",
+        "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNR21tUHNMZkZXQ0JJdzU1S1pCRHREMURrZHNaWEhPeUV5NGtSdWpNbWw1SnV6cklsR19kZENJZWVPaGxySGIzMTZ0YTk5VUZXQ3I4bUZrWFpQNFNCcHVWOWZ3VldWWWlNUjNpTllYY2JRTWtkUy04TEg2OW84WWUxam1POVlncVBZa01OaS02SDJuU3o2cl9VdlFfYlk4bFVaVm5Yd0NTemxMbjZfNTBwbjRsTndBZDdIRWtJSDNnYjZuSzdFcVl3aENxalNLcEY1UDRmZFpOT3dWWU9TQkJsVTV1YjNpaWd2WkFIS3ZMd3NmeC1XeTA3d1ZFZktFTUp0MnFCNHFXVHdfb1prZWt0ZlVibWdPZEpxLTNEWVJyaFNocVphbktYMlhkVGEtd0xkQkYxUHFR?oc=5",
+        "source": "Tom's Hardware",
+        "date": "2026-12-11"
       },
       {
-        "title": "Discord's new desktop app uses less RAM at exactly the right time",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWHlKLThOZzUxWWZKTENQNGxjZG1HUWd4VzV6dXFJOGdUYUdSQXA1VGJVTFEzZTVOc0w2bDJqYkJ1WDQ3R01sYzNUQzRNY0ZsaHFCZExYeW1DTG5SWlE1VXlRS1dQaG9KbDVLaVFSMGlaZGJVWUlncGZxbUJDNEU4cnlJYjZyUGJKVUF1emxtTGx4eEI3WEQ4OS1tdXFrTTJMTEJvZS1DWDBpNDFBT1pGaUxQQnloem03ZGdKZ0hxVU42bFNKSUU0dkxSUzFib01o?oc=5",
-        "source": "Windows Central",
-        "date": "2026-11-05"
+        "title": "Discord presents Discord Phoenix, a faster version of the app for Nitro subscribers",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOY1pnTHQxUFVDR29aNU53azZNNDV3Qk5DeEJ4WE5CMXVYWEhsV3R2QmFrUUdidDdvd1B6YWxTRUd6ZmRLMEd6Qmh6WXdreEV1b3hBMnRoMW1HZDZkbzR5NU9KYTc1dFpqLTBUbmxDcVg3TEN1NXBFYjlEZFgxMnQ5TlBQd0o3TnRaanRZckNnUHVKZEFKcnRNYWRWeWhYalRsSWl0aEdjZUpEc3lka1M4RVY3aFJsd3hBUTdpaGpXNHI5U2dlWHc0QmItWmo?oc=5",
+        "source": "Instant Gaming News",
+        "date": "2026-12-11"
       }
     ],
     "DJI": [
-      {
-        "title": "The FCC Could Cut Off Future Access to Popular DJI Drone Models in the U.S. – Here’s What You Can Do About It",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC16VWdSNUdKcEhvS1U2M1BjTWltS1E5OVhFWDAydGJwcjdiQktHdkNENDQzNjRtcWlHby1kNTg3cUJwV1RNM2paOVlmWmdkNDNwSWZIYk1DSUtlZk05R0dpTUNjNk5RNFI2RFVRSlE0N1dEM053d2t3S2JUR0NCRkpDTERMNVZkS3RyZXVxSTdrMHZEZ0ZrSy1qenZ5UHJlRERqN1UwU0tVNzJBOVI1VzZzWXZyLVdzSGh3em9xRGNfVENFVURIOHUtc2pGQW82MWM0atIB5AFBVV95cUxOdlJ3VTIxZDlEeGtpRUZGSWFXYTdXVk9HS1RFRTBCLXRvTW0wcUpfTTlZeVAwY3JRdG9Dc0UxUnRfYldWRExRcFpQR0dMSmhIbzZVNTcyaVJXQS1SWFBIVnNlSENNS3VVV21TNzJtVDBHWFAtQlpqdi05QUdKekVEZ1UtY01sb19ZLXJqVW8yNnp4VTYwUlFfTHZOWmU5LU8tOXVJN1lQMnZ0WkZJWVR5ZUtFcG9iU3Mxd2RRanQyNUtFT2xMZ2Rvd3BWNjFUQVFmSU1MbEM4UGF0UHZHQ29iTktESEU?oc=5",
-        "source": "DJI",
-        "date": "2026-08-07"
-      },
       {
         "title": "DJI retires official support for 11 products next week. Check full list",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBUeUVnVWFoTURCeE5ockNxa2ZndGx1TmJlNldCMUdUM0VIREs1X0dYQjlTNlMyMldfU0I3bXg1dDhESllfQzcxbHBZRTY4eUtyQkVGZml2THFrVjM5OEpwY24wWFIyb3d5dHJUQ2NHNWQ4WVE?oc=5",
@@ -675,10 +669,16 @@
         "date": "2026-11-25"
       },
       {
-        "title": "DJI’s 4K Self-Flying Drone Drops to $139 on Amazon: A 365-Day Low",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5Ib19IUEdpRE9YdkFQYnRSZThtTXN0UHZMS0w4Nlh2Q1hfSF9GRzRaY3Q1LTJTQXREN29pTlBXREJ3U2dEelgxVXNrTS1fNjFfUU9kb1lsdXR3X1lfTmQ4OVBGdWt2c3NQeDd1TDhKQjZZVGRMN0VadVI0QXQ?oc=5",
-        "source": "Y.M.Cinema",
-        "date": "2026-10-15"
+        "title": "The FCC Could Cut Off Future Access to Popular DJI Drone Models in the U.S. – Here’s What You Can Do About It",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNcC16VWdSNUdKcEhvS1U2M1BjTWltS1E5OVhFWDAydGJwcjdiQktHdkNENDQzNjRtcWlHby1kNTg3cUJwV1RNM2paOVlmWmdkNDNwSWZIYk1DSUtlZk05R0dpTUNjNk5RNFI2RFVRSlE0N1dEM053d2t3S2JUR0NCRkpDTERMNVZkS3RyZXVxSTdrMHZEZ0ZrSy1qenZ5UHJlRERqN1UwU0tVNzJBOVI1VzZzWXZyLVdzSGh3em9xRGNfVENFVURIOHUtc2pGQW82MWM0atIB5AFBVV95cUxOdlJ3VTIxZDlEeGtpRUZGSWFXYTdXVk9HS1RFRTBCLXRvTW0wcUpfTTlZeVAwY3JRdG9Dc0UxUnRfYldWRExRcFpQR0dMSmhIbzZVNTcyaVJXQS1SWFBIVnNlSENNS3VVV21TNzJtVDBHWFAtQlpqdi05QUdKekVEZ1UtY01sb19ZLXJqVW8yNnp4VTYwUlFfTHZOWmU5LU8tOXVJN1lQMnZ0WkZJWVR5ZUtFcG9iU3Mxd2RRanQyNUtFT2xMZ2Rvd3BWNjFUQVFmSU1MbEM4UGF0UHZHQ29iTktESEU?oc=5",
+        "source": "DJI",
+        "date": "2026-08-07"
+      },
+      {
+        "title": "Fly high for less with the lowest DJI drone deal we’ve seen this Cyber Monday",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOblAzRUEzdERwQUFTWXlpTGN2VkNYcnlFS1FZcmU5cUpuSmlWdXRVZ2ZxUE1scFhqS256QWpuUzVzUUt6anUtMjRxd1hla2RVcFQ0VW5FODBBcVFLd21tdU9XcHhWV1F5aWlZQXJhS1FpcG9GcUtyS2paMnNrZ3BQUFI0VFBRaWlEWjhLYU9uT3Z6WjQ0THNiMDVkUlVkMUpqUEtNM01hMHdld3pPQWZYUjlidnFIZkE?oc=5",
+        "source": "Space",
+        "date": "2026-11-30"
       }
     ],
     "GoPuff": [
@@ -689,36 +689,36 @@
         "date": "2026-11-23"
       },
       {
-        "title": "Instacart partners with Gopuff and widens Airbnb grocery delivery",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeEUzN3VwcUxVZXh6aXN4bGVBamJZeWRtRkRTWkdxcXhTUGhWNXpWZVRlUjlBRWRTMEpuRllidzljSVNLb2doYVhzblFTc05MekktR1VoVnV2WXBmc0daQllxekttdEZDTnZQZUdHcUhjVkwzeDNhUVR1VzEyblBGYTJiek5rMUFreTVmeWI1UEJ1ZVZ1VGpORjlrVTlZeEt4R3RiejBTN1BiYmM?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-09-23"
+        "title": "Philly’s Gopuff is using Elon Musk’s AI chat bot to speed orders",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX2ptcEhpakRYS1piT3FpWHp6REM3UTdOYTB4SzRSUzJ6ZkI4eHZHb0RqTklJTmhzT3BTdndMb2c4ZDRPSkZjRzBycG11OXR3eWlINnFDMmEtTWg4cTRmZlV1eWI4bVdNY3JYeEppR3d4S3NzUzdpVEhxUnpfM2JxbXhZWC02dWIyeDZGU1BNbi1SUQ?oc=5",
+        "source": "Inquirer.com",
+        "date": "2026-11-12"
       },
       {
-        "title": "Philadelphia-Based Gopuff Could Soon Complete IPO After $250M Fundraising Round",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE54VE1FcDVid3lMRlV5dUY2RFN0ZjF2WkpUdm9DWDNRTW9oalB5UmpmYXFIcE5GYi1vUlg4RDFqdTBFNGI4VVRKRFlXSjFVOFhteG9qNW1iajYxSE9BYmdNY2EyV3drR2IxT1IwTE56VlZGWlBV?oc=5",
-        "source": "PHILADELPHIA.Today",
-        "date": "2026-10-04"
+        "title": "Meta's Muse can now shop for groceries through Gopuff and deliver them in minutes",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWVB2SktCbkRkOXNpaS0xZU5FQkhJYVlmRUJOcm1lWlE0SndvLXAtazF4Yjg4QVB6VTl3Nm8wZi1MRmQ1bmc3QTZpRVlFZjNsZjhEN2wzamxXMzYtczdXa1RjcjdtNXZ3Z3Y1NWN1Z1ZEUUN4Q05xNnFaWGFPU3FOLUE0ZVNieDFhUWJidjVWNGc0el9tdDJuSU95VkdHZW5Da2RwSENodENHUExkX3ZLb0NR0gG3AUFVX3lxTE4xbnlmbUliTzBObFVpcVlGdXhDdEk5c0hLMG5QbGkwNWR4QWdaUVR1MF9HU1hOSXhkX1p3Q1ItTm1kY0pRUUdSdDk4MjRHSTUwR2hRbTFXaHRVdE55WTN5UFRGTnhPaXpkREFqa1VqT09TSzRhallRWEFCTVdiWk9kSG93cTVESUV1OTAtaWVWWktOeWxGUEJMN3ZqdDdUN3l3dGF2dWlJbUhIX3NsUERsakV2TDhTWQ?oc=5",
+        "source": "Fox Business",
+        "date": "2026-11-24"
       }
     ],
     "Nscale": [
       {
-        "title": "Microsoft pulls out of UK Nscale data centre deal over power delay",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNMmVDUVQyZjhnbFN2MHQ1MHVPMHVpLVVsUFE1aU44Y2QzMUx2a25MRXR5OWtkTGd5RkViaG9fM3lZcnFHblYyT2xMeGZ3MHI3NkFjQ0FhdWFVRWlmdHlPRDRFRVRsclFpbUExakpiN3Z4aGMtODdDb09Mb0xXbnIxdU04ZmQ3UTEyTkhQd2EyMFhDNzQzYVgzZG9FeDlNYTJTanNOOThVSGRTb2RnRWdCajBVXzFMcDB4MWZpbXR1STMzZ1JaOXRr?oc=5",
-        "source": "Reuters",
-        "date": "2026-10-21"
+        "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcE1pZ21zTXpmQWtFMlR5U0pYVzVmb0oya3g0OHgzOTNyNzM3R1I3UmoxbmpNSHM3UjNuaGRfMnpnTldfSkprWDRXYm14d1J4ZFpSRkl5Q25HdV9UTllMSVE2RXJXTkk4eTVBMGlyeGxlZjZjaVF3d1BES1A4eXIxRlBXYXFjeFpQc0pjdGZKUDd0aUhUVnFZR1MtMXlOeVZJ?oc=5",
+        "source": "TechCrunch",
+        "date": "2026-12-10"
       },
       {
-        "title": "Nvidia-Backed Nscale Reportedly Eyes Private Route As AI Market Sell-Off Clouds $35B IPO Plans",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU1MVVhYcktVMnVtMDlBWXFvcHRTdWlsMWx4ZVVVTkVnU2tLdVpUUzJaLXpjcHZ0Mmd5N0pPb2d6OHVReEdiaWFRbU5aV0loZVdpS2xwdGNpSlFxTG4wM2ZQSGJGdGg4WkpOUVNQbXMxcTBWd1p3VlZtenUxQ2hZYjlvczVqTW1RM2p3WjFzZGpBUFNLMGlLbzg2YThadm13alE?oc=5",
+        "title": "Nscale funding squeeze halts work on giant US data center",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPOE41OFZpRUlyREtjM1RCcG1SQjFTbW5ZQ1FPQzJPNGJSNFFfRmhSdjV0Q25hZkd4MWlzNzVlSjdyc0hRUk1iS0tKQVpxcmduRVhvMUY1LUFIU21GTEwwUjItMy1TNTBvSlVUeEFVeHF2aUVHZnFHYzVsYUZWQ1oxNXlLdnpfY0pjRUdoUGt2ekV6a0liMmh0bHZHUFhyUEk?oc=5",
         "source": "Yahoo Finance",
-        "date": "2026-11-24"
+        "date": "2026-12-10"
       },
       {
-        "title": "Figure and Nscale Sign Strategic Partnership For Up to 100,000 GPUs on the NVIDIA Vera Rubin Platform",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBObGFUbHRXenExUlN6ZndPTWZ1SFVRSi04TW1sN1NTZllKbFh5QXZiNXBlSmFuSnlxZ2JPOWZqTEh0a2FMMmlYS1lmaUh2SkFiNWFFemZRSGdBcWgxUzNSSlo3XzQtTTZSb2FZQUVLcFJCT2hJM0JqR05waw?oc=5",
-        "source": "Figure",
-        "date": "2026-09-03"
+        "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZDhrMjhFVHZBWkVLNVBNQ1lfNUhNNjZlWUN3NjZrWFZqa0dnRHlQOVdQVEpxRl92ZjZnWER5Y2wwNmNrbFV0SlpfZWxTY1BqaVRaZUt1ME1zX2dSVzRfZjhqTG5SX191UmJOcXpCcXhudVFzUTF0cnA2TjhTOEVNcjhKY0UwRUJqVjJ2eGQ2WDVYZW5xQkhZVTdzOVRtS0lHUkdFeWZoMmdzeEQ5QmR5bjRQZw?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-10"
       }
     ],
     "Bending": [
@@ -749,10 +749,10 @@
         "date": "2026-08-04"
       },
       {
-        "title": "Mistral AI publicly releases Large 4, targets cybersecurity users",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORGVVeXl0bmw1cnBiUkdkU2VRT2VPcWtxSHdNTmQxQ2xlOUxiSW1aY0J5eVd2T2RPYXJQdlEwdWpSSzBuRlZmcHlHU1F3LTVCVmo3ZzZqbXRDZ1pmaDdEMkd0OFIycWhkWXhydlQ4Z0UzZ3FHbUdaaXJOMGVSRFhwSkZRYmFGcWoxeUlQUWtBUVBlZXM3NkgtRGN0dE81LWxkMTRGVnFSSnJWUU83SXRONUJPQm84a0pl?oc=5",
-        "source": "Reuters",
-        "date": "2026-10-29"
+        "title": "CERN and Mistral join forces to accelerate AI for science – Home",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQllxbHdUcnp1V0NUay1vZUlyNnJTNjJmZXNsbWN6Q1JCM2ZRRUNHWjVQRjYydHBlLU82UWJlUUhzX2JCc3h4TVFCUEZkT2RNLUpZMm9WLUdLNlB2ZG1ScXBJZ1hVM1ctd0JLUU9LWEluaTR5eG5HMHg4UGZGQnBYWkRB?oc=5",
+        "source": "Home | CERN",
+        "date": "2026-10-15"
       },
       {
         "title": "Microsoft and Mistral expand strategic partnership to give enterprises and regulated industries frontier AI they can control",
@@ -763,22 +763,22 @@
     ],
     "Xiaohongshu": [
       {
-        "title": "Chinese social media firm Xiaohongshu taps Goldman, CICC to work on Hong Kong IPO, sources say",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQbnFaZll6bVd1clV0ZHl1V2tBX1QzQmZ2ZlllQTlrWVFkdi1ickFqN2pFZldJeXhzclIzd0pkSnhNQWlWcHFNbWFEcHREbTdTVHBSUTBRSU5mVHdJSDVyZlpZdmNWY0VSa0cxMW9rUEV6MFpZek1JbFV4SkFQZVgydV8tRnFqR2I1TkZOUUNwSXFvdUgxbnFEOW1aXzZnOUhDUTkxV0NGYXdVTTRKYjlhZklHUENvM1h1SDU0M2FHSjhjZ0ZvVThZcEJn?oc=5",
-        "source": "Reuters",
-        "date": "2026-06-16"
-      },
-      {
-        "title": "Chinese social media firm Xiaohongshu taps Goldman, CICC to work on Hong Kong IPO, sources say",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQRnVWYkpNNnd5WDhnTXgzTFpCX0djeUplNm1LZFc2eWdPRktJVkdCeXZuc003cTVhWnZrT25FbXZ5UzRFMnRRSEpEemZWTTFEcFl2cWkwelhOSXhwYVYyaEVRZFY4aEd3aEFrcGxnT3RUZ29TTEZlWnRwQ2VKZVdHdnJhdFE0U1I2eG5MT0tOS0E2UmtHaV9KU1ZfUWlGb3RoT3E1Nw?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-06-16"
-      },
-      {
-        "title": "Xiaohongshu Is Said to Ready Hong Kong IPO Filing This Month",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSGkwb1pRVmRwZ3lodzFrX0lkNTdVSWMydXU2bUFVVHVFX2tpaWlYM0RkTUYyRHpRVGFhRzF6OWxneU9hdnhHWEY1YWpwc2pHeVJIYmt1aGlLUFQ3QjRHTWR4bTJpbFVJMDVrdXFEaE9yZ1ZzakJzVjY5RWVtYmdvYWJlMlp2TDJ0YlY1Nm1Md05JVWlpd01ZWVh5akdxbk50X3E1WWFmVTBiemZ6MXZqdQ?oc=5",
+        "title": "Private Lenders Push Neocloud to Drop Chinese Client Xiaohongshu",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRmVRWFNyV01QYjRBYmNTOHRVMU9iMXpuc01zSFQ5Vlp1SERsd3NtdXFlSy0xNW5hbTdsdjYyUy1BRkJMR3psc3pSUjloS0NtdTZQUTZYOTRqV1NaRHNoOHY5aFFHejM4eGlOQWxzYl9jZ2stTW1leUN3cW9Cd0NNaURaLVZpQjRrX3B6SzVCNzhhbTdmQkM2UnhUMC1UcGtraEVqR2FCUDNod05ycTlUUzNwSjVsQQ?oc=5",
         "source": "Bloomberg",
-        "date": "2026-06-15"
+        "date": "2026-12-09"
+      },
+      {
+        "title": "Xiaohongshu's Hong Kong IPO plans face scrutiny after complaint about corporate structure",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOMHpfZ2szTV9KckEyMXpqZDJzTUdBNXJaUVVQZWlpc1p5T3k1Tnh1VHFoTkdZSkhYSzFsdkNCcHdRSXg4ZUkwYXB5UElDNG9iQ3RyLV96ZTB0ZXBZbkVXTDgzb3kxN2I3cGtndjU3RS15LUplU0Roa3BySG13d1ZYbXBmcEdxNXNNQTVtSlhyU0l4dEZ5akU5NXlzbFZXZmJtZ3pTZTVIWTNmLWtpMUNzYzhyeGQwN2VndlNfbWQzTW54ZmtoTUxlUmUzdEM4dw?oc=5",
+        "source": "Reuters",
+        "date": "2026-07-28"
+      },
+      {
+        "title": "A Now Or Never Moment For Xiaohongshu",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPcE8zUXozQkZEMlJ4RFhGVlN6QV9Ta0VpeXF5bDlaeE51akJDdmZrSHpPblJnajBfV1VuWVhOckFNM1lJbmZPaGhveEJFcVN0eEJ3TV9mSE1MNzNCbjhGNndncUk3ZXRFa2pteFlzemxrSGhYTE5EbjR0R2EweE1kS0xSTi0?oc=5",
+        "source": "The Wire China",
+        "date": "2026-06-28"
       }
     ],
     "Helsing": [
@@ -795,19 +795,13 @@
         "date": "2026-07-13"
       },
       {
-        "title": "Latham Advises Dragoneer on Helsing Series E",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdXBrNDl0TW9OM3o1VFd6TS1tME9Md1QtME5aT2VUNG4wZTlGOGlSVGVDbVRXalJoZ1VPTk9RcDd2QnJKV0tzRTJFQjN4dkt6QW9KUlQ3YjlVRFZ4TW5zSVNQTlhvM1BMdTVwTmVpekxUVnA5NFRoYnRoaU01ZjlDOEVmSkpydw?oc=5",
-        "source": "Latham & Watkins LLP",
-        "date": "2026-07-14"
+        "title": "White & Case advises Lightspeed Venture Partners and General Catalyst on Helsing’s US$1.8 billion Series E financing",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQdGhhWDMzbVE4YlVCMzM3Z2QwT3FlOG9hSUtkZWdxWGotVVh3bkJhSDZ5Yl9oUF9YX1ZWcHBBcGdtdlM3dzhtNWozdW5BLUpDcGl3Zk53RnI3RHh6UXJORk1KQ3Bpenh2QVNBU2JUelJpQU9NNTJEaVlMeGtXUy1XZzhXU09nYUJ0Q0hPYXpWYlcycGN2UzJkdFp5dXRKemE3LWcxbGViMGlnckYzM0tkbi1vWEdpRkp4NmFMeUV3?oc=5",
+        "source": "White & Case LLP",
+        "date": "2026-07-15"
       }
     ],
     "Skild AI": [
-      {
-        "title": "Skild AI: Omni-Bodied Robot Brain Passes US$100m ARR",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcEIzYUw5N2NyLXhwcEp2QlFxa2pmVmxjLWRsUVlsUGtGaWpUenlkaTFodkdmVlY3Ulh5R0Fqb1F5UWlTQ280Y2xZS1lQRmZVTW1KZ3hpeXd2WnlObGhkd2JqVFpHTUEtSGRwN083d1BFaFNaQUs4Nm9VZTliWnJWWUh0eXNDZw?oc=5",
-        "source": "AI Magazine",
-        "date": "2026-11-04"
-      },
       {
         "title": "Picture of the week: Skild AI robots trial at Pittsburgh International Airport",
         "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxNYXBPZE1vRXFuNVdiSmk5NEdmdjhWTWFpUmEtRlduYW1DTFFrWjZKcUtqa05oS2JFNUFKczFUS1dKM3IyLVBLOUZGSXFadHJFSVVvTk9rSG0tZm9ObWphampPR3FSYWl0UGJQaTlqUk45RXVDWldFTzhBRTQ1b2FfZVBWUUF0bmJSQ1pjTHNLWTAzX3k4dVdIdHBzM05Zb0lSNDhvekQ0bmRkanA5dnJDRjJjYTBSRlRacVQ5RzlkOVNoUFVHRXVmZnB1NWlKSFFndjJudEROd0hhOGFDMHhzaFM4bGJCWGpoejIwc0p0MzNDdms2Rlp2NnhEWTNncG9CQkE1N0RCbXNPR0dhdTlLeUJTZzlGUmppOVhRbw?oc=5",
@@ -817,8 +811,14 @@
       {
         "title": "Robotics Startup Skild AI Hits $100 Million in Recurring Revenue Run Rate As Customer List Grows",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDRnMVBkQzlWX2d4UGlyT3VHYXdkVDdfM0xRdC1IbEh5WllNVzBRSmtPSXRRVlBpMFZzT2dmclB0LU9sYjVhcERLV2dXclRCWXp5bUsxcjlRNTQxMkYyMGNMN082MUdXdkVJQ0Y2cWZ0RVlWRW1BMW41VTBOLWV5bTNZMkxyUlZTenQtQ1BoTGdzblZHNmRJOGpaS2k5THBRTkRiR2tsdGpzSDdHWmI2azZwaw?oc=5",
-        "source": "Bloomberg.com",
+        "source": "Bloomberg",
         "date": "2026-09-10"
+      },
+      {
+        "title": "Skild AI unveils S1 flagship robot foundation model",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPem5reFYtX2ZaOEFvWUxUeW5HRkhZeGxnLWo2dUgxSm5yektocFlGd0Q2enE2S2RCUnlGVFF4SnRBR1h3THFJbTMyRVZqZDM0Z01ZUDNERFBvWWRTZXU1Uzk0QmJRREhBZ3k0VDY2TXRndzJ3TDVoZmh4NjZqbkZzNVpqYWsyNFQ5ZWFn?oc=5",
+        "source": "The Robot Report",
+        "date": "2026-08-31"
       }
     ],
     "Plaid": [
@@ -849,16 +849,16 @@
         "date": "2026-08-17"
       },
       {
-        "title": "OpenSea Slashes 20% of Workforce and Warns 'Prolonged Downturn' is Possible",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY2Y0VVpRTGhMMUlscWZGdF8yRVFlUlBjcURtb01BY01FT3NnWm94UGR3N25oYkZCY0w1OEh4dm4wN1RIbVA0d080RnpJeEI1SDQyeFdCelB0QzJmcFQ0Qk51V1ZWSUQzc2pwaTJwc3FZYS1kT0YtQUdqY2hYTmphYm1SMlR6YW1pUldSSDFaMGNwNmR3Y3BCSzhTLXUyV19mYmRFTFpwcUN1ZU5hazVzNWZtRVc?oc=5",
+        "title": "OpenSea Is Back on Solana—Can It Revive the NFT Market?",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLXlMaXNaTGFuUUdWdTYtYVJqVGlOaG1RbGpza3BEbkRGQ0dkX25DWWdnMzBKTkk0THFlZHlHQnoyVGpCN0xjWGRnelAtZXVkV3BUc0JMUWN6akt1Tld5OHo2aHZFNU84WFY3OXEzSXR2MWcxNFM2ZXBBRk5aSjVjcTdqMEEwOWhWRnJ0UU1oa3lydHVjLXJfNFQ5ZnJjU0dzOWE2Y1J0dw?oc=5",
         "source": "CoinMarketCap",
-        "date": "2026-11-22"
+        "date": "2026-09-11"
       },
       {
-        "title": "OpenSea CMO Adam Hollander steps down after 18 months",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1wUUJ4bHlrTUJPU3YtV3dTLWVRdDZQZ01RUlE3a1pXMFBoMzVYQU15a1djTnB4S0h0RTlvMXpWb29qbGk0WmFmSVM5MTlwZjh4UXR5cWo0c0IzSUZlQVpnLUFoaU5CYkdvSkxjZ0pHVzFtYkJoajJQbHl3U3A5U2s?oc=5",
-        "source": "Crypto News",
-        "date": "2026-07-30"
+        "title": "SuperRare vs OpenSea: Which NFT Marketplace Is Right for You?",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNVlIVkw3M19OMGZzeTMxdkc3Z045d3JpcFpULVdaQlZiN1hnamRYdmFZV3NiU1FuYnFOQ3E1YjAzUG1aTGkzVFN0VThlS3lxdmJpaFNMejlibG96YzRKdjFidWdrSlJzM0NmVEtoankxazdRRU94c0tvbFVlSU9RYnVVRDAxai1S?oc=5",
+        "source": "OneBullEx",
+        "date": "2026-11-16"
       }
     ],
     "Grammarly": [
@@ -883,22 +883,22 @@
     ],
     "Shield AI": [
       {
-        "title": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRk5sM3I2clNfQ1lwdEZicDNXT0lTeEZDVnR6dzNPeFVkdlFXR0x4R2Vub29UVTFXNnpnOGFuc3l2dzJoNjVfZFF2YTRJTV9zbTZrS1RYMUhVY0JSWm1VNWhnRUZlcmJLVlAzOG8wNVJtT3ktaWM2TC1CdUU4Q3ctSDktUkZHVkZJM3hNQUZuNjFUVkdDcnljOE1ZVDNFVUUwV0dxWG1rWnRTak5iSTg1UDYwQWdZM21DT3daaUNJYjVKbFNaY1dXOHo0WnMza1E?oc=5",
-        "source": "Shield AI",
-        "date": "2026-11-05"
-      },
-      {
         "title": "Shield AI and U.S. government investment in X-BAT reaches $400 million – Shield",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNm01V2F0WnVlS2c5dGFNNk5WTDI5NjJfYlFDRU5KcGlNeFdpTnBDS3dCMmpibWNPUW04RTlHZnUzV1Z4aVZmc2RmbE1aNkxLVVNUMUwxLTUxRkZHcjFDci1tR3VWczdJakhhNFBRcUxYUUV3bmlULXkya3NOSzZxazZjZjVrRkh0STVHWVhOMkI?oc=5",
         "source": "shield.ai",
         "date": "2026-10-08"
       },
       {
-        "title": "We Built the First X-BAT Prototype in One Year. Now We Put it to the Test.",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS19FUmh4dzR4X0ZJbGhoYlJMeGtVcTlqNjgxNFQyTVNZSld4ZTl4WHVsS1lWMmxUNTYtNXExbUZBVkE4ZlBpSEMtMk1DVG51aDNnTWlqX3BGdXdXbWE0bF80MC05TXhwbXB5Z1pENlRsMnVXQVE0aG1GQWRSSEhlZUdsT2F6b0FDVVZwOFVDM01xc2tyaVE?oc=5",
+        "title": "Shield to acquire Echodyne in a transaction valued at $5.3 billion and raise $2.5 billion at a $28.8 billion valuation",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRk5sM3I2clNfQ1lwdEZicDNXT0lTeEZDVnR6dzNPeFVkdlFXR0x4R2Vub29UVTFXNnpnOGFuc3l2dzJoNjVfZFF2YTRJTV9zbTZrS1RYMUhVY0JSWm1VNWhnRUZlcmJLVlAzOG8wNVJtT3ktaWM2TC1CdUU4Q3ctSDktUkZHVkZJM3hNQUZuNjFUVkdDcnljOE1ZVDNFVUUwV0dxWG1rWnRTak5iSTg1UDYwQWdZM21DT3daaUNJYjVKbFNaY1dXOHo0WnMza1E?oc=5",
         "source": "Shield AI",
-        "date": "2026-11-04"
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Shield AI and GEK TERNA sign strategic agreement to jointly pursue the development of an X-BAT sustainment and industrial base in Greece",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQWkVEbm80VURHTWJsd2ZsWmpJWURkZmJPb3JhbDdtT1ZDQVhDd3VDV0cxNVBXSlpXMTVzVThQV0F0ZmpXcDdWRGE1amdjYlpUN3dUNFVSdjFLWUwwMGdEMVdEdzVsSVhfUE5rZlFaRmk1QU9zUl92OXF4TzdyYkY1a3YxcUJfWUh0ajZrNDRvMDVHLVZzNXR2Tjg3aXR3VHU1cDAyejRZYzcxdThlczJXWl9uZW1hNkFxUV9FM1BBQnR2UEVMXy1aMFlwLTltN3pRbFlJYnZ5MUlQWHFQbVRqMmZrSkdaZnhGalhF?oc=5",
+        "source": "shield.ai",
+        "date": "2026-10-08"
       }
     ],
     "Devoted Health": [
@@ -949,10 +949,10 @@
         "date": "2026-10-13"
       },
       {
-        "title": "OpenEvidence clinical question-answering platform: systematic review of early evaluations | npj Digital Medicine",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IZVJ0ZU1ObTdwNXAzZE4tYkN0emxFaTAyLUdrSXJSdXByaEo0dGN3Zi11d21mYlNBNzdnQmJjV01BOGpPN0JMVWNsc09Hckk5RkZwV1BnWlNnMDc5Q3Bn?oc=5",
-        "source": "Nature",
-        "date": "2026-08-12"
+        "title": "OpenEvidence and NYU Langone Health Partner to Bring Patient-Aware Intelligence to 12 Million Visits in New York City",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPU1V0WmNxSkRuVDdNazZfY0xHRzdHR3ZOZjdoNGFyV0VGMEN2TEs3cGVyZG5iNVJJelJfaG12RWFIeWdGSjl1LTV6YmRfUGE2enYwUzNNN3JVNmZhR0RoOVlYOHBUT3FveWxZRUFLV0lVM2k1UERCbHJvekdtZTN1VHpTWUI1VHlPbWVObVlwZWlBdVh2Y3NkTnRBNkgwNldRVFhaUkJIWnJVUFo1ekNZYVllUEFaRy11SVo2OERicUdnV2pINVdoTlpVa2pCRFRhTGc?oc=5",
+        "source": "NYU Langone Health",
+        "date": "2026-10-29"
       },
       {
         "title": "OpenEvidence makes enterprise AI free to integrate for health systems, practices",
@@ -963,42 +963,42 @@
     ],
     "Thinking Machines Lab": [
       {
-        "title": "Thinking Machines Lab is closing in on a new $5 billion funding round at a $40 billion valuation",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3RIWjQyVzNMbGh6TXRFLWFJNVJWNjhuaVMySWZYendJb3BsbURidWIwbm9vMkNvZEhSQ2xDQ1d6V0ZnOU1VYWYwc2dNNTA2UDBfanJFTnNfLWVVcldHX21jWklUQi1uN2RkTU0wM3hYTksxZldMd01lRXJpTGZNT0hWbEpZeTVmTnFBQ1QwRml0MVBkc1VF?oc=5",
-        "source": "Business Insider",
-        "date": "2026-11-05"
-      },
-      {
         "title": "Thinking Machines amps up its bet against one-size-fits-all AI with its first open model, Inkling",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQallldHR1ZWkyZWFCMFk2QlpuOUVZSUtNczNlMUNSbUdJcjBKQUduTzZVdGR2NkNyWU4xWl9BeEFhYjJfdkl2SGRDY3B4RDE4M1hTQ3gxTW11Um82YUpmVm9fWkxSMEdlZXhpbkt6ZlZVUGdCTVVwNWZiR0VVM3hNQVU3TDFLdjNTMmg1Z1ItQXNiaEFVVFl5Zi0waG5JWkJZVk9LbzE0RDhnVm5TMGVrSzhLcEJIRUVlOGR1TTZvTEM4V1ZXZHhmNHg2VQ?oc=5",
         "source": "TechCrunch",
         "date": "2026-07-15"
       },
       {
-        "title": "Thinking Machines Lab seeks $1b raise at $40b valuation - report",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWXcyVWMzSDU2TmF2UVpRWE9ETzE2UzB6ZWl1TTFTOUdWaWNXNGVFVzBtMnFRNzJwT1hGU0s1a045aXV6TVJVcEdTV2hPOFI0cXMxaXNoRk5qbHVOdzBIV2c4Tng0MUZaaS01RzJzOUVRZ1FyMTRHU3RoUThnTUI5dWI5VnhFVFVLVTV0alBkVUQ3aUdUMlVwYUpn?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-09-03"
+        "title": "Thinking Machines Lab is closing in on a new $5 billion funding round at a $40 billion valuation",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ3RIWjQyVzNMbGh6TXRFLWFJNVJWNjhuaVMySWZYendJb3BsbURidWIwbm9vMkNvZEhSQ2xDQ1d6V0ZnOU1VYWYwc2dNNTA2UDBfanJFTnNfLWVVcldHX21jWklUQi1uN2RkTU0wM3hYTksxZldMd01lRXJpTGZNT0hWbEpZeTVmTnFBQ1QwRml0MVBkc1VF?oc=5",
+        "source": "Business Insider",
+        "date": "2026-11-05"
+      },
+      {
+        "title": "Thinking Machines Lab Strikes AI Partnership With Palantir",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVGVEc09nN3JFSkhKTXFxZzhXc1dKclRERVpDZmVWeDlOeUszREVIMmxUbVNja2kzbVAyRkhJNk9CMXozUHF3NjBHSkhmYUxjY1FSYk1ZOXRIS0VIMUI5MUxRc2I2dnE0a095RktJcDUwbWN3UnJ6T1BzUVNSbEsxZFFnLXk2aU1mLUFQUmR5TWFjampX?oc=5",
+        "source": "The Information",
+        "date": "2026-12-10"
       }
     ],
     "Biosplice Therapeutics": [
       {
-        "title": "Biosplice Executives to Appear on Health Uncensored with Dr. Drew on Sunday, November 1",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNaWxxcGZZQVFObUctNlo4SnhtSHBqVjhNZVlrcGdkeXFJWERXanRPZkQ2UGdLQWp1RkRwVEd5YjRFNkdBcjI2NHdnaDdzR3dTQUcwOV8ydVZNRlktd3NrZTJZNll0eko5ei1jbzBFZmlpY1VBNENRcWNoMjdxWlJsRUN3VnRuWWtyTXgxY0RZWldrMm5VYXlSeV9VTmtoN0txV3RTNnp3QXZ4Zw?oc=5",
+        "title": "European Medicines Agency Validates Biosplice’s Application for Lorecivivint (LOR) in Knee Osteoarthritis and Begins Review",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeWEwOFJCYW5nWDBfM045OVJjNE0weHJpa1E3UlhDRWZjSlVpUkVnN0FJazhXNE9UWHdyNGV4Q215VVQwdm0wbDZ4d1djOXlrUnEyY3VjMDlSck1SWlRzeXZKbTZVck9GdTEtQlNzdGZDc05IOXZtNkZXaUxMcF84c19ZWGN1VXdoZXRfNHpxZUF0elphSHF2YnNaR0dfTFd5b1czalB4NC1XQQ?oc=5",
         "source": "Yahoo Finance",
-        "date": "2026-10-29"
+        "date": "2026-10-02"
       },
       {
         "title": "UK’s MHRA Accepts Biosplice’s Application for Lorecivivint (LOR) in Knee Osteoarthritis and Begins Assessment",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNQlNRVWZybmpZTVRpSnBxZ1QtTUhTaVJNNkpSTkJJaXhSX3RURkt0WWhDcHUwcEJGVnZ2WnU0dHg5M0V6endWNVVxbGVTemNjY081cGRRdDJ6b1RYUDh5TlNpYklmWnA0WFc3cG9pVWhRQ3hheE02MnhBQ3VYVkt3ZXNPUVluRGx6UGg2WjFYQ1IxRjZOalFJNTBKeDZMTzRBdnVlN0hzMjhLdzYwU0VzS3VqRUVjS3dmbFlPUk1kb05XQ1dlVnNzSjE1YXVMN2xrT2pteUJVbU9nT200?oc=5",
-        "source": "Ortho Spine News",
+        "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxPT2JxNnZkNkw2MXRBNDVlMW1Ra0N5Mkc0cnN5aGFnYmg5a1Y2Umc2TmpTM3VaNG1QbTlqSzJZaGF6bkd1LWxiaEg2RUZueGdKVzV3OUozcDJzTzExWUhpUU9EU0IxWGRCUEUyOTRrOHlKb044VmdxSkgyMHFiV3FxSUlpUG1nQzBzcFI5VlZieTVRZ3VHWmwyY1R0ODlZMEVkaU5TVFNiSWdfLXV6SkFBVkZUelpZS0FhZUEyVkJDN2dSVFlmclVoeHdxb3JMcF9VVnhsclZXVERxS3k2VkNxVGVsSUJDajQyOHV6Mkl6WFowZ29Sa1g0dUhSX2JSX3RxVVk1QnBXSFg3clE?oc=5",
+        "source": "GlobeNewswire",
         "date": "2026-09-08"
       },
       {
-        "title": "European Medicines Agency Validates Biosplice’s Application",
-        "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxNdXNtQjhrcHM1SmxIZnN3MUprYnk2Mmdub3dUX1E3MjNKYU9fNzBiNFVEYjdCbS0yRTh3TnRuRVB1eUhaRnBHVGJiVjFBNGdWWE1rb0ozQkRla2ctakUxbFUxeXREbVpzX1JsemQzLVlJNVNqbjRpMDBOcXp0QVBKZ0lqcm5Qa3NqcS1kMnVITWxsVG51TE5VcEwyd1Fvd3AxT3ZHYVdpaURKdmQzRE5iVzJtYUdFS05tcGY5dmcxRUhsSzBsNmpzMWw5VUJvVFNTOFZHRjVYOXBBYVBHcEx5cWFaamw2bjQxT24tVVMxaEU5UGZsbnNCVWE1ZW4xRktoeVdzYXJuck1Cenc1MmxER0l0aDExMGYxekJ0YlpB?oc=5",
-        "source": "GlobeNewswire",
-        "date": "2026-10-02"
+        "title": "Organogenesis Amnuvx Gets FDA Review for Knee OA",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRmtJR3AwclhPSUJ0NTF3YXFOb016R1FZbkJQd3NTTURXYnVMWkxFcTFBM2hqUkxIM1JYLV90ejNycmg0dkpISWxuYnJvU1FGSExRU0thbUdoRUlQY3RYSlNENjlFdktlR3A5bFIxb0FSY1BtdHVEdTNRV29NMDQ2S1h1ZjVvaGN5N3RkbjdRbGdSZU01eVU2b3dXZXYyLV80dzlweGJrQzRldkNxaS1iMDhrVjFaNl9Db0JTTWtWNHlKWjBWNlJtTEhsaG53bkZwS3l2aW83Qjc0cjQ?oc=5",
+        "source": "AllSci",
+        "date": "2026-07-07"
       }
     ],
     "Bitmain": [
@@ -1035,13 +1035,19 @@
         "date": "2026-07-28"
       },
       {
-        "title": "GoodLeap Launches a Home Improvement Card With up to 6% Cash-Back",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5OdE9vMk93bkNEOFlOWG51OWs2dkZaTDZqVFZSRWkwanZPTm1oUkNMNnNLc1RNUVRid1p2bUJOdS1Cd3NReVdWcWprajVBSlp6TkJiOVRkNHI3VE9ZNnByRTRwZ185SG1iREJUcE9ObVM0WTA3cHZLOFVKYm1SUQ?oc=5",
-        "source": "Upgraded Points",
-        "date": "2026-07-30"
+        "title": "Cross River puts $50m behind GoodLeap’s home equity card",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkhiMlQzMzZMNENyVkxELWdGUXdJR2RYMDc3ak9HT3gtQ3U1eTNDU1lrUVZObHJpRmI4NFotZm1XS2JzcWZqaEphRUR2UTMzVThVY2hMZXlTMEo5N3dORFdMbk1yUm5qcDF1QVlDay1sXzVqcUNPUGJCNml6N3I3TU0wS1R2ZFNsUTZlLXUxZWhldU0?oc=5",
+        "source": "FinTech Global",
+        "date": "2026-10-05"
       }
     ],
     "Checkout.com": [
+      {
+        "title": "Checkout.com ‘Chief Everything’s Going to Be Alright Officer’ by Thingy&Thingy®",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQakhpdHpwV1g2TGhES2g5Tmx5OHlENFlyVmhzdjVZaHU5bFVsYlFUS2VxRkhobkhCZXlHaVVoeExwQ0tGNjVld2VXdW1vbnJfTDdxM0ZJQUlOeWhodHk1akV4S0hGQ0xfOE1aMzQzQWdNVkhTcVo3MXRRWnV0dWh2SmxUcGx6ck1WSTl0cmoxUTVYUnJJVWpVMXhJaUJIYm1GekNxN1NscTZwa3RUbkx3SmdjbmUyYllO?oc=5",
+        "source": "The Drum",
+        "date": "2026-12-14"
+      },
       {
         "title": "How Checkout.com tallies data with Managed Service for Apache Airflow",
         "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSDhCdE1zYVE4ZEYwUnBmYnozX0pGTWV3TmhoZW14SkJzU2t0cjNDN282eXRmbUVkaWVfb0dnVExabTlsUUdDcFNMTVBpMUUwcUFMLUpmYktycWg5QktBbjg1TVVCSG1rX3dudjkwd29UN3k4RXZpTVhibHVBWUNSWGY5b0lIS0V4cWhMLVNuU0JwbFpod2k4OTRZQ1FQdHd1ZFJhY1hFSXk?oc=5",
@@ -1053,20 +1059,14 @@
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQWYyRHdXY1o4ZHVab3NsSjVGdDNIZ2xZeWdtVVRKLUlmVDNQTldXemV4bGotQ2hfckUwckFabm8zYlF4ZU1GRmFYcFE4REFBNmw1aVdZYk1CNTBMenAtY1ljNHFaeXpjYmhid2FuNERsNlQ5OTBzRUpBTkM0elBpTVBORTBRNWx0TVg2anVqclNpQQ?oc=5",
         "source": "The Motley Fool",
         "date": "2026-11-10"
-      },
-      {
-        "title": "Checkout.com Expands into In-Person Payments",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCYnNPYWVhLTRnaWxNRkZLWFNnNFlEd20wSEw4XzJlXy1aSktpdzhKbkdlWFRpRkE4QkNnMk1TQmhaWERzTzJ1UHY0U0Q1OEdDZkpWVzdrVEZLZkFZWlM2RS1yV2IwRTg2YXZfcXJqUER3cHZZ?oc=5",
-        "source": "Finovate",
-        "date": "2026-10-21"
       }
     ],
     "Tether": [
       {
-        "title": "Crypto giant Tether promised careful vetting. Some early customers were later implicated in financial crimes.",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPR1NvcE1KNGhYakxBTDBaWG5weXNxcXVNUXkzdFp1REdMUm1tb1lORDZOc0x0dmFxTDFqNWNPN1VGZlBvd0liWUlXWC1OVjB5bmVVa1h4Q1JnWUlpNzZ4WjhZS1k1YWRwZkZCcDBrRXFkeXJ1cGc2SU1TQkQ5UWVZTC1yQklJX1labUNXNXp6NUYyVTV6aHhoVkNVUmp6cHVQQUlzN05VTHVKR2NYYUVGbGgwakZsRDVJNUluMGd4Yk0xM1NjTmVDRFZUVHVSbWhNQ1BLTGZyUkRyLUdpclpzV0dlMjVHT3l2VTFIczdB?oc=5",
+        "title": "Tether: a $200 billion crypto company you can’t look inside",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdjE2V3JmSDZCR1NFVUtuVzRGN3hNNUljT0hwWGZNVWpOZ0dDdDZFeGFpR1Q4R1VfRk14MXJpeU14RExFNnB0YzNfQ2dTNW9VbG1vd3NGTWxpeVRrRTU3WnhYSUphNXNaLXJWSDFyendiOGdQcnM1aTJXaWVsbUd2czdOYlA1YmVQeTZ4cEJtYkNVY1Zhdzc0SkdR?oc=5",
         "source": "International Consortium of Investigative Journalists - ICIJ",
-        "date": "2026-08-31"
+        "date": "2026-08-07"
       },
       {
         "title": "Tether USDT aids Iran funding, Senate report says",
@@ -1078,27 +1078,27 @@
         "title": "Exclusive | Senate Investigation Finds Rampant Use of Tether’s Stablecoin by Iranian Regime",
         "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZXVHRzhGY0lDdzJJaEZlRWRHWGFkUl9MYjNRWlN2d1lzNjdMVWRtR1NQTElYVFg1RXlVUVFrWU9sanlPRTQ2VHlXTVl0Nm9GcFJRZHVja3lRVnltV3JJWmRWbnZFQk5oakFjb0lqeURDYzc2SENHNXMyM3pXNWNiT1l5dzZnTGwwbjMtZW1Oa0twOVhuN3JqTEdaVmtQVUVQdFdyMzY0YlprdkNIb1VzS09Ob1BuM3Q2WFRGWHNJLXk4Znhq?oc=5",
         "source": "WSJ",
-        "date": "2026-09-29"
+        "date": "2026-09-28"
       }
     ],
     "Clear": [
       {
-        "title": "VerifyAI Agents Introduces Identity Verification Infrastructure for AI Agent Cybersecurity",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPNThZQmNjcEdlVzU3di04dElkbV9mWFNROWJvNXBSTHY1ZzgyQjQ5c243aG9tdlpCWHZmRzRyeU5rV3MzNnJvVkJEZU5uTm9LeXAxOEZoeXJsMGg0U25raDZfcno0UXMxb2lXRXc2djBnZ0pmZ1FzdFg1M0JhcG5rRnFGajFjeWVjRkl6TXFEMkhRUDEtRjZIZS1ZMzZDeVZ4clZfUURpdEUwcE9MUWZBckp6SVN4MFZ5QndGWkd6MVZwU182d3hXQi0zSXV5OC1yU1NEczNwRE9Hblk?oc=5",
-        "source": "Milwaukee Journal Sentinel",
-        "date": "2026-12-07"
+        "title": "Clear Secure's 2027 Outlook: Identity Expansion Outside the Airport Provides Long-Term Growth Opportunities",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVmZCMHZXVkEyU0VOWUM2SzVGXzJLQnhkbW0yd2gxaGcybEpreTJEcWstOGlHYWMzbnU1UjZDUUFhUW1kTlJWZjE2NXRfcnJ1S1dUZjMtYWZoX2FtYTFlUmNHOFBJSGZaU1BUU3F0OXdFYlc2aFNiaDhvcGRBTEU4MzRGUEhlc1dwaVVmS0tBNmhNMlA3cEJoS3hVZHZ5Rjg1MDZxeS04dzJlTUpoUF8xTE1scjdGZEJoWllV?oc=5",
+        "source": "Nasdaq",
+        "date": "2026-12-11"
       },
       {
-        "title": "Bipartisan lawmakers press ID verification companies on Nexus breach",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRHBZZ3hhYWhjMDd3MFd4WFAtUXRwSWRKMzRnOFBiSnhlTzBCWTFuTEZNaDc0RTFaUkxDRFVSQUp2OGZYQmZ4UEk5bVFPdUY5UGhRYm5ZeVFZVGI4ZVI2X3FGMzZUUXhmVnNhN0t0R0VoaXYzcjZYX0UwX0dOYmlTZ2NZbHlzN0MySEpnLThYRmcyU0ppTXVv?oc=5",
-        "source": "CyberScoop",
-        "date": "2026-12-01"
+        "title": "VA rolls out CLEAR login option and in-person identity verification pilot",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOX05FaG93a0RMd2dRb1RBRE5WQW9odlkyYWVCZ1FjNUthNEEwNXJPeDc0N3ZiUzAzSTRkQlpEVlF0QmZjbFRxZVVMNHFiX25IV19GOUUyVnAzdG1QQkJrS1ZEeHBqdDVtQ0hRcHVLUzZRZTE5T0E5M3lUaTIyaDZUMDRtU1ZmcC1LUmFTN00zanZld2NVcGtXbXZNSmh0M0Y3X0xtUHdCQWZkVnRuTVpQc1U3UTR1MUZIUXR2LUlKbmVseHFrNXNMVw?oc=5",
+        "source": "Nextgov/FCW",
+        "date": "2026-10-07"
       },
       {
-        "title": "CLEAR to add concierge service in new Palm Beach County airport deal",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNaXV0eU44WUNPUFdTc0lKT1RoXzVQanlwNWVjRjJmUmZ3Y0h0dFh4bEFLbi1YNGNnd0ZobXlkNm95NHpKaDY4UTEzZFR1eWFDZWxlZmxaQ19vRVJBSWxERjlPTWRRcVJtVWtMVHdMNDNVVjdLOEJ3elFadnI2cUotTGprVGhxaUwyel85bnRyanpxSmozV3JvSV9DYjgwSzBaNVU0SXRScDVyLWM2NTFUVFNDdDVBc3kwWlpSclZxTFRUWmxERlF5di15eFYybkZNUTl3R3JpRzE3UTVS?oc=5",
-        "source": "The Palm Beach Post",
-        "date": "2026-12-04"
+        "title": "Lawmakers Probe Data Security at ID Verification Firms",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMnNua2J1Nk9KT0xXSnlrdHBuUWc2VmpaVmtZUGk2ZHFLTGxoZEtFNFhDb2NOTVZjX1lzcjZobXZRR1JDUXIyal92ZFZuWlExMmtjWVdtWFNYemdpYU1MVllmNTZ0RU83Q3VVNEFqTXdFSVFlYkN6QTFMc1RaOUF0cThDb0p3bmhqSDN3MXZ0OG9yQjRoNkE?oc=5",
+        "source": "Krebs on Security",
+        "date": "2026-12-02"
       }
     ],
     "Whatnot": [
@@ -1109,16 +1109,16 @@
         "date": "2026-10-09"
       },
       {
-        "title": "Whatnot valued at $20 billion as live shopping continues to boom",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPbG83ZU1xMjdtQzQybTdKZmVfN3hLbHVYWURFaF9aOWl6MFB1dWw0RW94Wjh3OW5keWk0djk5enRnY05oczd2NXJwanRNSjlCM0ZpRFhDSHlUb1NMbnJjNGlBR0d2dnlmbDY2Und3Um1sN1VNU281U2k5dUU0OUI3aTFpcmd5Z9IBiwFBVV95cUxPVktKTHZZcGV2NDlOWjZCcUVIVkVraHVEVFE0YTNGSlRISGR3WUpYUXlxc0d4NHFoQ2ZpWXRSbFpaUmhMbGVxMWgtZlRFSlBzQzZTc21JRkUzZW13ZmFNODM2N2hKdnNBQmlNVFNQN29vQWVkOWlCbTFGRm9WZ2JhRDIwd2FPOGw1Vktz?oc=5",
-        "source": "CNBC",
-        "date": "2026-08-07"
+        "title": "Hey Chat, the Bidding on This Lobster Starts at …",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNNmYxQVE2eDZZNzFtTFk3Q2t0aHFDazZBUlhuMGhqcjBRUElPSlg3MWlkd2d3NzBfREk1SlpUYkg2V2JuTHpSRHhTUGRLb1BHSDhJNGdKSHJxWllOUVVZVjVVa3doWUtQdnlhRzJBSUtBckpvM09kU3ItTXJMMHFzN2p1NmU?oc=5",
+        "source": "The New York Times",
+        "date": "2026-12-01"
       },
       {
-        "title": "Observability at Scale: Whatnot at Snowflake Summit",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQeTZBV2tmc1FiZEtRRnBSQWNnam8tM1NEQkJoR2JwZDhBcXlFOHFYU1RmRDlTNnJUZFVMNEhtbHdSbXF3WVpwM2hBZVhuM001SVJwcVE3RmpXaFhwSXRiQy1Ud240a1RKYURXLXFXWm5lZDEtanRNWmZwcHZ2X0JjemtZNHZIYmotUlE?oc=5",
-        "source": "Snowflake",
-        "date": "2026-07-27"
+        "title": "Whatnot’s Founders Had a ‘Horrific’ Business Idea. Their Next Bet Became Worth $20 Billion",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaEtWVTE3Mm1KNDZGQm5aZWdIY0JyUHhlckd5eEM3Z2RsVUlXUEF0MGlzTWVoLVhJbnVLTklTWFVEYWZSVjI5TVlaRmNlODkyOHp0R190LXVXb09vVDFMdkZaQlhwSUFqZGlhbHBwNmdXUTd3d3R5Vy1TQzBSOVRYcngzUXpBNEVtWVg0TFgtRzkyc2ZzTjJ2ZUhIT3BYY0xNVThtT004WE1PSFFBR19JakJQMVQ3RjlVS3BPYQ?oc=5",
+        "source": "Inc.com",
+        "date": "2026-10-04"
       }
     ],
     "Airtable": [
@@ -1129,16 +1129,16 @@
         "date": "2026-10-13"
       },
       {
+        "title": "A Spoonful of Reality for 'Bent' Valuations",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONmt6UmkzcW5xSG8tMTEtcGdrdE81TnZESURibE14RW94WjJNWVJva1dCYjhDckdGS0RxbEN5bU8zY0wyU1RnZEdTcXotelJYSkNOd1ZQZzhVNldQbFA4S19kY3dIWU1ZYi1Kb0pPNldUemtSWXhzMFAwLVQweUFnRUlrZzg4NzFzLTI1LVdWSk9jZVRaMUN4ZnJLUW1KQQ?oc=5",
+        "source": "Next Big Teng",
+        "date": "2026-08-07"
+      },
+      {
         "title": "Airtable's $2.25 Billion Sale Is a Warning About Startup Equity. It's Not for the Reason You Think",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcHZmdVhmRGtWbXFKTWcwTm5MUnZmaGVFMVpLV1pBWTNXbW1jN2EzLWdRRmpkb21sYWl6MEloekpod0xheFMwSTdndGxpWEQ0ZS05SUxtS3RIZVFyZnRUbGVjdW9vMXFDdkVTdTdXTGVzTmZTZURFTkliOGFyZDFtSEFTb0JjUzVxV2xpWVZTa01CcVVpLXVqY3NjWmZqZml1Qzd6U0tyQQ?oc=5",
         "source": "Inc.com",
         "date": "2026-08-13"
-      },
-      {
-        "title": "Airtable Review: Powerful, Flexible Work Management Powered by Deep AI Integration",
-        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE83MkxhaDZtWlROcFI5eXU0cldOcEZsazhhSmUwMkExcU1kYzBaSk8zeHBkOUgxY3VTN2hVRTI4alRwY2loYUxOY0NHV3lIOWc?oc=5",
-        "source": "PCMag",
-        "date": "2026-10-22"
       }
     ],
     "Celonis": [
@@ -1155,24 +1155,24 @@
         "date": "2026-10-16"
       },
       {
-        "title": "Uniper, Celonis & Microsoft: An Energy Sector AI Blueprint",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQbmJZaENqdWNXUm1xZ2xCWmpEd3VZZFNWTlZlb2xaSnZ3ZHowV2l5QjYzdm5FWV9EY0FyZWIxekVhWUowZjZUWnQ0Vmk4bm1nNnpySmlvR2pnT1VUcW9lampQRjljODB6XzlVeXV2WW8tNm5HaHVMSmRkSVFXc2RRWVgtTzY5WTdQU2RncDJR?oc=5",
-        "source": "Energy Digital",
-        "date": "2026-09-11"
+        "title": "Falconi partners with Celonis to help manufacturers bring AI to operations",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWWgtTXVpa29CREhLczZLazZlbmFBREhVNlBKeEljR2lDV0NRS3oyczhRbm9ORGtfcUxpSjkzb2F4WWpGMlFkRUJjYktyTElCSV9EYlg0V0plTVZ5bTkwNTc4XzFRRTNiMEFUeS1iZmpDR1hoY2VWRVg1eFZDQ3I5UFRrMkhqaTNQeEowWHpjTUNhR1VOemJhLWlYcFBxZzJOZF9yX2U3blVIQWtUM0VWb9IBtgFBVV95cUxNZEJKdEdaampKcUxSYWpOTXNybTFTUkZ1RzJ6R3hjNkZ1Z0pkYXliMmR6X3AtenFfSDJIUUJFOGxwSUI0dldWT2Vuazh0enRCNlhRUHN5VlctSTVMRFI0eVhuMlNrQU5nMHZSUGs1cEpQdFFDZHNoZlVfUUR6R1p1TGNPN0M2cE9UZDBLMk8tbGh2ek1CMmJvXy1TWnZ0Yi1SdWdZQ3NDRktEWHVjTzg0NHY0VUU3QQ?oc=5",
+        "source": "Consulting.us",
+        "date": "2026-11-03"
       }
     ],
     "ElevenLabs": [
-      {
-        "title": "AI firm ElevenLabs to invest 'hundreds of millions of dollars' in India",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXkzMnZtYVVNeE9XUjBxeFNGUHVlNF9sUjkyVXA0VDA5TERLTGE1aUtmWVdUVWlpeDZkeDZUdTd6UWJKNmJSNDVDeWNHaG9ZY0otNzJudjJWQ1ZfY21YbHBxb09VU1NOOU1oNDJQU3RLZnRvRWpEZmJsYjl3aGxCLXBiZ05OMm1QajZWMGN0by1pckZlV2NDTDd3SmctZDZOVVE5SEFnSS0?oc=5",
-        "source": "Reuters",
-        "date": "2026-10-06"
-      },
       {
         "title": "ElevenLabs’ CEO on margins, IPO timing, and telling customers they’re talking to a bot",
         "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWNTaXhtbndPaTVMNGcwTzFGLTNoUjllM0phbXU0dVJjZ0dUY01JVkRUVkRFVzVBOHd2M2JVbFBTREIxMWhwY2hBUFhJQ3hQRExhQmxXcFlib1hHR2w2VUdQOS1KYmlFdERKS055RlpITk05MXhocjM2dXh5a3phcWotSF9tenIyN1QzZWJYMk9CUTJHTzVrTmRvYjBCRGhyc1NVR1Q0WjlzcjJVY3lrNXZn?oc=5",
         "source": "TechCrunch",
         "date": "2026-09-24"
+      },
+      {
+        "title": "AI firm ElevenLabs to invest 'hundreds of millions of dollars' in India",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxObXkzMnZtYVVNeE9XUjBxeFNGUHVlNF9sUjkyVXA0VDA5TERLTGE1aUtmWVdUVWlpeDZkeDZUdTd6UWJKNmJSNDVDeWNHaG9ZY0otNzJudjJWQ1ZfY21YbHBxb09VU1NOOU1oNDJQU3RLZnRvRWpEZmJsYjl3aGxCLXBiZ05OMm1QajZWMGN0by1pckZlV2NDTDd3SmctZDZOVVE5SEFnSS0?oc=5",
+        "source": "Reuters",
+        "date": "2026-10-06"
       },
       {
         "title": "ElevenLabs in Early Talks for Funding at $33 Billion Value",
@@ -1183,42 +1183,42 @@
     ],
     "Harvey": [
       {
-        "title": "GA-Alliance Plans Gradual Rollout of Harvey’s Legal AI in 80 Countries",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZHBTX19CR2RQcjRlVDBlUHpZSE9KU1hBU2JxWGU4dVg3enJBeGRnU29YT3NMd3dmY05MZEVhN0t2WkYxel9YUWhUbk1BX0ZQMDFOZDlQeklZYmI2REVyLWxDT0MwMGV5THpLbTJhem5BaGlPY2M3dmJYT0tYTWpYakExYVRNM3N0UzlSeVZJdDBreDVZQ2c?oc=5",
-        "source": "Unite.AI",
-        "date": "2026-12-04"
+        "title": "Maluenda Penal adopts Harvey AI platform",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1CNDc0RmtmSV84bzhsWjIyXzIwY1IzalpmU3RrSlhVeXNRQmc5Z0szcHhKeVMydnNDLUNjS1Jjc3VXcTE1TWYyMUhEbEVvSnNyVGRxckpZemwxai16RkFVX1FZOE1xR29SeWhDVktncl9nYXA2Znc?oc=5",
+        "source": "Iberian Lawyer",
+        "date": "2026-12-14"
       },
       {
-        "title": "Bill Ackman’s Pershing Square Switches to Legora Pre-IPO",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTXBIdzZTLVJ4Wl9uZTY4b2VfbngyVklxOFdyWThBd2tDNEJQbVJvNEhLS1ZYV08wQXdVRDZJbktXZ0ExdVlFNlRDenFfdHQzN0lMYU9jdmk1ZWFodnVyQ3lBbG13QXRROGIxTExvR1I2TDR3VEgxZnZrNFFUWF9PZnhobm5UcUVONF9neUdCekpRb0pXWEtDV09WbVBOanh5QXc?oc=5",
-        "source": "Artificial Lawyer",
-        "date": "2026-12-07"
-      },
-      {
-        "title": "Wimbledon Names Harvey its First Official Legal Assistant Partner",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0NvMGlHLVM0VlRmSFlLd1YtTjg3NGRWOTl5NFJoLVFwbmZzYWphYVlfVDV0Q3FGa0UyMWJRWHQxd2FES3VTX0E5b3RfcG9fbFJ4U09CVWp1cGlzR19TY0JBR3FWRHdJakN4TkdCbjZ0Yk1aUk5WaTBMeWt0eDdEaDBGWDJaZFRTNEpLWlQ2ZGtZb0NlYVJN?oc=5",
+        "title": "Harvey Partners with Nevo to Bring Israeli Law to Its Platform",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPRmFzY2JNSEpzZDBfTS0zNVUwajdOSDFEWG91YV90QTNtb2NPbm51YWZhN2FnMkRQdWFwUWVZYlRZd28tU2NGbW1TN2hpbzRXYkw0ZG81SWZ1RVZjTXQwOGpZa1BVNnAxdnM4dzZzbVMwaFVpM0FETE0yRXMyR2VSZnpEQVdlazgtYUhzUVBLOC01V1E?oc=5",
         "source": "Harvey",
-        "date": "2026-11-18"
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Bill Ackman Ditched Harvey for Legora—and Became Legal AI’s Biggest Influencer",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTVI0VnlVQWN6dlQtNVN4bW13N0QycEVfX0F3NTZ2QzZwRXB0TmdfNV9XODR5cHhWTDcxa0h5VWJVbDZEbWVvdVhYUjhtRjlJN2pCS0R3R0c2YjBicjZDWVBVTUJkbTRDVnRQNXYtQW9wVU9yZzh1cFBnTWVxUXJSNzZFamtjSjlCNVdBLUF3NHJJQQ?oc=5",
+        "source": "Inc.com",
+        "date": "2026-12-09"
       }
     ],
     "Kalshi": [
       {
-        "title": "Kalshi raises $1B Series G at $40B valuation",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83M0EzaElIOEtzZl9JRVItZ3Q3NXNzZm42WVNGWkdHVzNoU2IxZ0RkaDdJY2YyTmVoN3hqeEpneTNNb1psbzNVUDJyRnVldWIxRHdibUVHUGl4b21uZjdjeE4wcllYdk15a21aRGdYOA?oc=5",
-        "source": "Kalshi News",
-        "date": "2026-10-29"
+        "title": "Los Angeles Lakers Announce Partnership with Kalshi",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPT2hscFprVnVKdG9pX05wNDBKWDQyUmNXZ3NROFRvWW15YTBkZEhFSkdTOHlFbTJYUlVzZTRKdGV0b0xwanVnYnc4SUt3QUFHcy02cmpIMG12UkZXQzNTV0QyVXQ2LTltNG40WU1IR1RmYUtCUkxFOWhuRlhtbWpBUg?oc=5",
+        "source": "NBA.com",
+        "date": "2026-11-24"
       },
       {
-        "title": "NBA partners with Kalshi and Polymarket amid regulation fight",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkF5WWY2TWhvaHJ5NVFIaHF2TTY2SmlEazZMUWdRb2hvb0x0THdwLUVodXNXb2dMbXpPNW9feXJJaElwZ1pYWGxMc2JNRGw2T2dQNm5qTkx5MEhsck5CaXZFenB4bTlPVWY2R2hyTTlMOGVtU1BNUXByempOc2UwbWwxdlUzd052Y09DSDQwdmVvU0NLdVlJc2dwY1laZw?oc=5",
-        "source": "ESPN",
-        "date": "2026-10-26"
+        "title": "A collision between markets: The Kalshi litigation before the Supreme Court",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQS0txNmVoakhpd005YW1Yb0NmVngxNVZIOUtvV1h0OVRPNzcwUlk2YmJHblRvN1YyTmJQNU9KY0YtSTE4eTRFaFhGMG9aZEl6ZExZaThCVjhDNlEwamM3UWx2REVqYWI5Qlg5dUdidHVWYWJGTERHMm5tTm5OVDRCWUNNWU5zbUljTGM5ZndjY3NFQzBfR09vZXF0WWdMMnNRVG9abg?oc=5",
+        "source": "SCOTUSblog",
+        "date": "2026-12-14"
       },
       {
-        "title": "Young adults under 21 traded $5 billion on Kalshi this year, amid prediction market frenzy",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBacmROampXRGw3XzBhZV9wRzduZncwMDVMU0ZFOXpoalhVdDgzdHZOTk5CbmJyamlGS01acThRYXBCaS1xajRfX3l2c0ZiQ2NtVGxDYTg4T1FSS2JDWU9zY192cGxYV3VOM01kanoxODNteXcyeGc?oc=5",
-        "source": "CNN",
-        "date": "2026-08-28"
+        "title": "Kalshi wants the Supreme Court to punt on sports prediction markets case",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVZxa1dXTVJMNkZVYlRZZ2NEUXd5VnRDU2NOUTRGWm5qcGZzaVBwWGVlajhEZTctSkhNSFVmdVJ4X0hhZXgzQldLMko1eElWWVlFM2szMHFlbUUyVGp1WnpLQTM0bzl1TDl5ZVE5MjRDTDZWeE1XNnloQUcwbDFRV04xZVp0aEItTklxWGFLbWE4MXdNQWxRVmpsWEFHN1nSAaQBQVVfeXFMTy1XWDlETFAxOVNWc05iTXJzdVowWi1nQXd5OXZOU18wc1BqQWwtTGZoRE90Y3E5Y0ExZDc3bUk2Nm1yTG1XM2NZSXVvSEZSMlFtUkNEMUhUanlBR2VjMG5wdEs3RDBiZVVsUkpPalJTVGpRNVVUNzU4TlBqOVF0YW5DTktRVVRCZU5Gc2lCSzNWZy1FUU41OXlfNVdzZ0VxdUgtOHQ?oc=5",
+        "source": "CNBC",
+        "date": "2026-12-07"
       }
     ],
     "ZongMu Technology": [
@@ -1239,7 +1239,7 @@
       {
         "title": "Quantinuum and NVIDIA Validate Generative Quantum AI Framework for Pharmaceutical R&D",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOa1BzbjBPaUtLSk5oekNIdFBlTjYxS3VqdHp3YnBiVG45RTZGbzRDWXdEX0Y0bVA1eDVUNFhTRW5OaE5PTGhGZWlhYThHSVhlN1EwOVlFbkVaUlh3ZlMxSlhmVWJrcjhUVU1Lak1WTUJJeC00XzVDVHE5SDZhYXJMMVNfSzJzRFoxMXU3amVRbm1PZVFjU3g5cnc5OGJFZFI4Q1VFT3VQRzFvXzZDbE51N0s5d21FTElS?oc=5",
-        "source": "Quantinuum",
+        "source": "Quantinuum.com",
         "date": "2026-07-29"
       },
       {
@@ -1260,39 +1260,39 @@
         "title": "Bilt Rewards Review: Earning, Redeeming, Transfer Partners, and More",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE93M2pPbXZmOWFtOWk2eFZ4a2VKQXBQbGcxSy1kWGVac3BPMnJEMWtWc3piM0I4c0lEQnl3aTFPNDE3NWtRQWtSWjhHZEVfaFp1azNiVDhweEYzSHJiX2VFUnFJZ0wtNDdRQjJsdHlkLW9ZZkxHUjA0?oc=5",
         "source": "Upgraded Points",
-        "date": "2026-10-29"
+        "date": "2026-12-10"
+      },
+      {
+        "title": "Bilt simplifies its rewards program and eases Bilt Cash restrictions. Here’s what to know",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9qaWwtalAtQUp6Vkl1c0x5X2dMVXV1ZTR0ZldhdVc4THRGTHJMLXhPU2JxLTFBV3A3eTh4TG83blFUQzBSSGFTamdKdDY3cHZpWFM1UDdQUUpfLWlfYVlxOHRoRk1wc2t2alVEdkRkc9IBdEFVX3lxTE1aMUFLYmxiQlFIdmx4cW16NkxlSmg0aDdSTko0Z2JITl84RDE1LTF4Y2piX1ZSMkhNdDJNU3VUQmNGZmxjQjFJXzdmZUYzLWM3RmlNcmVJS3o3T2N3T2FyREZfVE1YQmRLT2hveUFYRFdJa0NP?oc=5",
+        "source": "CNBC",
+        "date": "2026-11-18"
       },
       {
         "title": "Your 2027 Bilt Program Updates",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzSlN0WGpKQmFkMkZfdWFKNWE5aTFRM29oQ0g4QXphcDdraU82bGdLanVaRUVsSmFhM3FIVmdaWUVEcDFVejhWYlo2UlVJQVlkN1FockEzN1M2bkVlSjBENlNVbGEyaGJ2akE?oc=5",
         "source": "Bilt Rewards",
         "date": "2026-10-27"
-      },
-      {
-        "title": "Bilt Rewards: How the Program Works",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBLa29SZnpYbzVucE5oMHZYMVBHMUhnRzRFZUJqcGJTaGdROVZfVHE5VkhYY01ybjZzNWlHTEh2U3d6QzNGQVJYTHJOUlUzNERlSVZxR3JCdXRNR1B0VTdaLXNR?oc=5",
-        "source": "NerdWallet",
-        "date": "2026-10-29"
       }
     ],
     "Cognition AI": [
       {
-        "title": "Cognition in Talks for $75 Billion Value With New Funding",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVDg3TURYNTVkdm9pZllzV2hzaEZRV244all4RXVvWDB3WlpCWVZFVVVNajFOel9fallVLXZjM2pQSXNMdFZQb1ZRWldqRWY0MExfZDJyUlVrT09SSlpkTzVKcHFRYTcwNHEtT2FoT3dlam1tdG54MnhESnB1OU5GR1d6RTUweWJmWTdUSkkwdkhoN2xlUTZYXy1kTXA?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-11-20"
+        "title": "AI Coding Startup Cognition Valued at $78 Billion in New Round",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaUppVVJ2M29LWnFhQlVOYmc4eDZOZERVVWdYeXJIcmhrOUxJTVF1SWZsMm1hTEt3QmF2aDJzSlh2a3lnb2I0SkNwY1N4dzVlX25MWGhkdkhLcFlibkd5Yy1qbnRuTnlvWE1FUVdqSXBvNzVmZERmT3g2allVb09vWkNOcEtNY1R1MlJlcEtGM3J6Z1JCY3hlb0JSMXBITzlwUlhRLU1GMmVvUmNQaXlsUFJB?oc=5",
+        "source": "Bloomberg",
+        "date": "2026-12-03"
       },
       {
-        "title": "AI Coding Startup Cognition Hits $1 Billion in Annualized Revenue",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOU3hzX0lxZWF0YzlvY2E0eGFVX29IM0lqc3VUUEEycjdOYjhPLW1vQVd6aFNKSV9YX2F3VW5WeEpONHdjai1QS1lib0RKZUJxRDdzR0xLYWF2b3JXcmxJeDdic0hPOUV3bVhVUE1IZl9JOEFLYjFpaWNnY1l1SDVVZ2gwLUU0NTVWLVp5U21mWk0tUEFtakZDYjF0cEVmTVBmWmlYSnMtZEdUXzd1Wk5iS2drcEVOQQ?oc=5",
-        "source": "Bloomberg.com",
-        "date": "2026-09-25"
+        "title": "Cognition’s $3 Billion Fundraising Reflects ‘Massive Market for Intelligence’",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQjgtOEVyRVRPS2RHWkpYVkZ3QzUwV1hUaWV6SVQ5a09LRU0tVmZjbXZveklmR1NXdEVJem5oX29oY2c5Yl9TeDRRVkttZkp0OGhLX3YxSXBkYWRUM3NhU2k0bm94eTZFMUVhVjN4SHlLWUpZSUdacnB5WjBXc3FIU2xfTWpqeGZPUTZiSURkOUFxRkZEWVpZcG5BNTVZenVKdUFkTXVYNnQwSXBvN19GamtnZ2c?oc=5",
+        "source": "WSJ",
+        "date": "2026-12-04"
       },
       {
-        "title": "Cognition in talks for new funding at $75 billion valuation, Bloomberg News reports",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOcWhpaU9neVJMd3hnYmh2YlYzbl9DMF8yWjFqQ2k4LWZVazFRTHdLNmh6alVaM29vaTIwUjFHX1FWWksyX3k4Y1ZmRHk0V21mcldQa29vUXR1QWQyX2xaT1NRaTVHaW1UZGRXQllFM0ticDU1S2lxSG5kMGNLdE1SRnFCNzFGMnd1TW1tVlRWcTZrQVlBVVI5UWx0M29xR2gyckhhTmxKVHVxWllDZlQ3WkJoS1V0VW0tVFpoS0JRTQ?oc=5",
-        "source": "Reuters",
-        "date": "2026-11-20"
+        "title": "AI coding startup Cognition wants companies to hack themselves before attackers do",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA5MUtsT3ViM3NIRGdXU2hvM3FhMFhBbWRzeHJyUUhiUjliQXRYcWMteXZjN1NQb3Q4T0JTS25zMndQTE8xRllvZk5mNjhoMEhFTWtXclVnc3RzOC1fUXQ4Z2hxXzlXSGJIOHZVN1lBaw?oc=5",
+        "source": "Axios",
+        "date": "2026-12-07"
       }
     ],
     "Colossal Biosciences": [
@@ -1309,19 +1309,13 @@
         "date": "2026-12-01"
       },
       {
-        "title": "US company announces progress toward resurrecting the extinct dodo",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVXpTd2FjSWZKQWZXVEQ5ZFhnNTdIVnZxellBRW9jOVktaTgzaHh6ZzlLX3dldERXSjN2VzhTWUZuRVduRndNSHVYeGphemI4QkQxSHNBZGhUdExCd000dlNmV2hBQnlJcjRwTWpub0xuNzZKZVQ0Nm93VWhwSU05cGRuZFRodVlKYkctLTYtenYzbTNhVjlpUmpQSU9NSVY2bnB3NGdnMmdYUQ?oc=5",
-        "source": "Reuters",
-        "date": "2026-10-14"
+        "title": "Colossal Biosciences’ mammoth business opportunity is hiding in plain sight. And we found it",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQ2RORXh4eTdFU1FBaWtCVlF5b2E3REhrRjhLaG52TlNyMkw0N01yaXl5THNnMm9IM1lPUjMzUnlLd0F1d1ZKcktScXBmSy1pdVYwREIzdi0wQ18tZ3RZdC1DTkhwY0xaNkgtcUcweTdmVUhIUHB0M2RwTDRpeHdiZEw5alhWd2hNdnloUklrTDlPSURKQnl4SFh4bU9oTTJEVzdPcG8teWR4dzBVaU1BU3I2WEhhbzJYSTcySHBFVUJ3S0ZqOXc?oc=5",
+        "source": "Fast Company",
+        "date": "2026-12-09"
       }
     ],
     "Alchemy": [
-      {
-        "title": "Review: Alchemy – Choose Thy Poison",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGT0FocExzRUI5QzRkUG9IcFdDMzdTM0RSM0Y0VzNqaWJRblVoWm8yRGoxTzFzbEIxQXN4cUxSbVBhU2hxeEVDSFI1a2ptbGczU2tTOG5QNm1zOFBRZXJNaGZKWVdPdG9YQkhPZkZKU0VtWTY2Q0NEVGZMaTdCQQ?oc=5",
-        "source": "San Diego Magazine",
-        "date": "2026-07-07"
-      },
       {
         "title": "Surf’s up! Alchemy Surf Resort approved for west Placer",
         "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBucmNMVVZ2N1plNG91RjB3NEZ3T0VhXy1qN0dTbkFwNHBkdjNsMklzV0VqTHpQcUd0SEdqZnBXemo0X3VNdzgzY0JpYTR0N3l3TnEwT2NfX0FFV05oS3dhdA?oc=5",
@@ -1329,50 +1323,56 @@
         "date": "2026-09-24"
       },
       {
-        "title": "What AI debates have to do with alchemy - by Henry Farrell",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUFiUFdhVmpETDY3U0hIYkVyVWpEZHdKbTFOcksySDExUURBUkJnR3REUWlFSXZsUF9EbW9ldFBYdVJfZFZ0S29rVzZ3T2tmejVQcVdOZVRnTnFwdkJZSzgza0I0TTB3dHJYdjE5MjhzenVFTmk5Y1llVzg2ZjZEa1hR?oc=5",
-        "source": "Programmable Mutter",
-        "date": "2026-10-02"
+        "title": "Review: Alchemy – Choose Thy Poison",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGT0FocExzRUI5QzRkUG9IcFdDMzdTM0RSM0Y0VzNqaWJRblVoWm8yRGoxTzFzbEIxQXN4cUxSbVBhU2hxeEVDSFI1a2ptbGczU2tTOG5QNm1zOFBRZXJNaGZKWVdPdG9YQkhPZkZKU0VtWTY2Q0NEVGZMaTdCQQ?oc=5",
+        "source": "San Diego Magazine",
+        "date": "2026-07-07"
+      },
+      {
+        "title": "Astral Alchemy – Weaving Chilling Magical Dreamworlds Review",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2NpckwtNklyeXYyTV9LaDFaZ2xmX0FBTWVRWDhFUGdMTGM2dUFONVRPbEpQZ0NOQWFLa21kTXBnYnY3STdhOWV1WXRNTkVGWEdRM0JBSC1IMTdPam9OZnJPTG1HTXFBMXh0NEV3SGVGb1FqcUtSME1wYlU4SGdJZWM4MjhJX09HUHRvT0x5MVlyc00?oc=5",
+        "source": "Angry Metal Guy",
+        "date": "2026-06-23"
       }
     ],
     "Chehaoduo": [],
     "Digital Currency Group": [
       {
-        "title": "Digital Currency Group Discloses Investment at HeartSciences with 9.4% Stake",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPLUZSVVJzZVByajhEMlZHa1FqTzBvbE9XSTNKMVlscE9RcWFNMXlIcWVnaGNBcEFvRk1jeVZfeVhxTkYweEMwS2tDZVRGY3VSNXRxSnJqcFB4cjlsTDZHbUVZeHFDOUFXbjI5SDQ4aS1XeUNhTnFUM3huNXpZdEk2cUhZVkxuVVhoTkVYQlh1SVlJdjNZQ3IxTlI4dVE3Ym1JTldHXzk3R0hLcHlVVzYtOFNmR0JYekZ4eFU5VlRYWlNsbktFMU1VaFgzVEdsaER5ZzN3?oc=5",
-        "source": "TradingView",
-        "date": "2026-08-18"
-      },
-      {
-        "title": "Judge revives fraud claim against Barry Silbert, DCG",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8wTU1yRE1MVTBSYy05c0R3V1NTR2luMUw4V1hwdHlOcU55NWlPcUR5VzRaSEdLT05rWVZXUjN3NEdRZjlLcmVyTGpDMnE4WXdzbjg0VlY5dzhZRVpsdjl5MkQ0R3BvXzFBWWY0OEZDdGRXbUt0ODdZQnBKZDM?oc=5",
-        "source": "Crypto News",
-        "date": "2026-07-06"
+        "title": "Bitcoin Billionaires Are Racing to Ride a 3,000% Crypto Boom",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxCUm5VMmc3LUtHeDlxOHJfUjVTVjJnV043VlgyUlhZQkxnbTlpRmxGdkxkcGxCeFVPWVlVQW1CQ1Q1aWJwNTVBNWlfWnl1X2psUUU0Y1hJQkpJb292UzlxRVNFRnZUVkF3b1Q1SkljYkxLbjJFcTZUS3dfdkUzRS1ObWZCX2FJUENaMVljUGpUU3FDVk5mdV9kMXhyNVE1bTc5LXcwbll2WERUZEFF?oc=5",
+        "source": "Bloomberg.com",
+        "date": "2026-10-23"
       },
       {
         "title": "Crypto exchange Luno cuts 20% of staff amid automation push and retail trading slumps",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSDFyc2lXNnNZVV9oM0lvMlAtcGI0cEJCZUF3NjB5dy1mbXE2bmY2OFR0NzlMN2VnblBPVXBPbjdMc3JtUGRkZjZhSDRTUk9WUzV6WndNckE5bjNXY3lUNTR0anRtYzh0ZDhTSF9rM1hCRXljY01sWHdJUHR1Sl94ZU1ZZ0h5UlJWSGllZDEyT2ZBcG9rSUFWYXRfMEpMQWthUzJrYmNEbUl5VHl6WkdQNmprV1VndUlydl9tQnZPTEdpUmxQVmhwYg?oc=5",
         "source": "CoinDesk",
         "date": "2026-07-30"
+      },
+      {
+        "title": "DCG-backed Yuma launches fund offering institutional exposure to Bittensor",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYUREbks4WktGQ2hBcGcyTFhnbkJRbEY5NFpTYkNDM2FXM1JYOWVIUUM0bE5SeUxMSUhSNGY4SjNPOHBHY3U0NDJOelluYzEyUS1JVFlUa3J6Qmp2OU53VmZnZUs5bmRYby01cmhpRklmMXNRMm9UVXlUeE5FckZEY3lfZnBlaTBMTl9RX1BmOFlWSlg4dWJpZmxXaFNMMnNwVy10NFVfQ1VkUU1McFBNbWhqOFFjekh4TmlSYXdqaGJUVEhfUzl1ZDRDbGtYZ3BLaFpzag?oc=5",
+        "source": "TradingView",
+        "date": "2026-06-27"
       }
     ],
     "Mercor": [
       {
+        "title": "Google may have paused its work with data-labeling startup Mercor",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTHpCYkxpT19IeXNySjNXa0owOGk5alJKUzN4NXZTcVZxd1NPcmplMXRsczY0OEdlOHRHMzFKY3oxWkhJVmNGRXdFclgyTkY4Z0pXUjA3VGhFNGh2d1JSRkpSMHI4cEJOS2dIdjZ6Sm9USGdkRy00NWFWWEF0TjBGb0xVU1FhWUdmR3NZdXJtWjNWRmlkVjhTMmlxUTVFVHdKdVE?oc=5",
+        "source": "TechCrunch",
+        "date": "2026-12-12"
+      },
+      {
+        "title": "Google Pauses Work With AI Data Labeler Mercor",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNmluMGFKc2RwX21IbVJETDBPTjRQZUpDeDI5VW5PVlFBZ29LeGxiZ0NZN0NvYmtYcTFKTG50ZlpKMFN2MnhlamJnZXhPYXliREQwUlhfR0N2MHloS3RaU0dQeVRYbkNsWWdVRW0xQlppcnlpOXlvTm1YU2FVUUVXdGUwSWJiMDQ4WmxLUHV6ZTlUUmdxUElYTGZHbnR6TFM5NktaRTBkZw?oc=5",
+        "source": "Forbes",
+        "date": "2026-12-11"
+      },
+      {
         "title": "AI training startup Mercor valued at $20 billion in latest funding round",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQakRyVVFaNHJEdFVOdTVHYUtNSWN3MEw4SkZXNFFXZFRtM21LLTZmWGtHRU9RcU9QM0dSUENscUhOZWV0WkFBZ1hQQV9vcHBFMzZxRlNrTjZvZFZwZzFZeDR2eGo2U2Q5b3VEcExyek9GY0JxQ0o4SkZYZmRTR21GaDhLTmE2b3J3MzJrRGZORXd0akdkVm41V0gzRGJYVTlvZ1hnZ0VUZ3RSa1RqckxUYUMyQ291NjVVQkdZa3NB?oc=5",
         "source": "Reuters",
-        "date": "2026-11-10"
-      },
-      {
-        "title": "Mercor Plans Asia Expansion as Demand for AI Training Data Grows",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPQVhxLURiaF9weGZfdlg1dzZ6M1haaW5DTklhelRsaXNPMDZ2a2NCWURoeUtwNVFKZE5IUXRURFdPcGVOazhUdGpzYTlZOU5MQlVWbjZjZHlJQjhMWDZqdzkyOXFWS3RDTFB1bFJaMnQzeTI0RHd1ZUJYUkFkTFNwUHVyX3dnc1NXSy1la291S0ZWT1ZjdFQ1ZGM3X2Uwdw?oc=5",
-        "source": "The Information",
-        "date": "2026-11-29"
-      },
-      {
-        "title": "The World’s Youngest Self-Made Billionaires Just Doubled Their Fortunes",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeXpoYzJPNnRzcGRVakhiek5BOVNqUUhOeXhpUlRSdHZ5TnExX2Rubk1xVjZVT016OHEtV2dsb0Zxdi1HS0hqTG00OU5sSy11SEJOZ1VpUkVhVmtIaE9ERjl0TXJKZ3RuVTM0bklINENvS2Y1YjQ1MlJ0empyTFRoeUc1RV9jUzV4Vzl5TGsydU15YXVWQjZHbjVlYlMzd1JfZzhPSDhCNjU2YmdSM2JhN2tud2ZIZDVXQVFQWGVXcw?oc=5",
-        "source": "Forbes",
         "date": "2026-11-10"
       }
     ],
@@ -1384,24 +1384,24 @@
         "date": "2026-08-26"
       },
       {
+        "title": "Gusto rolls out new offerings to address compliance pain points for small businesses",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1YVlc2cVZBbFBzRzZQNGJOSEJsdFd2VFo3SjMzVTNsa1pQRTBhRU0yMzVEWGVOWDBkVlM4ZnVqMW5ZVENHaTFUbG9nTlVvZFZ4ZXpwZnRXWFpaYm1PdVVuN0NUSTV5OWNIODk5cElGelM0YzJOd3ZHRVE5WQ?oc=5",
+        "source": "HR Brew",
+        "date": "2026-10-01"
+      },
+      {
         "title": "Gusto Italian closes permanently on Frederica Street",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWllEZHBEWjlIbWlsODJxNC03ZGtPMmpkR21PNGJCV3M1aU01ejdzSUVoeWVrVnYtYVVhVThzTDFkWVdvc3dVTkhUX3ZsakR4VWtRRWZvXzRVREVUMlhlWDUzaGtoNjhVNC1xMV9LQlBHRlhuRWdjVmhKQWxYS0daTVFlSUR3TTQxYnBrckJ6cDVJZmliN1plY3R6VWdmQVNhal9R?oc=5",
         "source": "The Owensboro Times",
         "date": "2026-11-09"
-      },
-      {
-        "title": "Gusto Helps Accountants Put AI Agents to Work with New Platform Updates",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV2ppWk1Id3RfV1h6bEctRnBmRkZsNmdrZGh6dW16MXg2V0xfV21LQzNkc3FkVmZsYkNHODJqUk5fNkxuWXVFWWVTVXFoRWc3WFJzRnJLVWFmUE9xWUZIX0hEa181eTdQTUo5ajNiX3pPNkxjcW1DbVNsTTFlOTh6SzFqbzBmRXAzcXhjZ3hfekFLZ29rWjhfSg?oc=5",
-        "source": "Finovate",
-        "date": "2026-10-07"
       }
     ],
     "KuCoin": [
       {
-        "title": "KuCoin",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44TTBsNHY3alJ6Z0hiR2NTZkhVMTM0LXI2X1VOQTg3Nm1OQnpCR2tFclRzV3JLSEdmcTFOeHlwTmFCMWNSbzZfdjFxVkVRRm44US1uQVpxSDFDbGt5?oc=5",
-        "source": "Blockworks",
-        "date": "2026-10-04"
+        "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
+        "source": "Reuters",
+        "date": "2026-12-10"
       },
       {
         "title": "KuCoin Will Delist Monero (XMR) on 2026-11-30",
@@ -1410,10 +1410,10 @@
         "date": "2026-11-30"
       },
       {
-        "title": "KuCoin Suspends All Services for Users in Russia and Belarus",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNHJDcGdHWmFvTXh1YWcxbndZWU1KNE8wY1NNNmRwbzAxdWp5V0xTRFprN1lqeE5RZlRreWFEdGVZaGRfeUZTNjZCem5FaEV6Z200OG1XZDFUZVZtRWczNWEyVHhTcGE5cEhJN19iUzdHOHdLS013cS1pM3R1SGxlZU1EWDdOYmJvTHVxM0ZIcmRGWm4wTTlxTW0tTFFsVTc4cjRuQ2pXOEdEZw?oc=5",
-        "source": "Bitcoin Foundation",
-        "date": "2026-10-29"
+        "title": "KuCoin",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44TTBsNHY3alJ6Z0hiR2NTZkhVMTM0LXI2X1VOQTg3Nm1OQnpCR2tFclRzV3JLSEdmcTFOeHlwTmFCMWNSbzZfdjFxVkVRRm44US1uQVpxSDFDbGt5?oc=5",
+        "source": "Blockworks",
+        "date": "2026-10-04"
       }
     ],
     "Lalamove": [
@@ -1438,70 +1438,70 @@
     ],
     "Notion Labs": [
       {
-        "title": "Notion Statistics 2026: Users, Revenue and Where the $11B Valuation Actually Came From",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE44QVFGVnZrdDl5d2RMTnZocXQ2Njh6ZW1LR0hsZnpzVDFYRkNNZGExQXBBMTNwQXpZdi1YZHNPcnc3dWxIazB5d185N3UwVnMyUnU0RDRR?oc=5",
+        "title": "How Many People Work at Notion in 2026: Inside the Headcount and Office Map",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5NSlpDcVByVnYtc2s3UFZBYzF1THAxQXM4Y2M1cF95RGZ3bVJtNXRSSENoX2Voc1d4dVdGeDBVUXMxYTNrM1VhN2VfdE1oM2JYdjFsTW9SeUJncXlfWDBMVnZ6UlE1R00?oc=5",
         "source": "SQ Magazine",
-        "date": "2026-09-29"
+        "date": "2026-07-01"
       },
       {
-        "title": "I stopped hunting for the perfect productivity app; I built this instead",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVzRDNzNMSlJsc0Y5NzA2RDZfOHN3U1pnWk9xcDd1TE1FZ2ZqSkdWWWRKeUFYVlBneVdZaEgtaWF2Y3ZNcmd3VV82clREaVFGcDBRTWNBQzBqX1lENWNqSGIwYVJpYkRENmFVcmJIb1dNR0JBU3JHLXZPeHBTaXhROXpxLUIxaG1zQTdwSTFOcnJGaDhPT0RBUjI0MnU?oc=5",
+        "title": "How leaving Notion for a self-hosted open source app changed my digital note organization habits",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdFB0NjZtNnZTV2xaYUNRRW5GQVRhdUo4RHJ0cmNEMi1SRHZ2dXFoTFFSbkI4b3MtYUVpQjhlTzF3OFVDUXN2OVhXYXRkYlNPWDM3ZjluQVhnbDBXckpDeDhCeVVsZFItcERxQWdDcjVSanZOcE44c25xR0xyZG9xdUp6bjNybVYwOThMQnZxa2NRLVppcEdwZkYtTTlkY0ozQ0UtQzNpaWxHblJqQmNoaE5LZElONjliMEthN3dR?oc=5",
         "source": "Android Police",
-        "date": "2026-06-30"
+        "date": "2026-09-12"
       },
       {
-        "title": "Notion AI Chat Logs Leaked; ZDR Contract Violation Found at Contractor Fireworks",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LdU5WakRLMUNSeXdGaFp3d05tSHdCOUxZX3g5d3hxbzZHdjhlclVzenc1clJPcEJBSmFqREw3ajlKU1FlOTgtVFVEMXZ2RktpbzhtQzZMTlBLT0VaeF92Nm5FdGpWVVhZYVlaVGlxN3oxZTlNb3c?oc=5",
-        "source": "BigGo Finance",
-        "date": "2026-11-12"
+        "title": "Nvidia, Microsoft, OpenAI and Notion form AI data interoperability consortium",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdWp5djk5MFQwREJlaHBTUkJnZnlmRXRnZXdBSk00SHY0RExsTnA3SFNPSDBnS3U1NWhqWFJGOTZ0Y2czX0ExelcwTnBna2JvenhGbVVHWVprVU01eERqeHdpUU9ucXJsRXlYamNBNVRzczZjd1MxanlNSXc2YnJJODlLOXdpZURYdjNiWWJ6WHBYOUlmc2lNY0VUZlEzTUNCZ3hKZ25ZUkdadXdBc3NtbXpn?oc=5",
+        "source": "SiliconANGLE",
+        "date": "2026-12-08"
       }
     ],
     "Polygon Technology": [
-      {
-        "title": "Polygon Open Money Stack now supports TRON",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zNm1ubXJuX29PRnNRY1ZJai1ZSkNvLXNNT0F6VFRTYnlQSU0zZ2ZQR3puSTBhZzhXellFN2pBLTZuNldIdm53YzFQNTNSdHY2S2FXbHI3T283TXNZR3ZXRUxsTk9UTHdX?oc=5",
-        "source": "Polygon Labs",
-        "date": "2026-10-08"
-      },
-      {
-        "title": "Introducing crypto checkout in Polygon Open Money Stack",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFB1RzNRNjA0RXZvTlhBSHBOVnduVTdIN0xTMWpaRWxDb21MaFlkdXJpX1Ytek15N2xKZzJtZ3pISzJrQ3VvQ0VXMFNCQmtyeDR2Rnl3TXBZbTFFSlFGWmtoYmttd0pWSFBnSzdnOUFCS3pjZw?oc=5",
-        "source": "Polygon Labs",
-        "date": "2026-09-30"
-      },
       {
         "title": "Polygon Open Money Stack now supports Solana",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CWGFkV3Y2NUF0a2pJOWFSMzh6UDgyRmdEMklLQjdOUklFODJobFA3VC1zdWFmTnhqOTFieDNBM1JhOERSUDVxY2ZQZ3AxeUNGVUxkcjRNLWQwOEFUU3VvbEdBUlhMYUVsNFE4?oc=5",
         "source": "Polygon Labs",
         "date": "2026-10-29"
+      },
+      {
+        "title": "PayPal USD Is Now Native on Polygon Chain",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOMVBYTEgwT3RQZXQtcTNtS21FZ3BXY1UtM29Ya1FMbkYxS3dzZndWYmstV19xZVZYbWQ2WlBkcVEweFVEZFM5QVVJR09IRjFxTDhLZW1PWVd2OFdCQ1RFREMyOEZveWUtRnl0LXFIU3g0Q0dRUDdXVmlTWUxNbUVPMG1oTm5KU3JSY3B0WmtMYUJiTndxUXdBZkZxY3NzRFduaVdZN1M1TEpMUW1SV3JBTFduMmQ5Vl9hQldvNUx2aEJpaDdiRTlwNDRpOGpHa01fVW5ZMmFyT3RSdw?oc=5",
+        "source": "Polygon Labs",
+        "date": "2026-07-09"
+      },
+      {
+        "title": "SoFiUSD Is Now Live on Polygon Chain",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1Jdm9SSU1OV0JrUmRVbXFwRDRMRXFsOVdnZ3lmZE02R2lGN0NiMHllOTloVlByajhNcmIzQlFwY3pBQVVEenR6TmU3Q2hEaEFTR205R2xhbkVoZWx5ZlZzMGFBTnJSNDQ?oc=5",
+        "source": "Polygon Labs",
+        "date": "2026-11-12"
       }
     ],
     "Ripple": [
       {
+        "title": "How Ripple Labs began and why XRP was created",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSlF3a2xsVjJmVVhWOUNsNjR0UUVjZXVwZ0ZIRmNLNXFheWdnVDZOOTE4YUJmbDZQRmJWTkF4bUNiSXBkNm12TmZ2T3huTzVRb1hBamxiODhsN2gwTDhKRDhOZ0RBamV6OHo0U0s3My1od3gtc0E0MEtsZzlGbzVWMGJjQmRjS1B1OHlkWEN2RnRvdjNNem9F?oc=5",
+        "source": "Daily Emerald",
+        "date": "2026-12-01"
+      },
+      {
         "title": "Ripple Labs' Chris Larsen calls for ban on self-improving AI, talks bioterrorism and more",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVGd6UlVNRER2bjJVTE9wa3V5b09RdkFYdU0xWEszSVBrVV9lWUxxZjhLajF4Y2poWGkxVVhrejBOekNnQlN5V2cyQmVRckNwSTU1YS0zb3FlY080SVF6VTRlTEhZUzVUbVdBUFhhUnl1Q2p6NnRKdUhveUh5TExLb0gteXdIN0ZiYUZCWkVINDBTZS1DX1Q1eElCLVVrU19DOW1vMElIUU5JVF9IME9PM1ZDN1dpZFJSVzRmRDJhUHRpRDFzR09yeVdnUmJlbzQydnVF?oc=5",
         "source": "Politico",
-        "date": "2026-12-02"
+        "date": "2026-12-01"
       },
       {
-        "title": "Ripple CEO says firm 'moving faster' to make XRP 'quantum-safe' as crypto scrambles to upgrade security",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY3h0UmhMZFRQVVFsZG5LdWRhVEp3ZUNYcUVDcmhtaUhCeHQwRFlzSEdwTWs4Y214WDB2azI0VlZFeXZ3QkNra2p1U18yUEdCSTVhdWNLZWwwaENjQklOSHRfOFR4a25HRUE4LXF4YVd3aFpVbWh6ZldPWHVrZEdmVktiMU9KcW9ScUM3dGpMZTFXcHp1cUtPY2pfLVVHS1QwbDMwNkp2eG5kbU9QdFBQR1ZjRUstazRHbVJRUUNKbWM0d29pRGcwTTV2MU5pT3B3eFdPTHBISGIwbFdJbnQtSzhvaGx0bzhKRFBzRWR3?oc=5",
-        "source": "The Block",
-        "date": "2026-12-04"
-      },
-      {
-        "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUnR0SlpQdnM2SVJnblhfLXJjUmYtUGtBdFFzdmo5TWRzU204cFpLMF83YjRiNFpXajRUd0dua181OW41YmRVSkN5V3pabXBrUXYtMHpDN2sxbGdfb3pVVENjTk9IdEgtc0dLc3p5QXI0MDdsMVZSM043eF8xdmIyeU4wOXQyamNaSzFlbjY1OGZBcExNbm03Zzg4YnZwZw?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-12-04"
+        "title": "Ripple is worth $90 a share to one fund and $300 to another, SEC filings show",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPVGIySm15X1NiRWc4ZWY1NGxpaGVMTkVzc01rRFAyZUJ5T3pFaVpfLVBRbDRRTWxoRmRVb1dGby1Gb3B0Q0hTY0w4VWRZaURfcGJmMi1LZ3JBdE14UFU0bEJMNHFURzdzRFBwWUIwV2oxTzh6UlBmSDNGdFpGU19aazZOOTVTU0VPZlpUcTlpYm1rcXcxYlZFbDgzalF3RkhPTnpNUnFPczdCSDBiX0xBNEo5SXNKTVFFZlE5ZnhvTnpKZw?oc=5",
+        "source": "CoinDesk",
+        "date": "2026-11-26"
       }
     ],
     "Talkdesk": [
       {
-        "title": "Del. Chancery Freezes 32.1M Talkdesk Shares In Viking Fight",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSjlUXy1xSU5reHpXaGZzSTRjWkRnR0Jtb0VCVS1nb2hBU3RoR2ROdW9uVVFsWjE2X3Npb0xHamFHaGNDYWk0b1VRSXN5Rjg2alo2YlpYbWhCRjctdTVPS1Y2U3RZWlNTM1l5Q0lranI2S1hVVVpZaFkxZ1dscTM5YjdDMjNUMThZZjEwMVdVV3RmbDk4OUZTRzRPNnVhLWvSAVZBVV95cUxNMTh3VkhKQ1lOSThpVTZTSG5yNWlYX2c4Z3JoZGIydDJVRDJ2MkliT0o0WDcxaWVpRVhXRzB6UnVRNlIxUXNyTnhTXzZSUHlobzZqUG15Zw?oc=5",
-        "source": "Law360",
-        "date": "2026-09-29"
+        "title": "Claim your share of the $2.79 million Talkdesk Washington pay transparency class action settlement",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53elI3R3VYdFZUanF2bkNiUVB6d0FIdHNBeVV6WXZwbW05cGgxWDF5a3pYQlEtT3hkYkFpYV9BZmcwNVduQjRjU3ZpX3BIWk5uX19WdU40dW5IT0daRDNzVEhkYmhSbnlJZnc?oc=5",
+        "source": "Claim Depot",
+        "date": "2026-08-18"
       },
       {
         "title": "Talkdesk’s life sciences play shows why industry depth beats AI cost-cutting",
@@ -1510,10 +1510,10 @@
         "date": "2026-11-16"
       },
       {
-        "title": "Claim your share of the $2.79 million Talkdesk Washington pay transparency class action settlement",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53elI3R3VYdFZUanF2bkNiUVB6d0FIdHNBeVV6WXZwbW05cGgxWDF5a3pYQlEtT3hkYkFpYV9BZmcwNVduQjRjU3ZpX3BIWk5uX19WdU40dW5IT0daRDNzVEhkYmhSbnlJZnc?oc=5",
-        "source": "Claim Depot",
-        "date": "2026-08-18"
+        "title": "Talkdesk brings advanced customer experience analytics to everyone through AI",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeHpnSlBBa3hJamlrSzNkcWotTkh1SnBhY2Q4MDFOYzhQck42SGxGbHZXV3E1NzFESkRBMWh3S2duZ1ZhUVktTlozNmVDdDNGbzQwQ28yUXMtazVpS1huNV9fdENqM0p6MlNBTGJMMmp6dFJCWUxsSHhzd0w4TUxZMTl6aGx0dkhxNF9tS2EyUS1GT2l3Q3NHSXF5WU9nYTBwbUYxSXFPRQ?oc=5",
+        "source": "CustomerThink",
+        "date": "2026-12-13"
       }
     ],
     "Moonshot": [
@@ -1521,19 +1521,19 @@
         "title": "8 Weeks After Kimi K3 Launch, Moonshot AI is Filing Police Reports",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9vRzNrbmhWd3ZSNVhkSkJRWWJpNmVScF85dkpackVmcWU3NzdCS01HeThMTFNXbDdMTjFZNVFJWVdEREpOX1VjT3huSGtpRlB3VVpwZnMtekk5SjlBYnhVU1MxR2llVzRsNkVHOXFFRnNIUjZLOHc?oc=5",
         "source": "BeInCrypto",
-        "date": "2026-12-04"
+        "date": "2026-12-11"
       },
       {
-        "title": "OpenAI Links Moonshot AI to 16,000 Extraction Hits [2026]",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0MExKM3lzUk1qVHpmY0JsdmpWYzN0UFhScUFjSlRDWVB0dXZVV0xNSUo0UExoVEJaNlhEUlF4NVcxbFpYVGtnbE5tbGNrNVJKWWVYUXhxU19rZkN4MHlKZFZqZWlERHdiT2g3Q0dRdGxrTXBOVWc?oc=5",
-        "source": "shattered.io",
-        "date": "2026-12-04"
+        "title": "Moonshot Kimi K3.1 Pro Matches Claude Mythos in Cyber Tests",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOd29zeXVhU2xfbnAxNEFTR0ZVaXB1cnZnaFEtX3RiNjItRnlHbHlCOEJUY29aQW1ZTVNBUVgwZTZTSFdsek05aWVCLTA4TDhkdGdzV0loNVl5cE5rMVRNVjEtcnhCTk1hX2o0a1hDdFppWmhlM25ieFpuejUwUnlkdTVBWFlXeExyeWpSdEVaUTJCRFAtWjQtT1JpUHk0ZzRGcktRY1M3Q08?oc=5",
+        "source": "AI Magazine",
+        "date": "2026-12-11"
       },
       {
-        "title": "China’s Moonshot AI Scraps $150 Million Deal to Access Nvidia Chips in Indonesia",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdE5MUDNQNXlvMGk2ZmF5ellRVVpSekxPd0NmZnI2cWJkbGJVdTFUZkl6Z1o3d1NjeDVoQUtUUHhDQjhfNjQ3RUM3R3lmXzZYRkVydTBjeE1MVzFjQXpVX3FNTG1Qb3p3UV9veTlCMEVISnpxcXFERUlERnNrNWJWcTRZNXRoZmVQbjM4YkItQlZxQzNDMDJtWGYxaHRjeFZEWnZvOHJmSFgxQ19XWC0zNjhR?oc=5",
-        "source": "The Information",
-        "date": "2026-11-19"
+        "title": "China has a rival to Anthropic’s Mythos, UK tests show – and it’s open-weight",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPR3JMWXVHd21DN0l2SVNwcFY2QlhEc2d1b1IwdW5LdmxYSnpJYzBrbHE5RnpyWDl2MFFUN0tNUUl2UWNuemZLaEZ3T2lzTnl2UVg3ZDRfdXlWSDJuRGxBcEZDcm40YXZ2MDU0REh1aXBxdkxKaFdMSkk2dlB6ejdRVlRlR3RuVm1YMkJPaWREMDlxOTJvdGUxLVpFdHRJWHk3THNRV1V6ZG1KX3B3aWJreTBFVnU0NDYwY2hSTVhzaHJjdG41SmlZZFhGS2c0NmVjMlHSAdIBQVVfeXFMTlRWd2pHbHMxeWN5dUQybDdrMDdyVGtXZUhqVzVnWXBjRjVuM3JWMmY5bUZzT2tubVl1MUVDMnc1QnRhcE9xaHl2cUxmVzJpNTRna3pobTd5MFh6WDVsci1kNFZDQWxmLUhjYXlIbzlPWFBIdWNCZ3l6TC14WEdpRkdESEplNk5QeVV2MkJyeG9kZ0otc1JoLWc0alZvUVR4YjV0V1RpNkI1Qkw0WjVEQnlWZ1FmeHAtV3JjUkhFdjg2U3IyekhRWGVMWVE4ZHlzS3Jn?oc=5",
+        "source": "South China Morning Post",
+        "date": "2026-12-09"
       }
     ],
     "Sierra": [
@@ -1544,16 +1544,16 @@
         "date": "2026-10-06"
       },
       {
-        "title": "GMC Announces Full Specifications for the Next-Generation 2027 Sierra 1500",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMklkb3ktbmVCNzZmSzdQbEw2c1U4MlI1U0pGZWNFeVR0NlNYUGNUSDRsR0w4XzZSeVJzSElIZzhJYWloLXYzVVFlTENLcGJiU0tWNmNpejJOa3dJZkF0VHVROVc3UUZwT0Qtd2lsSkM3dXNfLXlPaVBZakR3Z1RUZWVRMGNqYWI1bHV2dU1XaEhqemlfREYxNjFhYm9jeWpxZkRfMjRNWDB5aTlzNm1J?oc=5",
-        "source": "GMC Newsroom",
-        "date": "2026-09-22"
-      },
-      {
         "title": "James G. Sierra Obituary Oct 7, 2026",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxc2p4RTRJNzVtS240dE1lY1JCWEhEZUNvWVU0eGpwazJrWi1EcEhHRnZPdkV6Mndrd1hCenRxd2dEbGFzemtSUy1KTXlYT2s2RGtKbmF0TFFFdE90VGdVbHczVll3bmJOTThn?oc=5",
         "source": "Trimble Funeral Home & Crematory",
         "date": "2026-10-07"
+      },
+      {
+        "title": "GMC Announces Full Specifications for the Next-Generation 2027 Sierra 1500",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMklkb3ktbmVCNzZmSzdQbEw2c1U4MlI1U0pGZWNFeVR0NlNYUGNUSDRsR0w4XzZSeVJzSElIZzhJYWloLXYzVVFlTENLcGJiU0tWNmNpejJOa3dJZkF0VHVROVc3UUZwT0Qtd2lsSkM3dXNfLXlPaVBZakR3Z1RUZWVRMGNqYWI1bHV2dU1XaEhqemlfREYxNjFhYm9jeWpxZkRfMjRNWDB5aTlzNm1J?oc=5",
+        "source": "GMC Newsroom",
+        "date": "2026-09-22"
       }
     ],
     "Oyo": [
@@ -1564,19 +1564,25 @@
         "date": "2026-10-21"
       },
       {
-        "title": "Baton Rouge leaders begin demolition push on blighted OYO Hotel",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUEZoTHhGdnp6UHZBdUZ1ZDFyajM3c1B0TEItMTV5ZVdIQVJZN1VYYmVCaHZVdDdJRGlkaWNqV3J1X05pYmhnUE5McmdFRTFHV3N1MXg5T0NSclJibDhtVTF6YkRCZnJodXJydTc0bEZlcVh5VnY0M21VN2pxY3NDbG1UbGxhYVgzcF9GNm1lNnY0d3B1d0ZtU9IBrAFBVV95cUxQQkpEVGM4YzNiNHlQcVBrQzlJejNqbS1yZlZpYllvbUd6ZFdISHhhZENvc3d4SHpkeGZqYUpzVlB5WVhiOFFwcUJiSlJ1Wnk0WGhHUVNjemZuZkFLOFNlRmUzYVNaTHVhTEdzTWVuQzkzVC1YYmJHRnRrTEllNEx4Q1F0amsyWjI0VlhIZlRTanNtUHNMTXhGVmZvZks5cnlNSDhtbHFCb0xoOVRY?oc=5",
-        "source": "WAFB",
-        "date": "2026-10-07"
+        "title": "BRFD: Former OYO Hotel fire was arson",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5RZnFya014ckt6ajJ0OFpPWGY0QkFXVzNENEVwTkVxVC1BWDYzZWJfVG1tSlNtUXNpZEdMYllIbzQyR01pejFoZ0FNdENYZUlqS09tRFI4V1o3cnMzbWRMSVlkQmQyUFNpcmg2VHNVUGM?oc=5",
+        "source": "WBRZ",
+        "date": "2026-10-08"
       },
       {
-        "title": "One week after Mayor Edwards ordered demolition of OYO Hotel, nearly third of hotel already torn down",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbjZqZDhFd01WVkQzVE9fMGs1bWp4Z3BsSVU0LVNWQ0ZmdjEtenNYRFAyb0ZBUWpTNVNJdk1zUFJnWUFLeEx0eXhSa29OaFBKZmF5MnNjLTlqZjRqb0hVZnJGMFVLNkZwc1QxM0UtTTRERDVucEc1SkZJM3V4WFZROEowSGFXeE45TkNQOEQ4QVJjVUx2NndReDFDQm5aYlB0RWZQT1pVRUdZbUxLcXNnVUhHb0pSaXY0QzhxekVhYW5qR3BjV1E?oc=5",
-        "source": "WBRZ",
-        "date": "2026-10-15"
+        "title": "Burial of King Oyo takes place in Uganda as news anchor prepares for throne",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9EeHd3UEs0aGdibmdzQ0k5MDVtTmlVbWtaempKLTlsWmpnUmNkZkZTSU1CMThwakVLbTU0S2FMbnU0ZUVWTDJoajJTb2FxallhUWh2U2ZOM21oeWVaLS1hZllnSmk1NU5UVXhLMjdCWXZfc2otb21z?oc=5",
+        "source": "The Guardian",
+        "date": "2026-09-12"
       }
     ],
     "Polymarket": [
+      {
+        "title": "NBA partners with Kalshi and Polymarket amid regulation fight",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVkF5WWY2TWhvaHJ5NVFIaHF2TTY2SmlEazZMUWdRb2hvb0x0THdwLUVodXNXb2dMbXpPNW9feXJJaElwZ1pYWGxMc2JNRGw2T2dQNm5qTkx5MEhsck5CaXZFenB4bTlPVWY2R2hyTTlMOGVtU1BNUXByempOc2UwbWwxdlUzd052Y09DSDQwdmVvU0NLdVlJc2dwY1laZw?oc=5",
+        "source": "ESPN",
+        "date": "2026-10-26"
+      },
       {
         "title": "Some Polymarket user funds stolen by hackers; exchange referring matter to U.K. authorities",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX3ZUM3JWYktWXzdNV1VITXQ4ajV1YURVZlVpZmgwTzVxY0x6NDJDWVNJVWhPc2ZkVFkyZWFoYU9vQ3FtZ3diR0lUUFV6QnJnM25CREczZFZvVHJBbV95LTAxaUNmSDltMmZIWUY4dm1mLVpYT05TT1ppNGlRV21mbVVSYjRDdDk1SF8xQ2JXdVBZZTlJanhFdlBIYUJ1ZHAycTZ2QtIBqgFBVV95cUxOX2libklWTlJGY2NIYU9SWHIxUHBaSTdTSmp5d25jOEp2ajd6QllTN1hIOVdZcEJNQjhoMjl2MlRUSUwzNG1mLVlaekNtdE9GWWJUWjg3RENQdlVQalJ4N1YyTXVtQVdiUTJIU3VCRWN5LWMxbW9TazE3eE5rZF9peS1yQlZRQWNLR2FGMXpvR3o1UTFCM05xRGdobzd4elItSnkwNGJjcGI3UQ?oc=5",
@@ -1584,25 +1590,13 @@
         "date": "2026-10-29"
       },
       {
-        "title": "Polymarket has investigated 'dozens' of election-related cases",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcXhGNzVpT0VJVXVuQkw3amJLYWVBNjNGSVlrMUJxMGZXOUc3QUhVbTdMbHZlOVJ1NC1aTjJVSHVlbzhvZE5UUFFENUlMcWNHTTA3Ri1YN3lqZUxfaHpLT1NTNnU3R2U4M2FKOHhORXFzcHp5c2ZGVGJ0VkxoODBJU2NBUmxGZkloNWVpOEx3?oc=5",
-        "source": "NPR",
-        "date": "2026-10-27"
-      },
-      {
-        "title": "Prediction market platform Polymarket tops $1 billion in annualized revenue, source says",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPSk1hd1VEaWszZ3ZoWXA3WkRSc0tEaktyT1ZmSnlYc2tMbkhYTlVEQVhTZmJQSUlXTlFUby16LVZaN2xjTjVIdW1uakp3Wmk3b3R0cEVEV1VVQzItWFJvd19fMGl0Yk90dnlrbkt6WUgtTXBOOE9KWlVxdnNkaTQzQ05aamNzRHdUa0JNOWktY19UV0hPRnB4UDV6TEZvUXhncFo4WVlRSVZ2VTZkTHNTU3dZS2R5amQ5WDExUGNocUJ6dXZQNXdxamJhTlZpMUU?oc=5",
-        "source": "Reuters",
-        "date": "2026-06-26"
+        "title": "Polymarket stops users from wagering on possible felony charges for Cornell students accused of rape",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNM1pfX2FrQ1dUbDJJMTBxd2NoNGtkR0ZJZUpYZFl3ZkhYenBXMk4tUEZJanpBVy1GeHdHWUdHV01ZRVNmTjlUdWlRSTVvcF9UWDdScVJSaElGU21aSjB2MlNVVlY4ZXlrT3YzUmF6NTVPUUdDRFNWMG13SUhuNXBaNHJlYktVNEsyQ3piRWg4YUtyM3BrQ1Fyb2YzZHUxS3FFb3pKYndOU0pBZVpSLXIxN1kzYkxMU1ViVlNLLWJSX0VIci1nVF9hR2ppaGJrNWZ3a094dnozUUhuZEVhWkh2TFRLMGs0S0tk?oc=5",
+        "source": "PBS",
+        "date": "2026-10-20"
       }
     ],
     "OutSystems": [
-      {
-        "title": "OutSystems Agent Experience Is Now Generally Available, Bringing Governed AI Development to Any Coding Agent",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkdVVTRZSlB4MVBiVVZzazVjc0YtTk9jRHktaUFtblA5MXVWS2gtTk5CY3pVQzlyUEdZd203dzJRQzU5Q2dlR2hXVkpjaENJRE92VDdyUGVNM2ZpanYyQlJKMkxJUUVOSmxZbENwV3FueGZxVXM0Z0xJQ0wxNjQ1eV9JekpSTzg3V0I2UzFHUDJBR2E4Zk1EYmhIdjJ6TWJBbGtka09rLTU?oc=5",
-        "source": "Yahoo Finance",
-        "date": "2026-10-07"
-      },
       {
         "title": "OutSystems: from low-code to agentic systems",
         "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUHBCYkZ3OXpkRVh4aElMTHFQWkxxS3ZVOTNyYUhqVkRIR1paMDRwWDdsRDNKSC1XWVgyR21KaElEVFFVdmlraG5PQWxxTldCZEdNRXNtd0hPQmNfazNkYXZ3ZmYybjRaOU9XYnpKalZYOU5zY0R1bzVnd3hYNGIzYzdMbm9SRjRLbXMtUkp6SlY4UQ?oc=5",
@@ -1610,13 +1604,25 @@
         "date": "2026-09-25"
       },
       {
-        "title": "OutSystems Introduces Agentic Claims Solution to Modernize Policyholder Experiences",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAzaWUwTnlEeU96TnRBR25qM05iZzMyXzR1VDBic0Z5Q2dxTTM1V09IbTZrQzBUQ0theUNWY3dlblJSczRBUS1RUm5LMjluWG1zekZoNDRlazlJYUpxZWRqZDhKdkxwQ2FMbHlNb3BpdllkYVRxSGUyc051MDM?oc=5",
-        "source": "Insurance Journal",
-        "date": "2026-11-13"
+        "title": "OutSystems Agent Experience Is Now Generally Available, Bringing Governed AI Development to Any Coding Agent",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPMkdVVTRZSlB4MVBiVVZzazVjc0YtTk9jRHktaUFtblA5MXVWS2gtTk5CY3pVQzlyUEdZd203dzJRQzU5Q2dlR2hXVkpjaENJRE92VDdyUGVNM2ZpanYyQlJKMkxJUUVOSmxZbENwV3FueGZxVXM0Z0xJQ0wxNjQ1eV9JekpSTzg3V0I2UzFHUDJBR2E4Zk1EYmhIdjJ6TWJBbGtka09rLTU?oc=5",
+        "source": "Yahoo Finance",
+        "date": "2026-10-07"
+      },
+      {
+        "title": "NVIDIA, Crowdstrike, SAP and OutSystems: Top Tech News",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOG13RG1udzhpUkYzTFdqWGJ2SWhEVEJYM2pGZWg2ZE9WMVlGQndpbXlxbGNrdkpuNHpHbmt2MENIOHFOTkdLU2ZFNG1lY2xuRWF4NGotVGduZmdQNkVnMnV5YTl2bjJkczhQV1l0VDhpOEJMSWUtTkZoallsWVB0bG9HcW1hdFBDdDNKanAteWk?oc=5",
+        "source": "Technology Magazine",
+        "date": "2026-11-28"
       }
     ],
     "Vercel": [
+      {
+        "title": "Vercel CTO: The container is dying",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSlFyQk9oanZDRWl1WnZqN3Jtai1Hc1I4ZW1EVmo0dTZsaFdWc3hBOG1vcWdzUXF1VlZwR1FxSlJlenBaSzJlRk5KSE95Mm92eGd2YXBzNGNlMklWbXRFNWR1T3ZBOFAxY2hZZHI0bXVRZTFzaGhZQmw0cUZoWG8zMFNYb3ZwZ0xuUndwQk1xaEZsQlhFNDNMUVJFUjE?oc=5",
+        "source": "The New Stack",
+        "date": "2026-12-08"
+      },
       {
         "title": "Amazon S3 is now available on the Vercel Marketplace and v0 by Vercel",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9lR2FkS3BlVjdzcGxvNkxCRmpxYm9aX2pSRVZMTlhBOUc3azVOM29HdjNKVkhka1NUVDZnakdITHdCMFI4Ym5taG5TQzZHOFE0dkxBT3UtOEk2ektzV0Ruc0g2MHlkQUxwbGgwMzc0NGhOWVE?oc=5",
@@ -1624,16 +1630,10 @@
         "date": "2026-10-14"
       },
       {
-        "title": "How Vercel used Cursor to build Queues",
-        "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5UM24xNmlLYXN2T285bzhmOUdTSkxoZjFXVmdGRjI2cEY0WUMzWEZjSkpMdC1qZUxEWE5vbTN5M3YzSFF1?oc=5",
-        "source": "Cursor",
-        "date": "2026-07-28"
-      },
-      {
-        "title": "Vercel launches a new framework and enterprise controls for agentic AI infrastructure",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOG1KWUoyZVNINXptSnFfV2g0WE1WN2NxTE1ERGZkeXlUeWNIT1ozeFpLNGtXejhrZWlBZS1seTJGeTFnYmIwdlRjZEZScEVkVmRuei12cnZ5SFEwUWE5bnR1Ym5sZXB3VGt2ZlluOVpNVDBIc1NNTTlwZi04Xzkyb1l2REFoSG9lOTJXT0pJUmF5UTBGNDd6R3A2WHZySFBDMjhVOVNGclJBVUgxQldHbDd3?oc=5",
-        "source": "SiliconANGLE",
-        "date": "2026-06-17"
+        "title": "Vercel, Plaid Take IPO Steps; Anthropic’s ‘Culture-Fit’ M&A Process",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQTTRucU5NSGZHY3lHbkMtcElJWmpVSU5lczU5TGZsY09oQlRSamdaa1FteUNIUmhaZjREaXRoYnhNR3BLbUFlaUlUeEZYQ2FTV00xdUxwY2laZkdqTWtSTkw0UWhlM214SURPTzlsanpudTdhSjlsamNzeGZXV0luMWJvd0NlQ2k5Vnhqa3dWSmtIdENjblQ4OFdnbVBucHkwblNXRThDZlE2VzNPYURjY0VCWF9QUQ?oc=5",
+        "source": "The Information",
+        "date": "2026-12-11"
       }
     ],
     "HeyTea": [
@@ -1650,18 +1650,18 @@
         "date": "2026-10-13"
       },
       {
-        "title": "Chinese Tea Chains Are Brewing a New US Obsession",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT2NLajBCblJXcHVsQXNfMGhkeFBsY3NQZDZHR25ueXpvd0NTTThrX1F1bHJvWE9sQjhIdlYwdnVkSGxwZ1VMaWR1SDRuYVJjU0Z5eko4YkU4MGlGVGk3QkI5VDdwMjE5WW9kaUhvME5XVEt2WU1LNnY3UGdfZmxZQ1c3ckVGWjVURmMzZ04wbmJ1V3FYS3o2ak9lX1dnb0I5bHFhcHAzNWs2bng1QXpFYVRGeHplWTNGWTlXaA?oc=5",
-        "source": "Bloomberg.com",
-        "date": "2026-08-03"
+        "title": "Heytea Opens Its First U.S. Gelato Lab+ in Union Square",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQSHlIUVM5TmxGelYxQnpjY19ENnlaLUp4cWdKWW5DQy1qZXhFaGxINnpoZDlpb0N6OHVfa0JSOVZzMjdRUFhmOGtjbTJCTWZncUJJSU9rZ3lnUUNCN09CYVZDNUZ2U3RsWWlxWFlwR1pQRDJ4MUVkMWpDeE0wMEFfNEUzMDcyX3M?oc=5",
+        "source": "Food & Beverage Magazine",
+        "date": "2026-10-16"
       }
     ],
     "Saronic": [
       {
-        "title": "DIU Awards Saronic Contract to Deliver Autonomous Low Profile Vessel for USMC Contested Logistics",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOaG9EUTIzV0VwVHJXS1BQanRDS1NoTUM3eDB5TzlFY2xqQXBQVUg4VW40R2hpbWhscWoyMU96YmZPVEgwUjJ5REQ2U1NkU3Nkc3Jkb2NRMl9YY0Zfcm9JTWdEQ053Mjllbk1mcE5MeVFtWTBuWXhZRWlxcGx0WFlZMXJRZHd0bUZVX3N3NC05UWd5QWlnQmI4MG1GWlU4YTZWOTdyWHl0aHNrbVJ4Wnp3SmhvbEJnZm0zcFUtZGltODdrV0xHeU9jWTFsNl81VmdocHFJXzRSYmZpTTg?oc=5",
-        "source": "Naval News",
-        "date": "2026-11-16"
+        "title": "IPO Candidate Saronic Performs First-Ever Drone Rescue at Sea",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVXpZeHV5Yi1IcUFXUHhCcHZMRFVRdmoyRm9saUhJV2FsaldXYWRWbG5IRjhyU0tpVzBIYklXaVhYQzcxZXJwWTBzTnBsUWt6LXYzZTk3SkNjdnJCS1VfT3ljc04tdms3bXhCUlJJU2pOWWp6T2tHSlNVYnNzV1dTWkZkZnVkeF9Jc0pNSFY0R29TOHpIZDNYUjdOTlRXa1oyenhv?oc=5",
+        "source": "Yahoo Finance",
+        "date": "2026-06-20"
       },
       {
         "title": "Saronic Announces Texas Site for New $3.2B Shipyard",
@@ -1670,15 +1670,15 @@
         "date": "2026-07-16"
       },
       {
-        "title": "Iran Claims to Have Captured a Saronic Corsair Sea Drone",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZVJaeDF4SHNSZFI2QWRWSURQanNXUEFWMWxmeE1TVmlrYmZTQ2dOYmJlUk9XdmpULVU5UjRvRG1UaUE1RzUwU1VDeERoWlhXSzl3OXd6TWNIUnFpUVNENlRjbXp0bFJLdUJ5V3ZzMlJPWDMxQlJIOEM2TVMwZ2pTd1U2M252TGdUSmk3VWNER2NWMnFWeXJ6UFdEbw?oc=5",
-        "source": "The Maritime Executive",
-        "date": "2026-12-06"
+        "title": "Saronic Awarded Production Contract for Marauder Under U.S. Navy’s MUSV Marketplace",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUU00Q2liNVItZWE0Wm9lZGdWa3M2cm9YLWNBdlVCVHVLak03QmhHblkyUjQ2Mi1vU0ZhTXlGQkd2OGlHc0tUOWNBWklyWVl6cUhxWEl1a3gySm9ORnRqeXJ6a3BlaU93VWlvYWh4SXJGanpYRjJLdnBYbU1vdjRTYVpLekd2ajZyUVdPMFlQa1dFd29QaG8tLUppWFZyMElzaFBTWkdZc3I5LUw5STlOeUI0SFNNRmE5c0lXYWgwSl95TEY5eHc?oc=5",
+        "source": "Naval News",
+        "date": "2026-09-30"
       }
     ],
     "Neuralink": [
       {
-        "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study | Updates",
+        "title": "Neuralink Receives FDA Approval to Launch LINK Pivotal Study",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWHRPbnJXWmYxWUZSNlBDTElZQlhhLWcxZUVHaVdkU3ZjSGpQVjBxdWNvWUZKV1FRRUh1MkVWLTNYRklyeTRqTjJRLXVnREZiZmlWWTQwMUs4UmUtczJpNV8ycFZ6TFVNOVhuQVNPbE9oRTJLazlxZlBvTTFRRWhRaUZIQ3AyOXVhUFI0MDBuZ3M4c052NFE?oc=5",
         "source": "Neuralink",
         "date": "2026-11-25"
@@ -1698,10 +1698,10 @@
     ],
     "Tanium": [
       {
-        "title": "Tanium enhances security with AI-powered endpoint intelligence",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVVacXB3Mk1QcEpPZjZ6Yzd3ak16bmVKSDlJV3ZfVVRWeHVSZkhvZW1oa0RRelRDUkxxM21qZ2VfamZ5Y21ENEQ3MWxZeVN0cGdLd01DbE9lcm9Md3Jsb1h5bWpRTWtGd3E2bHh3dVpmek5Fc2xBekZSZEFUSTh2YUZCVFoxcE1yWmpYZmpPWXdjTmhZX2F0MGwzT0l4SlZKZGV3elVsWVM?oc=5",
-        "source": "MSSP Alert",
-        "date": "2026-10-13"
+        "title": "Top 10 Tanium Alternatives: Pricing & Features Comparison",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtd0JNQjJtWUl5UnRuSVZJblprMW80MHVydlRoZW93RUxUSTF5akUwUEhzOTEtcWg5TDhEbDBpR1c1ZUFmX3BmUFdHSE9oU2ZUSWduRA?oc=5",
+        "source": "AIMultiple",
+        "date": "2026-10-16"
       },
       {
         "title": "North Carolina partners with Tanium to strengthen state cybersecurity",
@@ -1710,19 +1710,13 @@
         "date": "2026-06-18"
       },
       {
-        "title": "Top 10 Tanium Alternatives: Pricing & Features Comparison",
-        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAtd0JNQjJtWUl5UnRuSVZJblprMW80MHVydlRoZW93RUxUSTF5akUwUEhzOTEtcWg5TDhEbDBpR1c1ZUFmX3BmUFdHSE9oU2ZUSWduRA?oc=5",
-        "source": "AIMultiple",
-        "date": "2026-10-16"
+        "title": "Tanium enhances security with AI-powered endpoint intelligence",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWVVacXB3Mk1QcEpPZjZ6Yzd3ak16bmVKSDlJV3ZfVVRWeHVSZkhvZW1oa0RRelRDUkxxM21qZ2VfamZ5Y21ENEQ3MWxZeVN0cGdLd01DbE9lcm9Md3Jsb1h5bWpRTWtGd3E2bHh3dVpmek5Fc2xBekZSZEFUSTh2YUZCVFoxcE1yWmpYZmpPWXdjTmhZX2F0MGwzT0l4SlZKZGV3elVsWVM?oc=5",
+        "source": "MSSP Alert",
+        "date": "2026-10-13"
       }
     ],
     "Cyera": [
-      {
-        "title": "Exclusive | Cyera Raises $400 Million From Goldman in Extension Round",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcWNjdmQ2QmtGbEVtay1TV1BMS1pCNDlmdUEwdy1LdWdONFY5SkE1UW56THRBTVh5VldNVzUxNGZ1S0dXbVVTcHdSRWFrdkJLNGxHYkhpeDlXOVhoQ2lyZEZGb1lNdjFFS0RMRHdjUGQ5Z0REVng5U2RNOFlpaWZsTFIwN0p1X0xwZ0drSEVmSi04N0FNT2xBemJnNm9mTHprQ2FBMEp3?oc=5",
-        "source": "WSJ",
-        "date": "2026-09-22"
-      },
       {
         "title": "Cyera set for $800 million raise at $20 billion valuation, including $300 million from Cyberstarts",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5wWWoxdVBGd0piZ3RpUDBYTHowSVZXRkpTdkNHWllPNGhNVmJiOUY4Y3lFOHNHNWVLc0s4cUpoMXpoRUtjMkY2Q3FCMVFqTEpwVTBsUDZ2ZERKZlVvOEpUV19mOGxJc2M?oc=5",
@@ -1730,24 +1724,30 @@
         "date": "2026-11-09"
       },
       {
-        "title": "Cyera Reportedly Eyes $20B Valuation, Up 67% [2026]",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVEtsek9iRFQxV25iT3lkaHFtMzVWZHVjOXVUQ20wWXhVM3JDdThaeG1IVkNqa3N4MWFKYXhkYmJYWERBaE9waTFmN3BMdTBwRUhCNk8xNmJwemdqbmptblN1dXJrVldIUi1Ed0JMWkF4R0h5SGZQbldhTjN6eFB0eTA0bTdkUQ?oc=5",
-        "source": "shattered.io",
-        "date": "2026-11-24"
+        "title": "Friendship Was the Point—Now Cyera Is Worth $12 Billion",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZmJRY3dFMFpJcmt5S0N0X0xqNzhkYlR4ZFl1R1ZlRGFOTnNNSVNWeEdaRFl3cnpKUm90Z0J3NGZTUDd1Um9tVmVGZXRGZGkweklUTnFXQWRYZXUyQlBFMktDQkpJSXNncGVKdlZfNlVwR2xROGxIbE1TeWlQS0JVMjdHZlNCRXFVdmZVV3ZoRDc0SFRlSVE?oc=5",
+        "source": "WSJ",
+        "date": "2026-10-13"
+      },
+      {
+        "title": "Cyera raises $400M more amid AI agent security push",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPckVzUThZcEM2eDlWMFpULUdEYk03VXd6bTBNMzNiVEVlVklEZTZ2QkFnREswUzFvTVdkMDUtNGZlLWxXUzJBVVM1NXIxd0pEM0VNT3QxWlhvRTFhOGMyRnViZWV5V2hNZmJZMjBPeG5TZUdnM040V21mRFhobm5xTmFYVlRyaU9ySXVBS2d5RE15OVh0?oc=5",
+        "source": "SiliconANGLE",
+        "date": "2026-09-22"
       }
     ],
     "Kavak": [
-      {
-        "title": "Ali Masa: Kavak's AI Agents Convert 2.1x Better Than Its Best Human Hires, and a Pilot AI CEO Just Lifted Profits 50%",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00ekZza0lZOXNhTXZGRVBUdE95MVkzODNGNS0xeDNIajFSbHdHb3lPamNIUnNzUFpaVndMcHB4OTFWUTVwQjRCZ1hNeEFDeVhCY1BEcE5odXY5N2c?oc=5",
-        "source": "BigGo Finance",
-        "date": "2026-08-10"
-      },
       {
         "title": "Kavak's bet: rebuilding a used-car giant around an agent per customer",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSnJyd0hhUUVackVDLXNCQUFuem16MWIzTVEwem9tLUZ6d3hpaU9QT09lSzdQbUxjcVJpX01JS2JvQVBPdC1DS3pITmtZRUtyblRtMmxXd3FpbnBLeC1lMlVabVQ4Y094YUEwUXZDdUl2a3JYNEFvRjRZMWRRMmdCbjNWZUVWR0ZfcjVmX0ZOTzB1bmVvd2NPMUpEMGJMdzg3cjJPcQ?oc=5",
         "source": "Dealroom",
         "date": "2026-08-14"
+      },
+      {
+        "title": "Ali Masa: Kavak's AI Agents Convert 2.1x Better Than Its Best Human Hires, and a Pilot AI CEO Just Lifted Profits 50%",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00ekZza0lZOXNhTXZGRVBUdE95MVkzODNGNS0xeDNIajFSbHdHb3lPamNIUnNzUFpaVndMcHB4OTFWUTVwQjRCZ1hNeEFDeVhCY1BEcE5odXY5N2c?oc=5",
+        "source": "BigGo Finance",
+        "date": "2026-08-10"
       },
       {
         "title": "Switching sides: Kavak compliance head moves to private practice",
@@ -1784,16 +1784,16 @@
         "date": "2026-11-24"
       },
       {
+        "title": "Nuro and Uber launch driverless testing in San Francisco",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQkxCNWhzRFBkOUVpLTI2dVBhbk50MGVscHdmQzEyZVE1azlPcE9BSnY1d0lqbHFuVTYta1lfZVR0elEzSW1OaHpfTUFPNUlIRFlyUFVTSWp3LXMzUG03aDV3cEZhU0FwQk00S3Z3LXphd2wyOWVET0xZZlM0MGRLQ0dPNVQxZ2ZwS3dSLUE1S050YmN1NFZjQ3hUNEY?oc=5",
+        "source": "Yahoo Finance",
+        "date": "2026-11-24"
+      },
+      {
         "title": "Can You Invest in Nuro in 2026? Details & Alternatives",
         "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNNm9Gd0wwZjlad25HQmVqdWtJRFMzSDY1dHFNQW9rRFlpQjZYekN1MFkxMjIwbXA4VzZ4dk9ZNTltUTc4X2VfVll5aTZvb3lPTWlhVEUwcE9hdVBKTVlDLVgzdXFQNl91QlJ5amRfV3lhRHRsZnltbDQ1RTBJVk9CaVgwTm5NWXc?oc=5",
         "source": "The Motley Fool",
         "date": "2026-11-15"
-      },
-      {
-        "title": "Inside the Luxury Robotaxi Uber, Lucid and Nuro Are Testing",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNV0E0bUhTOEdnZ0R4OHBIQ2pWS3N4Y0xlVUUxLTJabHB3X3BmS1F0UXVVZEY3amFXTUM3WGxyeFBVVjlmRXNCWE53SV9fTTRsVTZXQ2VDeUpmN0VtdVBXN0NscHc4cHFDYnF5dzRrVW9aZGxHV0p6dGMySGhsRmZJMk56ZVZ5NzV1U3JlT29sbEtNWFBqcnZjMg?oc=5",
-        "source": "CNET",
-        "date": "2026-08-02"
       }
     ],
     "Wayve": [
@@ -1810,30 +1810,30 @@
         "date": "2026-11-12"
       },
       {
-        "title": "Wayve and Uber launch first-ever autonomous rides in the UK",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE91VkRTVFRqNG9pWkVUUi0tV21MMldUbnhIM2pZM1FDZmdlMXg3M2NNNmxzN0tyTnVFbzhKRW0ya0tmcjB6WlpkSi1JT3Q5cnIyZU9uOXdfWUVOUmwyS2hZ?oc=5",
-        "source": "Uber",
-        "date": "2026-09-02"
+        "title": "Qualcomm takes on Wayve, Chinese rivals with new AI driving platform",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSmpFQkxRLWs0ZU16X1hveXRWQlJDbnpiZDZoa2FnVDRVYloySE5qSHpGQUNJb2ZEZjFLcGxrRTViWmhYS3pybUp1SHFuZWU4eWNSX0o0REtSa0NVVDJCaTMxRzlKbGhpN0RNRzVUVFhsMmx1RUk4V1dFYzJoSFhvLUZXMWZFM1k?oc=5",
+        "source": "Automotive News",
+        "date": "2026-11-19"
       }
     ],
     "Snyk": [
       {
-        "title": "When a Government Pulls an AI Model: What the Fable 5 and Mythos 5 Suspension Means for Security Teams",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5tV0xwTHpTSGYtM2RUU1UwNExsVzlPV0NYYklCanBtSmpDQTROQVZ6c0ROUERkQUNKRzZncnBySmxOSFhxYXE1bmNHZVZGUXczRE1COWFRbDZLT01jam50Uzh6M3hYMzRHenEyLW85d2g1dw?oc=5",
+        "title": "Inside the keyv npm Compromise: preinstall Malware, Trusted Provenance, and IDE Hooks",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU0U5UWhnUlJNNmwyOUlnYXk4M0twYkcwM3JvMFVEbjdnT0l4cU5vSVlqLTZ4Sml1VjEySndCNXlDa2VfSjJNNTRheTg1TVhvQUczd3l5Q2lhRUg2N3pua1M2WTROeFh5azhjY2tSVVFnV1A5ZmdWTTRTcUdaNjEwVnhFRV82cUUzYkxFLXozZ21NSHQtMUJkNU96NWg?oc=5",
         "source": "Snyk",
-        "date": "2026-06-14"
+        "date": "2026-08-04"
       },
       {
-        "title": "Snyk was worth $8.5 billion. The price of its employees' stock has collapsed.",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNczcwemRSYm11NlRhNzFnTlRFQU94N3JUdGxvVld3LVIzMldCY09yaEU5Z1duOTBOUTNpaXo3VHNGR01PMERRS0tLdmtfY3NuVk5JbGdXRHpkSDh2aUczb2s0U2VFNzhXZElERDl2T29pSU1KWXlnRFpabWpISTlKZ0tocVNNR0dfWmtVQS03d2ZMbFVmQjhSRk03SQ?oc=5",
-        "source": "Business Insider",
-        "date": "2026-08-28"
+        "title": "Snyk Launches Evo Continuous Offensive Security to Protect Enterprises Against Autonomous AI Attacks",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFAxYkR4WUpvVEVkOTNqaDcxd0dfX1RDaUlnUnNWdVZkVGJzY3lyMmtPcHFMSkVkWEktSW5tVUg3dk1qOEk5SkJMWjZpY2NyaXJlcDdNZHd0amJ6WFIwN1NrY2xDeU9VRkdJbW8zdWxES3dFbUtjUG1IUg?oc=5",
+        "source": "Snyk",
+        "date": "2026-08-04"
       },
       {
-        "title": "Snyk’s revenue passes $300 million as losses widen and AI push raises costs",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44dFRaZWtZcFhabFpBTkVYdkxFUUFuWFo1ZF83MEpIeWNfZThoVkJXWERRQXh1enJpb2kzczdIdl9mbUhYNWRtdmowTDZhTjV2eHBUUjRKOVNRVy1TQ0hvZTVIcnRUZWM?oc=5",
-        "source": "CTech",
-        "date": "2026-09-30"
+        "title": "PHP fixes two critical unauthenticated RCE flaws",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBxNEZPbF9GS1d0V3A5cDd1Ny1EeDZlR1dBZWFjak03RV9paEpzNGNNYTZpU01fZXlFcy1tSS1yMDBfak0zbk9HNWJNU3ZDS2ZzNlBRT0lxSnlvRzh5akg5LXZrTFpKdVZOVUUxMDZpdF8?oc=5",
+        "source": "Snyk",
+        "date": "2026-10-26"
       }
     ],
     "Bolt": [
@@ -1844,10 +1844,10 @@
         "date": "2026-04-05"
       },
       {
-        "title": "Fintech super-app Bolt cuts workforce by approximately 30%",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPb1Y4V3ZXbExCYkpiLWFaV3NteGFEOXFuSUFENnd0b0E5MnRuMC1PTGZhZE9WbElILUZ1MGY4MDRZNWpPZmxfeHd1T0x5NnJTbEVzZE8tTVBqdXJTeXp3N2d2VTAzd3kyQ1FBMEpoU3d4TEsxZHNXbTlSR1FKSDJ0Y0VXaWlFMHAwMGpsSFBQckNMazZJT1pNSWdWVlVjYVpKbmlpUklBT1dUOUNq?oc=5",
-        "source": "FinTech Futures",
-        "date": "2026-04-08"
+        "title": "Revolut Pay and Bolt team up for one-tap ride payments",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUzBLMzg1RmR2RUJibkJGY0pRUzBMeDBvem5ZZmx5MUhUaTljLWpVYXZjendsOWR1M1FlakJnbllPcVFWV2thX2R3VmZmSnBWRThZWlFfUXlHc0ptdGZneFFFQklVVm9EaHJOOVdvM1lJX2ctcVE1aVVNazN0dWV1d1hUejNRM1ZOZHd6SlF2dUdUM3M?oc=5",
+        "source": "FinTech Global",
+        "date": "2026-12-09"
       },
       {
         "title": "Bolt lays off roughly 30% of staff in AI push",
@@ -1870,19 +1870,13 @@
         "date": "2026-08-22"
       },
       {
-        "title": "Dream11 shifts focus from real-money gaming to social sports play",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0dLSTY5V3JXWEh1YzJWT3dzeUJ1S00wd3p3cE16ajlJNTdtSFRkRnBCaUcxY3Y2ZUNJeXlweXk2LVNNclFPVzAzSE5wTU80enJWLVllNDJFanZ2U0VxRXhtTk8zWTMzZlJWRERoSnZlRXE1ZmJBNWJZbThnNXhDRm1jUlh0UjNGUnAtbVdFUi12a1Q2cElPbm5fQ3k5NDRiV2ZSQg?oc=5",
-        "source": "Indian Television Dot Com",
-        "date": "2026-08-22"
+        "title": "Dream11 completes shift away from fantasy gaming",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVjc1R1kwMkR6cWZ2dXdEaVU0SXpReWxGVEpMQ3dxSlVNSTZlenkyUWJHZmVjbEdlZGZDbFluQnRpdEFHUlJPXzJENkxkblhubzIzVmpSUV9LR1kzdXVIc0lEZmRTWUt6V0Z3NVB5cHJKMU5jd195TEpERXhDdWFELVI0RmxSMDc4QUJKZmw4Y2t1c1FLRlFMLTVIN3hLeUdGTElwbS1UV2xfR2FveEdFX2VvOUI0V1ZhQ25SNnhCeFpDTVlnYVVLZFkyMlhZd1HSAdQBQVVfeXFMTU9IYmZlMVVnQmxXT0RtcFE5aVpJbUp4N18tYkJ2aGREWThlQ215V1ViSzZ3MWxZa0lRdUYwX0pHUjJGN1hWMkNrMHp2ODlFUUJOQ1hwc2p0SEJ5QzZvSVZLTVlER3dOTUdUQm1WNXJRbnBNX2dkMTlZenZqdUFnMXBtSEN2eGhRNmdQZmM5dnV5ZW9iYU1QRVhxUW1VZlZidFNHY1Q3S0JTY0FNekZKMFRjUHd4WEI4Z3VYSkRYSHh0VjRjMEVTQng5dV9iVFFmN1g4UEY?oc=5",
+        "source": "The Times of India",
+        "date": "2026-08-27"
       }
     ],
     "Flexport": [
-      {
-        "title": "Section 122 Tariffs' July 24 Expiration in Doubt",
-        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcHBKeUNFbXBtR0UyeHlKZWY2cGE0dkttZ0wwRndUamQ5MmJyaGgtcU83aEhYNGVnVkRYZHJ4M2dxMkxoVklpWndkWVpwYnZaZmxaYTZEbGs4OW5EeGhIaHJpNnNuUzNHNjdRY19WOG14UGNveFU3akZRejZNYlRyWWJwZw?oc=5",
-        "source": "Flexport",
-        "date": "2026-07-23"
-      },
       {
         "title": "Live Updates: Trump Administration Tariffs, Trade Policy Changes, and Impacts on Global Supply Chains",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQUjMzUDdNTFA3RG1ud3k3UjlWM3pRRTVWeXZuclNqSzhSM1djLVNTNWJHT1ZqeUZMNWQ0MU45aFZnRXFBTHp4d1FTRWVxVUpiOFpqYlJwR2haTklZVkpBTXl6cjBfQnFUXzFhY0dMZUlNV2FYRzdOY0xPV3VuRlVfal8tSXVTWXlJOXB1NG0zenlRWlBRVDc0am1OdzZZZkdVQ2Uw?oc=5",
@@ -1890,13 +1884,25 @@
         "date": "2026-08-13"
       },
       {
-        "title": "Middle East Escalation Disrupts Global Ocean and Air Freight Networks",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcG1WTXpHcWJlOVFxeUZDa2Y5aVJ5b3VLM3NUVzZZM0ZaQ05FYkRoNHVHT0VYMG5BTldZYS1faERGNHNWRE5QU25kdDJnQ0k1N3hwWElYcGNBMUs1cWQxUTh1NlFFN0ZuTXZ3OFNFVkVvaGxQcWV3S203cDVnbHA4M1FZaFdrSXItTU1JeG5aMjNzZlNyVmliSThyQ0RIS0xLR1E?oc=5",
+        "title": "Flexport Launches Fulfillment Services in Canada and the United Kingdom",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQVkxad1ZodXJRUnpsbjdNZEV5OXJaT2huanEzOThYTUZqeTBBaVRhYURqem5TSmlZN0NPOVN0WGtQa0JhRXd6SkwtR09GYjBrTnpYWFhBNldHYVU1NlhLSUJvR0ZBTTRlOUdTczdCOGpFQ3FuNU1FNlRaMHprNkVHd0gtRlk3Z3czMkFIOWU3NnM2T2pseXhZSG5BMEdGOEhUT3NqdA?oc=5",
         "source": "Flexport",
-        "date": "2026-06-15"
+        "date": "2026-09-02"
+      },
+      {
+        "title": "Canada Section 338 Deadline Pushed to Aug. 22",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbFJGN1dOWWFiQk51N3cwVzF5d0J2a0N2c1dhTkU2LU52WVhUS1dxZUQyZk5lVHpSbWxzeDNEQXZfeGFQVXFoSG0zY25BT09UTGI0ZHQ4VTkwVVV4djdXTkNvVm5oUjRHVGVtRjNkNFl5ZVM4NWFPS2dYSW1VMUFqZl9vUWhjUQ?oc=5",
+        "source": "Flexport",
+        "date": "2026-08-20"
       }
     ],
     "Airwallex": [
+      {
+        "title": "Airwallex expands to autonomous finance—though still ‘not the best time’ for IPO",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWZUdFp4YXVZcUJpTWdITlhhWWRVczdxU1BxSENVVjNKWkhFX1d6X2JrT1hyTEM3OW5Jd3IzbkZoeE5LVjNadF96RnFKdlEtN2dGWlNuUXgyNnFfR09uUDEzU0Zfb0lSNWhaUUl5VEJRTGd6ZHE3XzdGMGZWMEJlUXF2TWlRV3F0Z213?oc=5",
+        "source": "Fortune",
+        "date": "2026-08-20"
+      },
       {
         "title": "Airwallex hits $11 billion valuation with $320 million raise as fintech pushes into finance run by AI agents",
         "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOOVVvVG8zNGdHSzQ0Uk80ck9kenJ6THA2NFMzUk9oekwxR2I4eDEzV1dxd3d1djFMUHA0eEtHXzRQZjRaMndTM29QMW4xMU9kUXBSdmptcjVnMndLNDY5MmVtY1k5Z2hxaUZFUGh0NGlqbXpvb28tNVZzNWZFVm9pMXMxVFJKYWttT1J0bk5ad0VRdU1kV2hYWjRONNIBoAFBVV95cUxQdl9hbUxkTDg3d2Jibk12NHVwZXBsbXBuSnRzaWFYN3daZEYta1pkV1pDdmRKX3kwQl9tTXlzUzZBNGcyTno5UHRCRmtFblVQeEJHZURHc21hOC1sSGQ2dUhSQkRwc0d6Wk55ZDhlRi1vUmFsT2c3Sl90ZWhuTVhFNXhVZ0tYWWRjV0pBdzdMZXZXT3k1WUlsRUJuenRtUVJZ?oc=5",
@@ -1904,16 +1910,10 @@
         "date": "2026-06-26"
       },
       {
-        "title": "Ramp Investors Went Nuclear Against Airwallex After Doomed Deal",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWUJPRy1hdjg1RDJ5dzBJUFllekt6cnBJVU0yVHpyc3JnY2pCUFlWWmQ0NjVNUkJpMEdaN09XQklHVlllWFdFWm8xTG9OVEdsS2x1NU1LZllSRUpQem01MlN4UjJmNzBaTzgwejVOYmlPWllaa3Zzdm1IUVp5bkZJcjgzUFJZZFNDNHpQYXBrQVI2WHM?oc=5",
-        "source": "The Information",
-        "date": "2026-10-23"
-      },
-      {
-        "title": "Airwallex expands to autonomous finance—though still ‘not the best time’ for IPO",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOOWZUdFp4YXVZcUJpTWdITlhhWWRVczdxU1BxSENVVjNKWkhFX1d6X2JrT1hyTEM3OW5Jd3IzbkZoeE5LVjNadF96RnFKdlEtN2dGWlNuUXgyNnFfR09uUDEzU0Zfb0lSNWhaUUl5VEJRTGd6ZHE3XzdGMGZWMEJlUXF2TWlRV3F0Z213?oc=5",
-        "source": "Fortune",
-        "date": "2026-08-20"
+        "title": "Airwallex creates chief AI post",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFAzTkpXd1FrQ0RBZFFKLUZzZkNIQ002RGVEY3N5clI2NmVDUXlUUFE4QXl5dV9qX05KaGg1a2V5XzFzcEhwdm50RU1PbV9vUWU4MFBQZmpJVEtnUmRJaWxjS3pGVHNWV2RZVE1UMEl1UDF4bm5ET1RJblhkT0dzdw?oc=5",
+        "source": "Payments Dive",
+        "date": "2026-12-01"
       }
     ],
     "StarkWare Industries": [
@@ -1924,19 +1924,19 @@
         "date": "2026-10-20"
       },
       {
-        "title": "Electric Coin Company: Zcash History",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBKeWh2SlI3cnllX2FibThtMlZ5LTNZeEdRcEN0QnRHLVdjSnM3UkxHU0RDRk1SdGFIRXY4M1FQYXhYVnpRMG1KQTRndGVuanZ4eFFDWlRrNjJoMl9uYzRJT2kzVi1YZGc?oc=5",
-        "source": "CryptoSlate",
-        "date": "2026-11-22"
-      },
-      {
         "title": "Bitcoin Faces $60B Quantum Threat as Cryptographers Warn BTC Is No Longer a Safe Store of Value",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOQmxGVXFuUUk3RnNCVk1hZGFkZktwQzNBTEpnamt0TURrenpfeWF0d2thZE9MazBBY1RNaTNOeENOcE55dWNHejRLQktOSzNOelJaZG0zZm1UMjVJYm9TQmhxelZCWDZxcmFBQ2ZhYlNJQWY0Y1JCQmJoWDFzcmFXWjhOam5BeWVMQmRLUDk5YklvSzRHaElFSi1KSDNBYlYwTDc4YTVQaVZTQVdLcUpITERDemotQlJGMHphcWlmNkJrcWx5dFBFSkJSMzA?oc=5",
-        "source": "CryptoRank",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPY0tTTklJcmVCQWs1d1Q5MnotRW8wYkx3NTU3bTEyaF9ESkNmRXRmN1hzWDVkeTNOWTdiOVNjX1Z5N25DVXlTNDBhS0pGTXRrODlNVGFBc21sb0VtVV9LNFlCaWVlWERCenRoUmJaZlA4eFhMRjN3VjlWa1pPdk0wX2NCTkt2aXBsejJVSzlsLVFCbDA5MjVOTG5GX0ZqRk00NC1jR0JyWFJWQ29QYkVKS29DTDZ0SVHSAbwBQVVfeXFMTnI3TFB6US1zeGE1TUhvRVJaaHFsdV9mRWZQQUhGbDNiemk2UUZ2NGhqYWR1ZXIwSzlIU01PU21TS0Z5WS1qRk5UVE9NeHl5ZC1GeUdNc010dmRRMGRGdEhIMVNsaWJrdWVleHlVbzVhSE12U3FaNTVwSlVEdE9mVFQ2eTNTaFdobW5GanN2bm1mU1ljLVMyYXZwS0RTUGpxTUJwblY1UnBHYlBETTlicEVOSEdMekhva1BpbDg?oc=5",
+        "source": "ZyCrypto",
         "date": "2026-12-02"
       }
     ],
     "Reflection": [
+      {
+        "title": "Physicists observe the 'time reflection' of optical light for the first time in the lab",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9ZUFZoaTliNVQzM3NpUjY0VU1adEFPRFh3cjhpZ0Nwd2RrY2lwZnFab3E0ZWx6M2xoRzFlRk9VVUEtbHJGdGd6NzFhajZUdHRiZWtmNkUtQWx4dXFGVzNjT0VZakZkRGVk?oc=5",
+        "source": "Phys.org",
+        "date": "2026-12-04"
+      },
       {
         "title": "Introducing Reflection Beam: an open-weight model for agentic coding on AWS | Amazon Web Services",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSElxZ0NWWkFqY3FmY29PN3JhMHRxSVo3eEJMLUYxMmtNNVl2LUlzNjZsU05heFlmby1aWFh4ZFRCRTRobDMwdjZvdGI1NlNCb1ZGRS0zMUdqQjJvRFpQb0JoN1NFLXhGdzI1WFl0Z0UtRWNVNWYySEZDV05GdGhzZHhsdU1BT3Z2Y09uWUo2TXZJZEY4ekotQVJYM0hWQ3VyWHJvSnU2WFU0T2JLVTNGSkVlcTk0c2M5amhJN01n?oc=5",
@@ -1944,16 +1944,10 @@
         "date": "2026-10-16"
       },
       {
-        "title": "A Sunday reflection for December 6, 2026",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRjdiT1ZvSnNxMkxob2FWUllmaXpqcUZJQzZlRTg0S3lLY21KLVoxRm9jVDR6aVppaWhKT04wbnJnSDgzbElJZ3NEZ2RrdGVyZXhPaFVwcjh2X0RZdlpHYlY2aU5fY3pEanpBQmV0R0xXTlBQdTJTOTZsdldraWJCV3hMazhTUQ?oc=5",
+        "title": "A Sunday reflection for November 1, 2026",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVzZoaWpQeXV0a0g5YjlXX3UxZ0JRVGFELVZrWThiVmtwa1BiMllCQ29KUk55Y2t5YnhLUjlQeDBqbTYyYnVMeUFOd1NySHJyVFZ6ckxid1BlRXEwb2g2em8zTDlhdjhaMFRFblJTNTFzcjlyQkcxREJXUG5lSVBKeURiY0JUZw?oc=5",
         "source": "U.S. Catholic",
-        "date": "2026-11-30"
-      },
-      {
-        "title": "Nvidia in talks to invest further in Reflection AI or buy it, FT reports",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQXpmTnVsdlhWdUt0a0hnSUg1YUVoRWNhT2JSQ24yeHFvRWVPdG5SNzNsWkNLVS0zbng0UWZrMS1zaGtXRmNzRThMamRUNXJPUGRwX09vN2J0dXFSUW9ZSThFeGZ6bTg5bnFqVVktSk91RzBNMkN0MGFOX2FSSEFZMzZ4TXhMb1dsc1hpLUwtY1pmeERoMnE0M2llTEI0X1V2cGxRc1UtMnpYUmc?oc=5",
-        "source": "Reuters",
-        "date": "2026-10-10"
+        "date": "2026-10-26"
       }
     ]
   }

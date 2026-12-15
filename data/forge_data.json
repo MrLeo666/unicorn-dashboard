@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07T21:24:30Z",
+  "as_of": "2026-12-15T04:29:08Z",
   "top_n": 100,
   "records": {
     "OpenAI": {
@@ -10,7 +10,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 11000.0,
-      "fetched_at": "2026-12-07T21:24:30Z"
+      "fetched_at": "2026-12-15T04:29:08Z"
     },
     "Anthropic": {
       "slug": "anthropic",
@@ -20,37 +20,37 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 45730.0,
-      "fetched_at": "2026-12-07T21:24:32Z"
+      "fetched_at": "2026-12-15T04:29:10Z"
     },
     "ByteDance": {
       "slug": "bytedance",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 4010.0,
+      "last_round_valuation_m": 15000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 4010.0,
-      "fetched_at": "2026-12-07T21:24:35Z"
+      "fetched_at": "2026-12-15T04:29:12Z"
     },
     "Stripe": {
       "slug": "stripe",
       "forge_price": 80.8,
       "forge_valuation_m": 205650.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 80.6,
-      "prev_forge_valuation_m": 205140.0,
+      "prev_forge_price": 80.8,
+      "prev_forge_valuation_m": 205650.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:37Z"
+      "fetched_at": "2026-12-15T04:29:14Z"
     },
     "Databricks": {
       "slug": "databricks",
-      "forge_price": 310.63,
-      "forge_valuation_m": 233280.0,
+      "forge_price": 310.49,
+      "forge_valuation_m": 233170.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 300.0,
-      "prev_forge_valuation_m": 225300.0,
+      "prev_forge_price": 310.63,
+      "prev_forge_valuation_m": 233280.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:38Z"
+      "fetched_at": "2026-12-15T04:29:15Z"
     },
     "Revolut": {
       "slug": "revolut",
@@ -60,7 +60,7 @@
       "prev_forge_price": 2125.0,
       "prev_forge_valuation_m": 121160.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:41Z"
+      "fetched_at": "2026-12-15T04:29:17Z"
     },
     "Canva": {
       "slug": "canva",
@@ -70,7 +70,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 60.0,
-      "fetched_at": "2026-12-07T21:24:43Z"
+      "fetched_at": "2026-12-15T04:29:19Z"
     },
     "Figure AI": {
       "slug": "figure-ai",
@@ -80,7 +80,7 @@
       "prev_forge_price": 174.0,
       "prev_forge_valuation_m": 34810.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:45Z"
+      "fetched_at": "2026-12-15T04:29:21Z"
     },
     "Ramp": {
       "slug": "ramp",
@@ -90,47 +90,47 @@
       "prev_forge_price": 160.0,
       "prev_forge_valuation_m": 60000.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:47Z"
+      "fetched_at": "2026-12-15T04:29:24Z"
     },
     "Safe Superintelligence": {
       "slug": "safe-superintelligence",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 78000.0,
+      "last_round_valuation_m": 190000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 190000.0,
-      "fetched_at": "2026-12-07T21:24:50Z"
+      "prev_last_round_valuation_m": 78000.0,
+      "fetched_at": "2026-12-15T04:29:26Z"
     },
     "Epic Games": {
       "slug": "epic-games",
       "forge_price": 250.0,
       "forge_valuation_m": 9380.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 262.21,
-      "prev_forge_valuation_m": 9830.0,
+      "prev_forge_price": 250.0,
+      "prev_forge_valuation_m": 9380.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:52Z"
+      "fetched_at": "2026-12-15T04:29:28Z"
     },
     "Anduril Industries": {
       "slug": "anduril",
-      "forge_price": 136.83,
-      "forge_valuation_m": 121050.0,
+      "forge_price": 136.14,
+      "forge_valuation_m": 120440.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 140.0,
-      "prev_forge_valuation_m": 123860.0,
+      "prev_forge_price": 136.83,
+      "prev_forge_valuation_m": 121050.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:24:53Z"
+      "fetched_at": "2026-12-15T04:29:30Z"
     },
     "VAST Data": {
       "slug": "vast-data",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 6230.0,
+      "last_round_valuation_m": 5900.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 21000.0,
-      "fetched_at": "2026-12-07T21:24:56Z"
+      "prev_last_round_valuation_m": 6230.0,
+      "fetched_at": "2026-12-15T04:29:33Z"
     },
     "Telegram": {
       "slug": "telegram",
@@ -140,7 +140,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 48.52,
-      "fetched_at": "2026-12-07T21:24:58Z"
+      "fetched_at": "2026-12-15T04:29:35Z"
     },
     "Scale AI": {
       "slug": "scale-ai-inc",
@@ -150,7 +150,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 7150.0,
-      "fetched_at": "2026-12-07T21:25:00Z"
+      "fetched_at": "2026-12-15T04:29:37Z"
     },
     "Motional": {
       "slug": "motional",
@@ -160,7 +160,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 310.82,
-      "fetched_at": "2026-12-07T21:25:02Z"
+      "fetched_at": "2026-12-15T04:29:39Z"
     },
     "Fanatics": {
       "slug": "fanatics",
@@ -170,7 +170,7 @@
       "prev_forge_price": 56.75,
       "prev_forge_valuation_m": 23100.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:04Z"
+      "fetched_at": "2026-12-15T04:29:41Z"
     },
     "Perplexity AI": {
       "slug": "perplexity",
@@ -180,7 +180,7 @@
       "prev_forge_price": 106.9,
       "prev_forge_valuation_m": 30000.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:05Z"
+      "fetched_at": "2026-12-15T04:29:42Z"
     },
     "Groq": {
       "slug": "groq",
@@ -190,7 +190,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 750.0,
-      "fetched_at": "2026-12-07T21:25:08Z"
+      "fetched_at": "2026-12-15T04:29:45Z"
     },
     "Miro": {
       "slug": "miro",
@@ -200,7 +200,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 400.0,
-      "fetched_at": "2026-12-07T21:25:10Z"
+      "fetched_at": "2026-12-15T04:29:47Z"
     },
     "Rippling": {
       "slug": "rippling",
@@ -210,7 +210,7 @@
       "prev_forge_price": 52.0,
       "prev_forge_valuation_m": 16800.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:12Z"
+      "fetched_at": "2026-12-15T04:29:48Z"
     },
     "Yuanfudao": {
       "slug": "yuanfudao",
@@ -220,7 +220,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 2200.0,
-      "fetched_at": "2026-12-07T21:25:14Z"
+      "fetched_at": "2026-12-15T04:29:50Z"
     },
     "Discord": {
       "slug": "discord",
@@ -230,7 +230,7 @@
       "prev_forge_price": 36.0,
       "prev_forge_valuation_m": 9810.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:17Z"
+      "fetched_at": "2026-12-15T04:29:52Z"
     },
     "DJI": {
       "slug": "dji",
@@ -240,7 +240,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 61000.0,
-      "fetched_at": "2026-12-07T21:25:19Z"
+      "fetched_at": "2026-12-15T04:29:54Z"
     },
     "GoPuff": {
       "slug": "gopuff",
@@ -250,7 +250,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 1000.0,
-      "fetched_at": "2026-12-07T21:25:21Z"
+      "fetched_at": "2026-12-15T04:29:57Z"
     },
     "Bending": {
       "slug": "bending-spoons",
@@ -260,27 +260,27 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 1300.0,
-      "fetched_at": "2026-12-07T21:25:23Z"
+      "fetched_at": "2026-12-15T04:29:58Z"
     },
     "Mistral AI": {
       "slug": "mistral-ai",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 78000.0,
+      "last_round_valuation_m": 190000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 190000.0,
-      "fetched_at": "2026-12-07T21:25:25Z"
+      "prev_last_round_valuation_m": 78000.0,
+      "fetched_at": "2026-12-15T04:30:00Z"
     },
     "Helsing": {
       "slug": "helsing",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 78000.0,
+      "last_round_valuation_m": 190000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 190000.0,
-      "fetched_at": "2026-12-07T21:25:27Z"
+      "prev_last_round_valuation_m": 78000.0,
+      "fetched_at": "2026-12-15T04:30:02Z"
     },
     "Skild AI": {
       "slug": "skild-ai",
@@ -290,7 +290,7 @@
       "prev_forge_price": 79.62,
       "prev_forge_valuation_m": 17160.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:30Z"
+      "fetched_at": "2026-12-15T04:30:05Z"
     },
     "Plaid": {
       "slug": "plaid",
@@ -300,7 +300,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 449.99,
-      "fetched_at": "2026-12-07T21:25:32Z"
+      "fetched_at": "2026-12-15T04:30:07Z"
     },
     "OpenSea": {
       "slug": "opensea",
@@ -310,17 +310,17 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 300.0,
-      "fetched_at": "2026-12-07T21:25:34Z"
+      "fetched_at": "2026-12-15T04:30:09Z"
     },
     "Shield AI": {
       "slug": "shield-ai",
       "forge_price": 239.42,
       "forge_valuation_m": 19790.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 239.61,
-      "prev_forge_valuation_m": 19800.0,
+      "prev_forge_price": 239.42,
+      "prev_forge_valuation_m": 19790.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:35Z"
+      "fetched_at": "2026-12-15T04:30:11Z"
     },
     "Devoted Health": {
       "slug": "devoted-health",
@@ -330,7 +330,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 555.0,
-      "fetched_at": "2026-12-07T21:25:37Z"
+      "fetched_at": "2026-12-15T04:30:14Z"
     },
     "Faire": {
       "slug": "faire",
@@ -340,7 +340,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 596.21,
-      "fetched_at": "2026-12-07T21:25:39Z"
+      "fetched_at": "2026-12-15T04:30:16Z"
     },
     "Thinking Machines Lab": {
       "slug": "thinking-machines-lab",
@@ -350,7 +350,7 @@
       "prev_forge_price": 867.63,
       "prev_forge_valuation_m": 40000.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:41Z"
+      "fetched_at": "2026-12-15T04:30:18Z"
     },
     "GoodLeap": {
       "slug": "goodleap",
@@ -359,8 +359,8 @@
       "last_round_valuation_m": 1500.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 498.59,
-      "fetched_at": "2026-12-07T21:25:44Z"
+      "prev_last_round_valuation_m": 1500.0,
+      "fetched_at": "2026-12-15T04:30:20Z"
     },
     "Whatnot": {
       "slug": "whatnot",
@@ -370,7 +370,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 545.0,
-      "fetched_at": "2026-12-07T21:25:46Z"
+      "fetched_at": "2026-12-15T04:30:21Z"
     },
     "Airtable": {
       "slug": "airtable",
@@ -380,17 +380,17 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 735.0,
-      "fetched_at": "2026-12-07T21:25:48Z"
+      "fetched_at": "2026-12-15T04:30:24Z"
     },
     "Celonis": {
       "slug": "celonis",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 78000.0,
+      "last_round_valuation_m": 190000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 190000.0,
-      "fetched_at": "2026-12-07T21:25:51Z"
+      "prev_last_round_valuation_m": 78000.0,
+      "fetched_at": "2026-12-15T04:30:26Z"
     },
     "ElevenLabs": {
       "slug": "elevenlabs",
@@ -400,7 +400,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 467.47,
-      "fetched_at": "2026-12-07T21:25:53Z"
+      "fetched_at": "2026-12-15T04:30:28Z"
     },
     "Harvey": {
       "slug": "harvey",
@@ -410,7 +410,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 600.3,
-      "fetched_at": "2026-12-07T21:25:55Z"
+      "fetched_at": "2026-12-15T04:30:31Z"
     },
     "Kalshi": {
       "slug": "kalshi",
@@ -420,7 +420,7 @@
       "prev_forge_price": 962.36,
       "prev_forge_valuation_m": 36100.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:25:57Z"
+      "fetched_at": "2026-12-15T04:30:33Z"
     },
     "Quantinuum": {
       "slug": "quantinuum",
@@ -430,7 +430,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 838.88,
-      "fetched_at": "2026-12-07T21:25:59Z"
+      "fetched_at": "2026-12-15T04:30:35Z"
     },
     "Bilt Rewards": {
       "slug": "bilt-rewards",
@@ -440,7 +440,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 250.0,
-      "fetched_at": "2026-12-07T21:26:01Z"
+      "fetched_at": "2026-12-15T04:30:37Z"
     },
     "Cognition AI": {
       "slug": "cognition",
@@ -449,8 +449,8 @@
       "last_round_valuation_m": 3000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 20.21,
-      "fetched_at": "2026-12-07T21:26:03Z"
+      "prev_last_round_valuation_m": 3000.0,
+      "fetched_at": "2026-12-15T04:30:39Z"
     },
     "Colossal Biosciences": {
       "slug": "colossal-biosciences",
@@ -460,7 +460,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 750.0,
-      "fetched_at": "2026-12-07T21:26:05Z"
+      "fetched_at": "2026-12-15T04:30:41Z"
     },
     "Alchemy": {
       "slug": "alchemy",
@@ -470,7 +470,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 200.0,
-      "fetched_at": "2026-12-07T21:26:08Z"
+      "fetched_at": "2026-12-15T04:30:43Z"
     },
     "Chehaoduo": {
       "slug": "chehaoduo",
@@ -479,8 +479,8 @@
       "last_round_valuation_m": 1500.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 498.59,
-      "fetched_at": "2026-12-07T21:26:10Z"
+      "prev_last_round_valuation_m": 1500.0,
+      "fetched_at": "2026-12-15T04:30:45Z"
     },
     "Digital Currency Group": {
       "slug": "digital-currency-group",
@@ -489,8 +489,8 @@
       "last_round_valuation_m": 3030.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 340.03,
-      "fetched_at": "2026-12-07T21:26:12Z"
+      "prev_last_round_valuation_m": 3030.0,
+      "fetched_at": "2026-12-15T04:30:47Z"
     },
     "Mercor": {
       "slug": "mercor",
@@ -500,7 +500,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 705.82,
-      "fetched_at": "2026-12-07T21:26:14Z"
+      "fetched_at": "2026-12-15T04:30:49Z"
     },
     "Gusto": {
       "slug": "gusto",
@@ -510,7 +510,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 364.64,
-      "fetched_at": "2026-12-07T21:26:16Z"
+      "fetched_at": "2026-12-15T04:30:51Z"
     },
     "Notion Labs": {
       "slug": "notion",
@@ -520,17 +520,17 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 275.0,
-      "fetched_at": "2026-12-07T21:26:18Z"
+      "fetched_at": "2026-12-15T04:30:52Z"
     },
     "Ripple": {
       "slug": "ripple",
-      "forge_price": 83.13,
-      "forge_valuation_m": 13670.0,
+      "forge_price": 75.0,
+      "forge_valuation_m": 26220.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 85.22,
-      "prev_forge_valuation_m": 14010.0,
+      "prev_forge_price": 83.13,
+      "prev_forge_valuation_m": 13670.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:21Z"
+      "fetched_at": "2026-12-15T04:30:55Z"
     },
     "Talkdesk": {
       "slug": "talkdesk",
@@ -540,17 +540,17 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 212.78,
-      "fetched_at": "2026-12-07T21:26:22Z"
+      "fetched_at": "2026-12-15T04:30:57Z"
     },
     "Moonshot": {
       "slug": "moonshot-ai",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 78000.0,
+      "last_round_valuation_m": 190000.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 190000.0,
-      "fetched_at": "2026-12-07T21:26:24Z"
+      "prev_last_round_valuation_m": 78000.0,
+      "fetched_at": "2026-12-15T04:30:59Z"
     },
     "Sierra": {
       "slug": "sierra-ai",
@@ -560,7 +560,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 1490.0,
-      "fetched_at": "2026-12-07T21:26:27Z"
+      "fetched_at": "2026-12-15T04:31:00Z"
     },
     "Oyo": {
       "slug": "oyo",
@@ -570,7 +570,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 674.65,
-      "fetched_at": "2026-12-07T21:26:29Z"
+      "fetched_at": "2026-12-15T04:31:01Z"
     },
     "Polymarket": {
       "slug": "polymarket",
@@ -580,27 +580,27 @@
       "prev_forge_price": 185.33,
       "prev_forge_valuation_m": 21000.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:31Z"
+      "fetched_at": "2026-12-15T04:31:04Z"
     },
     "OutSystems": {
       "slug": "outsystems",
       "forge_price": null,
       "forge_valuation_m": null,
-      "last_round_valuation_m": 30000.0,
+      "last_round_valuation_m": 1090.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 5500.0,
-      "fetched_at": "2026-12-07T21:26:33Z"
+      "prev_last_round_valuation_m": 30000.0,
+      "fetched_at": "2026-12-15T04:31:06Z"
     },
     "Vercel": {
       "slug": "vercel",
-      "forge_price": 224.99,
-      "forge_valuation_m": 10420.0,
+      "forge_price": 232.5,
+      "forge_valuation_m": 10770.0,
       "last_round_valuation_m": null,
       "prev_forge_price": 224.99,
       "prev_forge_valuation_m": 10420.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:35Z"
+      "fetched_at": "2026-12-15T04:31:08Z"
     },
     "Saronic": {
       "slug": "saronic",
@@ -610,7 +610,7 @@
       "prev_forge_price": 36.88,
       "prev_forge_valuation_m": 12430.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:36Z"
+      "fetched_at": "2026-12-15T04:31:10Z"
     },
     "Neuralink": {
       "slug": "neuralink",
@@ -620,17 +620,17 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 324.5,
-      "fetched_at": "2026-12-07T21:26:38Z"
+      "fetched_at": "2026-12-15T04:31:12Z"
     },
     "Tanium": {
       "slug": "tanium",
-      "forge_price": 4.09,
-      "forge_valuation_m": 3230.0,
+      "forge_price": 3.93,
+      "forge_valuation_m": 3100.0,
       "last_round_valuation_m": null,
-      "prev_forge_price": 4.01,
-      "prev_forge_valuation_m": 3170.0,
+      "prev_forge_price": 4.09,
+      "prev_forge_valuation_m": 3230.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:41Z"
+      "fetched_at": "2026-12-15T04:31:14Z"
     },
     "Cyera": {
       "slug": "cyera",
@@ -640,7 +640,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 6000.0,
-      "fetched_at": "2026-12-07T21:26:43Z"
+      "fetched_at": "2026-12-15T04:31:16Z"
     },
     "Kavak": {
       "slug": "kavak",
@@ -649,8 +649,8 @@
       "last_round_valuation_m": 1500.0,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 498.59,
-      "fetched_at": "2026-12-07T21:26:45Z"
+      "prev_last_round_valuation_m": 1500.0,
+      "fetched_at": "2026-12-15T04:31:18Z"
     },
     "Rapyd": {
       "slug": "rapyd",
@@ -659,8 +659,8 @@
       "last_round_valuation_m": 704.35,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 626.0,
-      "fetched_at": "2026-12-07T21:26:47Z"
+      "prev_last_round_valuation_m": 704.35,
+      "fetched_at": "2026-12-15T04:31:20Z"
     },
     "Nuro": {
       "slug": "nuro",
@@ -670,7 +670,7 @@
       "prev_forge_price": 8.5,
       "prev_forge_valuation_m": 3990.0,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:49Z"
+      "fetched_at": "2026-12-15T04:31:22Z"
     },
     "Wayve": {
       "slug": "wayve",
@@ -680,7 +680,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 1500.0,
-      "fetched_at": "2026-12-07T21:26:52Z"
+      "fetched_at": "2026-12-15T04:31:25Z"
     },
     "Snyk": {
       "slug": "snyk",
@@ -690,7 +690,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 221.5,
-      "fetched_at": "2026-12-07T21:26:54Z"
+      "fetched_at": "2026-12-15T04:31:27Z"
     },
     "Bolt": {
       "slug": "bolt",
@@ -700,7 +700,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 895.57,
-      "fetched_at": "2026-12-07T21:26:56Z"
+      "fetched_at": "2026-12-15T04:31:29Z"
     },
     "Flexport": {
       "slug": "flexport",
@@ -710,7 +710,7 @@
       "prev_forge_price": 2.95,
       "prev_forge_valuation_m": 828.91,
       "prev_last_round_valuation_m": null,
-      "fetched_at": "2026-12-07T21:26:58Z"
+      "fetched_at": "2026-12-15T04:31:30Z"
     },
     "Airwallex": {
       "slug": "airwallex",
@@ -719,8 +719,8 @@
       "last_round_valuation_m": 725.39,
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
-      "prev_last_round_valuation_m": 704.35,
-      "fetched_at": "2026-12-07T21:27:00Z"
+      "prev_last_round_valuation_m": 725.39,
+      "fetched_at": "2026-12-15T04:31:33Z"
     },
     "StarkWare Industries": {
       "slug": "starkware",
@@ -730,7 +730,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 3030.0,
-      "fetched_at": "2026-12-07T21:27:03Z"
+      "fetched_at": "2026-12-15T04:31:34Z"
     },
     "Reflection": {
       "slug": "reflection-ai",
@@ -740,7 +740,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 2500.0,
-      "fetched_at": "2026-12-07T21:27:05Z"
+      "fetched_at": "2026-12-15T04:31:36Z"
     },
     "Dapper Labs": {
       "slug": "dapper-labs",
@@ -750,7 +750,7 @@
       "prev_forge_price": null,
       "prev_forge_valuation_m": null,
       "prev_last_round_valuation_m": 454.45,
-      "fetched_at": "2026-12-07T21:27:07Z"
+      "fetched_at": "2026-12-15T04:31:38Z"
     }
   },
   "no_data": [],

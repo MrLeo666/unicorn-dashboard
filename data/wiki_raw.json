@@ -12,12 +12,12 @@
   {
     "company": "ByteDance",
     "wikiLink": "https://en.wikipedia.org/wiki/ByteDance",
-    "valuation_b": 600.0,
-    "valuation_str": "$600B",
-    "valuation_date": "April 2026",
+    "valuation_b": 400.0,
+    "valuation_str": "$400B",
+    "valuation_date": "November 2026",
     "industry_raw": "Internet",
     "country": "China",
-    "founders": "Zhang Yiming, Liang Rubo"
+    "founders": "Zhang Yiming,Liang Rubo"
   },
   {
     "company": "iFinex Inc.",
