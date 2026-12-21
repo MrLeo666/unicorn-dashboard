@@ -21,8 +21,8 @@
       "id": "wiki-6",
       "source": "wiki",
       "company": "Cognition",
-      "wikiLink": "https://en.wikipedia.org/wiki/Cognition",
-      "wikiSlug": "Cognition",
+      "wikiLink": "https://en.wikipedia.org/wiki/Cognition_AI",
+      "wikiSlug": "Cognition_AI",
       "description": "Artificial intelligence",
       "valuation_str": "$78B",
       "valuation_m": 78000.0,
@@ -587,53 +587,6 @@
       }
     },
     {
-      "company": "Applied Intuition",
-      "changes": {
-        "valuation_m": {
-          "from": 1250.0,
-          "to": 15000.0
-        },
-        "founders": {
-          "from": "",
-          "to": "Qasar Younis, Peter Ludwig"
-        }
-      },
-      "current": {
-        "id": "wiki-406",
-        "source": "wiki",
-        "company": "Applied Intuition",
-        "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
-        "wikiSlug": "",
-        "description": "Software",
-        "valuation_str": "$1.25B",
-        "valuation_m": 1250.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "October 2020",
-        "year": "2020",
-        "industry": "SaaS/Enterprise",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-34",
-        "source": "wiki",
-        "company": "Applied Intuition",
-        "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
-        "wikiSlug": "Applied_Intuition",
-        "description": "Software",
-        "valuation_str": "$15B",
-        "valuation_m": 15000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Qasar Younis, Peter Ludwig",
-        "country": "United States",
-        "unicorn_as_of": "June 2025",
-        "year": "2025",
-        "industry": "SaaS/Enterprise",
-        "founders": "Qasar Younis, Peter Ludwig"
-      }
-    },
-    {
       "company": "DJI",
       "changes": {
         "valuation_m": {
@@ -681,46 +634,50 @@
       }
     },
     {
-      "company": "Mistral AI",
+      "company": "Applied Intuition",
       "changes": {
         "valuation_m": {
-          "from": 24000.0,
-          "to": 14000.0
+          "from": 1250.0,
+          "to": 15000.0
+        },
+        "founders": {
+          "from": "",
+          "to": "Qasar Younis, Peter Ludwig"
         }
       },
       "current": {
-        "id": "wiki-33",
+        "id": "wiki-406",
         "source": "wiki",
-        "company": "Mistral AI",
-        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
-        "wikiSlug": "Mistral_AI",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$24.0B",
-        "valuation_m": 24000,
+        "company": "Applied Intuition",
+        "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
+        "wikiSlug": "",
+        "description": "Software",
+        "valuation_str": "$1.25B",
+        "valuation_m": 1250.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
-        "country": "France",
-        "unicorn_as_of": "September 2025",
-        "year": "2025",
-        "industry": "AI/ML",
-        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "October 2020",
+        "year": "2020",
+        "industry": "SaaS/Enterprise",
+        "founders": ""
       },
       "proposed": {
-        "id": "wiki-36",
+        "id": "wiki-34",
         "source": "wiki",
-        "company": "Mistral AI",
-        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
-        "wikiSlug": "Mistral_AI",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$14B",
-        "valuation_m": 14000.0,
+        "company": "Applied Intuition",
+        "wikiLink": "https://en.wikipedia.org/wiki/Applied_Intuition",
+        "wikiSlug": "Applied_Intuition",
+        "description": "Software",
+        "valuation_str": "$15B",
+        "valuation_m": 15000.0,
         "vc_raised": "—",
-        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
-        "country": "France",
-        "unicorn_as_of": "September 2025",
+        "lead_investors": "Founders: Qasar Younis, Peter Ludwig",
+        "country": "United States",
+        "unicorn_as_of": "June 2025",
         "year": "2025",
-        "industry": "AI/ML",
-        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+        "industry": "SaaS/Enterprise",
+        "founders": "Qasar Younis, Peter Ludwig"
       }
     },
     {
@@ -764,6 +721,49 @@
         "year": "2025",
         "industry": "Aerospace/Defense",
         "founders": "Torsten Reil, Gundbert Scherf, Niklas Köhler"
+      }
+    },
+    {
+      "company": "Mistral AI",
+      "changes": {
+        "valuation_m": {
+          "from": 24000.0,
+          "to": 14000.0
+        }
+      },
+      "current": {
+        "id": "wiki-33",
+        "source": "wiki",
+        "company": "Mistral AI",
+        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
+        "wikiSlug": "Mistral_AI",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$24.0B",
+        "valuation_m": 24000,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
+        "country": "France",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "AI/ML",
+        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
+      },
+      "proposed": {
+        "id": "wiki-36",
+        "source": "wiki",
+        "company": "Mistral AI",
+        "wikiLink": "https://en.wikipedia.org/wiki/Mistral_AI",
+        "wikiSlug": "Mistral_AI",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$14B",
+        "valuation_m": 14000.0,
+        "vc_raised": "—",
+        "lead_investors": "Founders: Arthur Mensch, Guillaume Lample, Timothée Lacroix",
+        "country": "France",
+        "unicorn_as_of": "September 2025",
+        "year": "2025",
+        "industry": "AI/ML",
+        "founders": "Arthur Mensch, Guillaume Lample, Timothée Lacroix"
       }
     },
     {
@@ -1661,6 +1661,49 @@
       }
     },
     {
+      "company": "Wayflyer",
+      "changes": {
+        "wikiLink": {
+          "from": "https://en.wikipedia.org/wiki/Wayflyer",
+          "to": ""
+        }
+      },
+      "current": {
+        "id": "wiki-331",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
+        "wikiSlug": "Wayflyer",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
+        "founders": ""
+      },
+      "proposed": {
+        "id": "wiki-349",
+        "source": "wiki",
+        "company": "Wayflyer",
+        "wikiLink": "",
+        "wikiSlug": "",
+        "description": "Financial technology",
+        "valuation_str": "$1.6B",
+        "valuation_m": 1600.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "Ireland",
+        "unicorn_as_of": "Feb 2022",
+        "year": "2022",
+        "industry": "Fintech",
+        "founders": ""
+      }
+    },
+    {
       "company": "Varda",
       "changes": {
         "valuation_m": {
@@ -1702,49 +1745,6 @@
         "unicorn_as_of": "January 2026",
         "year": "2026",
         "industry": "Aerospace/Defense",
-        "founders": ""
-      }
-    },
-    {
-      "company": "Wayflyer",
-      "changes": {
-        "wikiLink": {
-          "from": "https://en.wikipedia.org/wiki/Wayflyer",
-          "to": ""
-        }
-      },
-      "current": {
-        "id": "wiki-331",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "https://en.wikipedia.org/wiki/Wayflyer",
-        "wikiSlug": "Wayflyer",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-349",
-        "source": "wiki",
-        "company": "Wayflyer",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Financial technology",
-        "valuation_str": "$1.6B",
-        "valuation_m": 1600.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "Ireland",
-        "unicorn_as_of": "Feb 2022",
-        "year": "2022",
-        "industry": "Fintech",
         "founders": ""
       }
     },
@@ -1923,6 +1923,49 @@
       }
     },
     {
+      "company": "HappyRobot",
+      "changes": {
+        "wikiLink": {
+          "from": "",
+          "to": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1"
+        }
+      },
+      "current": {
+        "id": "admin-992",
+        "source": "admin",
+        "company": "HappyRobot",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$1.2B",
+        "valuation_m": 1200.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "August 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": "",
+        "wikiLink": "",
+        "wikiSlug": ""
+      },
+      "proposed": {
+        "id": "wiki-459",
+        "source": "wiki",
+        "company": "HappyRobot",
+        "wikiLink": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1",
+        "wikiSlug": "",
+        "description": "Artificial Intelligence",
+        "valuation_str": "$1.2B",
+        "valuation_m": 1200.0,
+        "vc_raised": "—",
+        "lead_investors": "—",
+        "country": "United States",
+        "unicorn_as_of": "August 2026",
+        "year": "2026",
+        "industry": "AI/ML",
+        "founders": ""
+      }
+    },
+    {
       "company": "Mindtickle",
       "changes": {
         "wikiLink": {
@@ -1966,46 +2009,51 @@
       }
     },
     {
-      "company": "HappyRobot",
+      "company": "Dash0",
       "changes": {
+        "founders": {
+          "from": "",
+          "to": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
+        },
         "wikiLink": {
           "from": "",
-          "to": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1"
+          "to": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1"
         }
       },
       "current": {
-        "id": "admin-992",
-        "source": "admin",
-        "company": "HappyRobot",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$1.2B",
-        "valuation_m": 1200.0,
-        "vc_raised": "—",
-        "lead_investors": "—",
-        "country": "United States",
-        "unicorn_as_of": "August 2026",
-        "year": "2026",
-        "industry": "AI/ML",
-        "founders": "",
+        "id": "pb-928",
+        "source": "pb",
+        "tier": "B",
+        "company": "Dash0",
         "wikiLink": "",
-        "wikiSlug": ""
+        "wikiSlug": "",
+        "description": "Developer of an observability software designed to foster decision-making and improve performance.",
+        "valuation_str": "$1.0B",
+        "valuation_m": 1000.0,
+        "vc_raised": "$154.4M",
+        "lead_investors": "Accel, Balderton Capital, Cherry Ventures",
+        "country": "United States",
+        "unicorn_as_of": "March 2026",
+        "year": "2026",
+        "industry": "SaaS/Enterprise",
+        "founders": ""
       },
       "proposed": {
-        "id": "wiki-459",
+        "id": "wiki-508",
         "source": "wiki",
-        "company": "HappyRobot",
-        "wikiLink": "https://en.wikipedia.org/wiki/HappyRobot?action=edit&redlink=1",
+        "company": "Dash0",
+        "wikiLink": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1",
         "wikiSlug": "",
-        "description": "Artificial Intelligence",
-        "valuation_str": "$1.2B",
-        "valuation_m": 1200.0,
+        "description": "Software as a service",
+        "valuation_str": "$1B",
+        "valuation_m": 1000.0,
         "vc_raised": "—",
-        "lead_investors": "—",
+        "lead_investors": "Founders: Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic",
         "country": "United States",
-        "unicorn_as_of": "August 2026",
+        "unicorn_as_of": "March 2026",
         "year": "2026",
-        "industry": "AI/ML",
-        "founders": ""
+        "industry": "SaaS/Enterprise",
+        "founders": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
       }
     },
     {
@@ -2140,54 +2188,6 @@
         "industry": "Other",
         "founders": ""
       }
-    },
-    {
-      "company": "Dash0",
-      "changes": {
-        "founders": {
-          "from": "",
-          "to": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
-        },
-        "wikiLink": {
-          "from": "",
-          "to": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1"
-        }
-      },
-      "current": {
-        "id": "pb-928",
-        "source": "pb",
-        "tier": "B",
-        "company": "Dash0",
-        "wikiLink": "",
-        "wikiSlug": "",
-        "description": "Developer of an observability software designed to foster decision-making and improve performance.",
-        "valuation_str": "$1.0B",
-        "valuation_m": 1000.0,
-        "vc_raised": "$154.4M",
-        "lead_investors": "Accel, Balderton Capital, Cherry Ventures",
-        "country": "United States",
-        "unicorn_as_of": "March 2026",
-        "year": "2026",
-        "industry": "SaaS/Enterprise",
-        "founders": ""
-      },
-      "proposed": {
-        "id": "wiki-508",
-        "source": "wiki",
-        "company": "Dash0",
-        "wikiLink": "https://en.wikipedia.org/wiki/Dash0?action=edit&redlink=1",
-        "wikiSlug": "",
-        "description": "Software as a service",
-        "valuation_str": "$1B",
-        "valuation_m": 1000.0,
-        "vc_raised": "—",
-        "lead_investors": "Founders: Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic",
-        "country": "United States",
-        "unicorn_as_of": "March 2026",
-        "year": "2026",
-        "industry": "SaaS/Enterprise",
-        "founders": "Marcel Birkner, Ben Blackmore, Miel Donkers, Michele Mancioppi, Mirko Novakovic"
-      }
     }
   ],
   "removals": [
@@ -2311,5 +2311,5 @@
       "founders": ""
     }
   ],
-  "generated_at": "2026-12-15T04:29:08Z"
+  "generated_at": "2026-12-21T17:34:36Z"
 }
